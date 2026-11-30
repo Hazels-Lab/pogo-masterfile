@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.97] - 2026-11-30
+
+Automated regeneration from upstream masterfile commit `29cf966e30440e45c5565684dd4a2af1fa3a4dd2`.
+
+### Removed template IDs (1)
+
+- bundle.blackfridaystickers26.1
+
 ## [0.1.96] - 2026-11-26
 
 Automated regeneration from upstream masterfile commit `cb846f2a94579345203362c856a99632751f850e`.

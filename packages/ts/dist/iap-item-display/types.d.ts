@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "iapItemDisplay", 1100 entries (structural types).
+// Generated from Pokémon GO masterfile — group "iapItemDisplay", 1099 entries (structural types).
 
 import type { W } from "../_utils";
 

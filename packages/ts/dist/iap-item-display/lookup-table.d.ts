@@ -12,7 +12,6 @@ import type {
 	IapItemDisplayBundleAtlanticav2box2,
 	IapItemDisplayBundleBlackfridaystickers241,
 	IapItemDisplayBundleBlackfridaystickers242,
-	IapItemDisplayBundleBlackfridaystickers261,
 	IapItemDisplayBundleBoost20231,
 	IapItemDisplayBundleBrazil20231,
 	IapItemDisplayBundleBrazilrediscover11,
@@ -1117,7 +1116,6 @@ export interface IapItemDisplayLookup {
 	"bundle.atlanticav2box.2": IapItemDisplayBundleAtlanticav2box2;
 	"bundle.blackfridaystickers24.1": IapItemDisplayBundleBlackfridaystickers241;
 	"bundle.blackfridaystickers24.2": IapItemDisplayBundleBlackfridaystickers242;
-	"bundle.blackfridaystickers26.1": IapItemDisplayBundleBlackfridaystickers261;
 	"bundle.boost2023.1": IapItemDisplayBundleBoost20231;
 	"bundle.brazil2023.1": IapItemDisplayBundleBrazil20231;
 	"bundle.brazilrediscover1.1": IapItemDisplayBundleBrazilrediscover11;
