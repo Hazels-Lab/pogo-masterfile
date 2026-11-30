@@ -33,8 +33,6 @@ pub enum IapItemDisplayTemplateId {
     BundleBlackfridaystickers241,
     #[serde(rename = "bundle.blackfridaystickers24.2")]
     BundleBlackfridaystickers242,
-    #[serde(rename = "bundle.blackfridaystickers26.1")]
-    BundleBlackfridaystickers261,
     #[serde(rename = "bundle.boost2023.1")]
     BundleBoost20231,
     #[serde(rename = "bundle.brazil2023.1")]

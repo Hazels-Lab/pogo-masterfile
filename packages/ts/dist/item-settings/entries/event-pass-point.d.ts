@@ -238,9 +238,7 @@ export type ItemSettingsItemEventPassPointLiveOps06 = S<
 			itemId: "ITEM_EVENT_PASS_POINT_LIVE_OPS_06";
 			itemType: "ITEM_TYPE_EVENT_PASS_POINT";
 			timePeriodCounters: {
-				playerActivity: {
-					limit: 500;
-				};
+				playerActivity: object;
 			};
 		}
 	>
@@ -389,9 +387,7 @@ export type ItemSettingsItemEventPassPointMonthly03 = S<
 			itemId: "ITEM_EVENT_PASS_POINT_MONTHLY_03";
 			itemType: "ITEM_TYPE_EVENT_PASS_POINT";
 			timePeriodCounters: {
-				playerActivity: {
-					limit: 250;
-				};
+				playerActivity: object;
 			};
 		}
 	>

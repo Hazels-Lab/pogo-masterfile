@@ -18,7 +18,6 @@ const (
 	IapItemDisplayTemplateIDBundleAtlanticav2box2                                      IapItemDisplayTemplateID = "bundle.atlanticav2box.2"
 	IapItemDisplayTemplateIDBundleBlackfridaystickers241                               IapItemDisplayTemplateID = "bundle.blackfridaystickers24.1"
 	IapItemDisplayTemplateIDBundleBlackfridaystickers242                               IapItemDisplayTemplateID = "bundle.blackfridaystickers24.2"
-	IapItemDisplayTemplateIDBundleBlackfridaystickers261                               IapItemDisplayTemplateID = "bundle.blackfridaystickers26.1"
 	IapItemDisplayTemplateIDBundleBoost20231                                           IapItemDisplayTemplateID = "bundle.boost2023.1"
 	IapItemDisplayTemplateIDBundleBrazil20231                                          IapItemDisplayTemplateID = "bundle.brazil2023.1"
 	IapItemDisplayTemplateIDBundleBrazilrediscover11                                   IapItemDisplayTemplateID = "bundle.brazilrediscover1.1"
@@ -1121,7 +1120,6 @@ var IapItemDisplayTemplateIDValues = [...]IapItemDisplayTemplateID{
 	IapItemDisplayTemplateIDBundleAtlanticav2box2,
 	IapItemDisplayTemplateIDBundleBlackfridaystickers241,
 	IapItemDisplayTemplateIDBundleBlackfridaystickers242,
-	IapItemDisplayTemplateIDBundleBlackfridaystickers261,
 	IapItemDisplayTemplateIDBundleBoost20231,
 	IapItemDisplayTemplateIDBundleBrazil20231,
 	IapItemDisplayTemplateIDBundleBrazilrediscover11,
