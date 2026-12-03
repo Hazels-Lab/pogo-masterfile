@@ -8,7 +8,7 @@ export type CombatMoveV0028MoveCrossChop = S<
 		"COMBAT_V0028_MOVE_CROSS_CHOP",
 		{
 			energyDelta: -35;
-			power: 55;
+			power: 60;
 			type: "POKEMON_TYPE_FIGHTING";
 			uniqueId: "CROSS_CHOP";
 			vfxName: "cross_chop";

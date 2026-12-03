@@ -259,6 +259,9 @@ const (
 	IapItemDisplayTemplateIDBundleXmasLarge1                                           IapItemDisplayTemplateID = "bundle.xmas.large.1"
 	IapItemDisplayTemplateIDBundleZoruamakegood2022                                    IapItemDisplayTemplateID = "bundle.zoruamakegood2022"
 	IapItemDisplayTemplateIDBundleZzraid1                                              IapItemDisplayTemplateID = "bundle.zzraid.1"
+	IapItemDisplayTemplateIDDecember12026DeluxeEventPassTrackUnlock                    IapItemDisplayTemplateID = "december1_2026_deluxe_event_pass_track_unlock"
+	IapItemDisplayTemplateIDDecember12026DeluxeEventPassTrackUnlockPlusPoints          IapItemDisplayTemplateID = "december1_2026_deluxe_event_pass_track_unlock_plus_points"
+	IapItemDisplayTemplateIDDecember12026DeluxeEventPassTrackUnlockRedirect            IapItemDisplayTemplateID = "december1_2026_deluxe_event_pass_track_unlock_redirect"
 	IapItemDisplayTemplateIDDiademuertos                                               IapItemDisplayTemplateID = "diademuertos"
 	IapItemDisplayTemplateIDEventPassMonth1SeasonStoreRedirect                         IapItemDisplayTemplateID = "EVENT_PASS_MONTH1_SEASON_STORE_REDIRECT"
 	IapItemDisplayTemplateIDEventPassSeptember1EventStoreRedirect                      IapItemDisplayTemplateID = "EVENT_PASS_SEPTEMBER1_EVENT_STORE_REDIRECT"
@@ -289,7 +292,10 @@ const (
 	IapItemDisplayTemplateIDMaxpotion10                                                IapItemDisplayTemplateID = "maxpotion.10"
 	IapItemDisplayTemplateIDMaxrevive3                                                 IapItemDisplayTemplateID = "maxrevive.3"
 	IapItemDisplayTemplateIDMaxrevive6                                                 IapItemDisplayTemplateID = "maxrevive.6"
+	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackRedirect                         IapItemDisplayTemplateID = "month1_deluxe_event_pass_track_redirect"
+	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlock                           IapItemDisplayTemplateID = "month1_deluxe_event_pass_track_unlock"
 	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlock                           IapItemDisplayTemplateID = "MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK"
+	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlockPlusPoints                 IapItemDisplayTemplateID = "month1_deluxe_event_pass_track_unlock_plus_points"
 	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlockPlusPoints                 IapItemDisplayTemplateID = "MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS"
 	IapItemDisplayTemplateIDMonth3DeluxeEventPassTrackRedirect                         IapItemDisplayTemplateID = "month3_deluxe_event_pass_track_redirect"
 	IapItemDisplayTemplateIDMonth3DeluxeEventPassTrackUnlock                           IapItemDisplayTemplateID = "month3_deluxe_event_pass_track_unlock"
@@ -1361,6 +1367,9 @@ var IapItemDisplayTemplateIDValues = [...]IapItemDisplayTemplateID{
 	IapItemDisplayTemplateIDBundleXmasLarge1,
 	IapItemDisplayTemplateIDBundleZoruamakegood2022,
 	IapItemDisplayTemplateIDBundleZzraid1,
+	IapItemDisplayTemplateIDDecember12026DeluxeEventPassTrackUnlock,
+	IapItemDisplayTemplateIDDecember12026DeluxeEventPassTrackUnlockPlusPoints,
+	IapItemDisplayTemplateIDDecember12026DeluxeEventPassTrackUnlockRedirect,
 	IapItemDisplayTemplateIDDiademuertos,
 	IapItemDisplayTemplateIDEventPassMonth1SeasonStoreRedirect,
 	IapItemDisplayTemplateIDEventPassSeptember1EventStoreRedirect,
@@ -1391,7 +1400,10 @@ var IapItemDisplayTemplateIDValues = [...]IapItemDisplayTemplateID{
 	IapItemDisplayTemplateIDMaxpotion10,
 	IapItemDisplayTemplateIDMaxrevive3,
 	IapItemDisplayTemplateIDMaxrevive6,
+	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackRedirect,
 	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlock,
+	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlock,
+	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlockPlusPoints,
 	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlockPlusPoints,
 	IapItemDisplayTemplateIDMonth3DeluxeEventPassTrackRedirect,
 	IapItemDisplayTemplateIDMonth3DeluxeEventPassTrackUnlock,

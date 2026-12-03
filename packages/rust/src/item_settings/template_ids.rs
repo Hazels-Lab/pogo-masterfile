@@ -179,6 +179,8 @@ pub enum ItemSettingsTemplateId {
     ItemEventTicketS25202601,
     #[serde(rename = "ITEM_EVENT_TICKET_S25_2026_02")]
     ItemEventTicketS25202602,
+    #[serde(rename = "ITEM_EVENT_TICKET_S25_2026_04")]
+    ItemEventTicketS25202604,
     #[serde(rename = "ITEM_EVENT_TICKET_S25_2026_16")]
     ItemEventTicketS25202616,
     #[serde(rename = "ITEM_EVERGREEN_TICKET")]

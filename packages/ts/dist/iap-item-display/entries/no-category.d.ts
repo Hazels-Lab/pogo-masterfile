@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "iapItemDisplay", split "no-category", 23 entries.
+// Generated from Pokémon GO masterfile — group "iapItemDisplay", split "no-category", 27 entries.
 
 import type { S } from "../../_utils";
 import type { IapItemDisplay } from "../types";
@@ -21,6 +21,40 @@ export type IapItemDisplayBundleEc600Rpp3 = S<
 			sku: "BUNDLE_EC_600_RPP_3";
 			spriteId: "enhanced_currency_large_3rrp";
 			totalValue: 885;
+		}
+	>
+>;
+export type IapItemDisplayDecember12026DeluxeEventPassTrackUnlock = S<
+	IapItemDisplay<
+		"december1_2026_deluxe_event_pass_track_unlock",
+		{
+			description: "deluxe_event_pass_track_unlock_description";
+			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa04832af_PGO-MCS_Tropical_Paradise_Pyukumuku_TICKET_v1-1024x576.jpg";
+			sku: "pgorelease.december1_2026_deluxe_event_pass_track_unlock";
+			skuDisableTime: "2026-12-09T20:00:00";
+			skuDisableTimeUtcMs: "1796846400000";
+			skuEnableTime: "2026-09-01T00:00:00";
+			skuEnableTimeUtcMs: "1788220800000";
+			sortOrder: 1;
+			title: "live_ops_event_pass_2026_tropical_paradise_deluxe_track_title";
+			useEnvironmentPrefix: true;
+		}
+	>
+>;
+export type IapItemDisplayDecember12026DeluxeEventPassTrackUnlockPlusPoints = S<
+	IapItemDisplay<
+		"december1_2026_deluxe_event_pass_track_unlock_plus_points",
+		{
+			description: "event_pass_plus_points_6_ranks_description";
+			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa04832af_PGO-MCS_Tropical_Paradise_Pyukumuku_TICKET_v1-1024x576.jpg";
+			sku: "pgorelease.december1_2026_deluxe_event_pass_track_unlock_plus_points";
+			skuDisableTime: "2026-12-09T20:00:00";
+			skuDisableTimeUtcMs: "1796846400000";
+			skuEnableTime: "2026-09-01T00:00:00";
+			skuEnableTimeUtcMs: "1788220800000";
+			sortOrder: 1;
+			title: "live_ops_event_pass_2026_tropical_paradise_deluxe_plus_6_ranks_title";
+			useEnvironmentPrefix: true;
 		}
 	>
 >;
@@ -75,7 +109,24 @@ export type IapItemDisplayEventPassSeptember3EventStoreRedirect = S<
 		}
 	>
 >;
-export type IapItemDisplayMonth1DeluxeEventPassTrackUnlock = S<
+export type IapItemDisplayMonth1DeluxeEventPassTrackUnlock0 = S<
+	IapItemDisplay<
+		"month1_deluxe_event_pass_track_unlock",
+		{
+			description: "deluxe_event_pass_track_unlock_description";
+			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F913b0f4f_PGO-MCS_GO_Pass_December_2026_Timed_Incubator_1024x576.jpg";
+			sku: "pgorelease.month1_deluxe_event_pass_track_unlock";
+			skuDisableTime: "2027-01-07T20:00:00";
+			skuDisableTimeUtcMs: "1799352000000";
+			skuEnableTime: "2025-12-01T10:00:00";
+			skuEnableTimeUtcMs: "1764583200000";
+			sortOrder: 1;
+			title: "season_pass_premium_track_title_dec";
+			useEnvironmentPrefix: true;
+		}
+	>
+>;
+export type IapItemDisplayMonth1DeluxeEventPassTrackUnlock1 = S<
 	IapItemDisplay<
 		"MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK",
 		{
@@ -92,7 +143,24 @@ export type IapItemDisplayMonth1DeluxeEventPassTrackUnlock = S<
 		}
 	>
 >;
-export type IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints = S<
+export type IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints0 = S<
+	IapItemDisplay<
+		"month1_deluxe_event_pass_track_unlock_plus_points",
+		{
+			description: "deluxe_event_pass_track_unlock_plus_points_description";
+			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F913b0f4f_PGO-MCS_GO_Pass_December_2026_Timed_Incubator_1024x576.jpg";
+			sku: "pgorelease.month1_deluxe_event_pass_track_unlock_plus_points";
+			skuDisableTime: "2027-01-07T20:00:00";
+			skuDisableTimeUtcMs: "1799352000000";
+			skuEnableTime: "2025-12-01T10:00:00";
+			skuEnableTimeUtcMs: "1764583200000";
+			sortOrder: 1;
+			title: "season_pass_premium_track_plus_ten_ranks_title_dec";
+			useEnvironmentPrefix: true;
+		}
+	>
+>;
+export type IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints1 = S<
 	IapItemDisplay<
 		"MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS",
 		{
@@ -367,11 +435,15 @@ export type IapItemDisplaySeptember32026DeluxeEventPassTrackUnlockPlusPoints = S
 export type IapItemDisplayNoCategoryMasterfileEntry =
 	| IapItemDisplayBundleEc200Rpp1
 	| IapItemDisplayBundleEc600Rpp3
+	| IapItemDisplayDecember12026DeluxeEventPassTrackUnlock
+	| IapItemDisplayDecember12026DeluxeEventPassTrackUnlockPlusPoints
 	| IapItemDisplayEventPassMonth1SeasonStoreRedirect
 	| IapItemDisplayEventPassSeptember1EventStoreRedirect
 	| IapItemDisplayEventPassSeptember3EventStoreRedirect
-	| IapItemDisplayMonth1DeluxeEventPassTrackUnlock
-	| IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints
+	| IapItemDisplayMonth1DeluxeEventPassTrackUnlock0
+	| IapItemDisplayMonth1DeluxeEventPassTrackUnlock1
+	| IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints0
+	| IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints1
 	| IapItemDisplayMonth3DeluxeEventPassTrackUnlock
 	| IapItemDisplayMonth3DeluxeEventPassTrackUnlockPlusPoints
 	| IapItemDisplayMpReplenishRrp1

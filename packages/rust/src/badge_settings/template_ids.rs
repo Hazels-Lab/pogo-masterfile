@@ -445,6 +445,8 @@ pub enum BadgeSettingsTemplateId {
     BadgeEvent0289,
     #[serde(rename = "BADGE_EVENT_0290")]
     BadgeEvent0290,
+    #[serde(rename = "BADGE_EVENT_0291")]
+    BadgeEvent0291,
     #[serde(rename = "BADGE_EVENT_0295")]
     BadgeEvent0295,
     #[serde(rename = "BADGE_EVOLVED_TOTAL")]

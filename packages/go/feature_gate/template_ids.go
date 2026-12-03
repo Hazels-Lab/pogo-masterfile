@@ -8,11 +8,14 @@ const (
 	FeatureGateTemplateIDAcForegroundCatchEncounterFeatureGate                          FeatureGateTemplateID = "AC_FOREGROUND_CATCH_ENCOUNTER_FEATURE_GATE"
 	FeatureGateTemplateIDAcForegroundCatchMapFocusFeatureGate                           FeatureGateTemplateID = "AC_FOREGROUND_CATCH_MAP_FOCUS_FEATURE_GATE"
 	FeatureGateTemplateIDAcForegroundCatchPoiFocusFeatureGate                           FeatureGateTemplateID = "AC_FOREGROUND_CATCH_POI_FOCUS_FEATURE_GATE"
+	FeatureGateTemplateIDAcForegroundHiddenIconFeatureGateCr                            FeatureGateTemplateID = "AC_FOREGROUND_HIDDEN_ICON_FEATURE_GATE_CR"
 	FeatureGateTemplateIDAcLoBreadChecksFeatureGate                                     FeatureGateTemplateID = "AC_LO_BREAD_CHECKS_FEATURE_GATE"
 	FeatureGateTemplateIDAcLoSocChecksFeatureGate                                       FeatureGateTemplateID = "AC_LO_SOC_CHECKS_FEATURE_GATE"
+	FeatureGateTemplateIDAddressablesAssetLifetimeFixFeatureGate                        FeatureGateTemplateID = "ADDRESSABLES_ASSET_LIFETIME_FIX_FEATURE_GATE"
 	FeatureGateTemplateIDAdminGmNiaOpsOnlyFilterAmsFeatureGate                          FeatureGateTemplateID = "ADMIN_GM_NIA_OPS_ONLY_FILTER_AMS_FEATURE_GATE"
 	FeatureGateTemplateIDAdvSyncTwoFeatureGate                                          FeatureGateTemplateID = "ADV_SYNC_TWO_FEATURE_GATE"
 	FeatureGateTemplateIDAdventureEffectsInLobbyFeatureGate                             FeatureGateTemplateID = "ADVENTURE_EFFECTS_IN_LOBBY_FEATURE_GATE"
+	FeatureGateTemplateIDAlwaysUpdateCpLimiterCacheFeatureGateCr                        FeatureGateTemplateID = "ALWAYS_UPDATE_CP_LIMITER_CACHE_FEATURE_GATE_CR"
 	FeatureGateTemplateIDAmsFeatureGate                                                 FeatureGateTemplateID = "AMS_FEATURE_GATE"
 	FeatureGateTemplateIDAmsFrontendFeatureGate                                         FeatureGateTemplateID = "AMS_FRONTEND_FEATURE_GATE"
 	FeatureGateTemplateIDAppraisalFeatureGate                                           FeatureGateTemplateID = "APPRAISAL_FEATURE_GATE"
@@ -26,6 +29,7 @@ const (
 	FeatureGateTemplateIDBuddyScreenRendererSlotFeatureGateCr                           FeatureGateTemplateID = "BUDDY_SCREEN_RENDERER_SLOT_FEATURE_GATE_CR"
 	FeatureGateTemplateIDBuddySwapPlayerSnapshotFeatureGate                             FeatureGateTemplateID = "BUDDY_SWAP_PLAYER_SNAPSHOT_FEATURE_GATE"
 	FeatureGateTemplateIDBulkHealQuestProgressAggregationFeatureGateSr                  FeatureGateTemplateID = "BULK_HEAL_QUEST_PROGRESS_AGGREGATION_FEATURE_GATE_SR"
+	FeatureGateTemplateIDCatchLocationPrivacyDisplayFeatureGateCr                       FeatureGateTemplateID = "CATCH_LOCATION_PRIVACY_DISPLAY_FEATURE_GATE_CR"
 	FeatureGateTemplateIDCombatAcceptedTurnSwapSuppressionFeatureGateCr                 FeatureGateTemplateID = "COMBAT_ACCEPTED_TURN_SWAP_SUPPRESSION_FEATURE_GATE_CR"
 	FeatureGateTemplateIDCombatSuppressFastMovePredictionsOnSwapFeatureGate             FeatureGateTemplateID = "COMBAT_SUPPRESS_FAST_MOVE_PREDICTIONS_ON_SWAP_FEATURE_GATE"
 	FeatureGateTemplateIDCombatVnextAllowLateSimultaneousIbfcFeatureGateCr              FeatureGateTemplateID = "COMBAT_VNEXT_ALLOW_LATE_SIMULTANEOUS_IBFC_FEATURE_GATE_CR"
@@ -35,6 +39,7 @@ const (
 	FeatureGateTemplateIDCombatVnextPlayMissedFmFeatureGate                             FeatureGateTemplateID = "COMBAT_VNEXT_PLAY_MISSED_FM_FEATURE_GATE"
 	FeatureGateTemplateIDCombatVnextPreserveAddressableDirtMaterialBugFixFeatureGate    FeatureGateTemplateID = "COMBAT_VNEXT_PRESERVE_ADDRESSABLE_DIRT_MATERIAL_BUG_FIX_FEATURE_GATE"
 	FeatureGateTemplateIDCombatVnextReactToShieldActionResponseFeatureGateCr            FeatureGateTemplateID = "COMBAT_VNEXT_REACT_TO_SHIELD_ACTION_RESPONSE_FEATURE_GATE_CR"
+	FeatureGateTemplateIDCombatVnextRecoverSamePokemonAfterPredictedKoFeatureGateCr     FeatureGateTemplateID = "COMBAT_VNEXT_RECOVER_SAME_POKEMON_AFTER_PREDICTED_KO_FEATURE_GATE_CR"
 	FeatureGateTemplateIDCombatVnextShowMiniorIbfcToastsFeatureGate                     FeatureGateTemplateID = "COMBAT_VNEXT_SHOW_MINIOR_IBFC_TOASTS_FEATURE_GATE"
 	FeatureGateTemplateIDCombatVnextStatChangeBatchingFeatureGate                       FeatureGateTemplateID = "COMBAT_VNEXT_STAT_CHANGE_BATCHING_FEATURE_GATE"
 	FeatureGateTemplateIDCombatVnextSuppressFmAtCmScreenPointFixFeatureGateCr           FeatureGateTemplateID = "COMBAT_VNEXT_SUPPRESS_FM_AT_CM_SCREEN_POINT_FIX_FEATURE_GATE_CR"
@@ -45,9 +50,12 @@ const (
 	FeatureGateTemplateIDConditionStringFeatureGateCr                                   FeatureGateTemplateID = "CONDITION_STRING_FEATURE_GATE_CR"
 	FeatureGateTemplateIDCutsceneDismissWaitsForPlayedStateFeatureGateCr                FeatureGateTemplateID = "CUTSCENE_DISMISS_WAITS_FOR_PLAYED_STATE_FEATURE_GATE_CR"
 	FeatureGateTemplateIDDailyEncounterGenerationContextFeatureGate                     FeatureGateTemplateID = "DAILY_ENCOUNTER_GENERATION_CONTEXT_FEATURE_GATE"
+	FeatureGateTemplateIDDeleteLegacyBattleLogsFeatureGateCr                            FeatureGateTemplateID = "DELETE_LEGACY_BATTLE_LOGS_FEATURE_GATE_CR"
 	FeatureGateTemplateIDDeprecateVerifyEligibilityFeatureGate                          FeatureGateTemplateID = "DEPRECATE_VERIFY_ELIGIBILITY_FEATURE_GATE"
+	FeatureGateTemplateIDDerivedCullingMaskFeatureGateCr                                FeatureGateTemplateID = "DERIVED_CULLING_MASK_FEATURE_GATE_CR"
 	FeatureGateTemplateIDDetailRendererDuplicateModelsFeatureGate                       FeatureGateTemplateID = "DETAIL_RENDERER_DUPLICATE_MODELS_FEATURE_GATE"
 	FeatureGateTemplateIDDisableLegacyNearbyPokemonFeatureGate                          FeatureGateTemplateID = "DISABLE_LEGACY_NEARBY_POKEMON_FEATURE_GATE"
+	FeatureGateTemplateIDDisabledCamReuseDepthTextureFeatureGate                        FeatureGateTemplateID = "DISABLED_CAM_REUSE_DEPTH_TEXTURE_FEATURE_GATE"
 	FeatureGateTemplateIDDismissPokedexOnAdventureEffectFeatureGate                     FeatureGateTemplateID = "DISMISS_POKEDEX_ON_ADVENTURE_EFFECT_FEATURE_GATE"
 	FeatureGateTemplateIDDmaxGachaSystemRemovalFeatureGate                              FeatureGateTemplateID = "DMAX_GACHA_SYSTEM_REMOVAL_FEATURE_GATE"
 	FeatureGateTemplateIDDynamicRewardArrowPaddingFeatureGateCr                         FeatureGateTemplateID = "DYNAMIC_REWARD_ARROW_PADDING_FEATURE_GATE_CR"
@@ -65,14 +73,17 @@ const (
 	FeatureGateTemplateIDFortSearchTimeTravelFeatureGateSr                              FeatureGateTemplateID = "FORT_SEARCH_TIME_TRAVEL_FEATURE_GATE_SR"
 	FeatureGateTemplateIDFortStableDataDiffingFeatureGate                               FeatureGateTemplateID = "FORT_STABLE_DATA_DIFFING_FEATURE_GATE"
 	FeatureGateTemplateIDFriendshipLevelPageRefreshFeatureGate                          FeatureGateTemplateID = "FRIENDSHIP_LEVEL_PAGE_REFRESH_FEATURE_GATE"
+	FeatureGateTemplateIDGarbageCollectIncrementalFeatureGate                           FeatureGateTemplateID = "GARBAGE_COLLECT_INCREMENTAL_FEATURE_GATE"
 	FeatureGateTemplateIDGetGmtAnalysisForPlayerFeatureGate                             FeatureGateTemplateID = "GET_GMT_ANALYSIS_FOR_PLAYER_FEATURE_GATE"
 	FeatureGateTemplateIDGlobalChallengeBonusesModalShownFeatureGateCr                  FeatureGateTemplateID = "GLOBAL_CHALLENGE_BONUSES_MODAL_SHOWN_FEATURE_GATE_CR"
 	FeatureGateTemplateIDGmoWildPokemonS2LocationFeatureGate                            FeatureGateTemplateID = "GMO_WILD_POKEMON_S2_LOCATION_FEATURE_GATE"
 	FeatureGateTemplateIDGmoWildPokemonS2LocationServerFeatureGate                      FeatureGateTemplateID = "GMO_WILD_POKEMON_S2_LOCATION_SERVER_FEATURE_GATE"
+	FeatureGateTemplateIDGoogleFitFeatureGate                                           FeatureGateTemplateID = "GOOGLE_FIT_FEATURE_GATE"
 	FeatureGateTemplateIDGrantCheckInBadgeWithoutRewardsFeatureGate                     FeatureGateTemplateID = "GRANT_CHECK_IN_BADGE_WITHOUT_REWARDS_FEATURE_GATE"
 	FeatureGateTemplateIDGymDefaultRaidLevelFeatureGate                                 FeatureGateTemplateID = "GYM_DEFAULT_RAID_LEVEL_FEATURE_GATE"
 	FeatureGateTemplateIDGymSpriteFixFeatureGate                                        FeatureGateTemplateID = "GYM_SPRITE_FIX_FEATURE_GATE"
 	FeatureGateTemplateIDHideUiInMiniorIbfcFeatureGate                                  FeatureGateTemplateID = "HIDE_UI_IN_MINIOR_IBFC_FEATURE_GATE"
+	FeatureGateTemplateIDI18nThrottleRemoteLoadsFeatureGateCr                           FeatureGateTemplateID = "I18N_THROTTLE_REMOTE_LOADS_FEATURE_GATE_CR"
 	FeatureGateTemplateIDImmersiveCatchSummaryFeatureGate                               FeatureGateTemplateID = "IMMERSIVE_CATCH_SUMMARY_FEATURE_GATE"
 	FeatureGateTemplateIDImpersonationStatSyncFeatureGateSr                             FeatureGateTemplateID = "IMPERSONATION_STAT_SYNC_FEATURE_GATE_SR"
 	FeatureGateTemplateIDItemUseSortContextFeatureGate                                  FeatureGateTemplateID = "ITEM_USE_SORT_CONTEXT_FEATURE_GATE"
@@ -101,6 +112,7 @@ const (
 	FeatureGateTemplateIDNeutralAvatarShopItemForceRebuildOptimizationFeatureGate       FeatureGateTemplateID = "NEUTRAL_AVATAR_SHOP_ITEM_FORCE_REBUILD_OPTIMIZATION_FEATURE_GATE"
 	FeatureGateTemplateIDNpcGiftAutoClaimFeatureGate                                    FeatureGateTemplateID = "NPC_GIFT_AUTO_CLAIM_FEATURE_GATE"
 	FeatureGateTemplateIDPairedDeviceHelpFeatureGate                                    FeatureGateTemplateID = "PAIRED_DEVICE_HELP_FEATURE_GATE"
+	FeatureGateTemplateIDPersistedInventorySnapshot                                     FeatureGateTemplateID = "PERSISTED_INVENTORY_SNAPSHOT"
 	FeatureGateTemplateIDPhoneBoothLateSpawnFeatureGateCr                               FeatureGateTemplateID = "PHONE_BOOTH_LATE_SPAWN_FEATURE_GATE_CR"
 	FeatureGateTemplateIDPhotobombTimePortalFutureFeatureGateSr                         FeatureGateTemplateID = "PHOTOBOMB_TIME_PORTAL_FUTURE_FEATURE_GATE_SR"
 	FeatureGateTemplateIDPlayPokemonPoolReuseFeatureGateCr                              FeatureGateTemplateID = "PLAY_POKEMON_POOL_REUSE_FEATURE_GATE_CR"
@@ -109,10 +121,11 @@ const (
 	FeatureGateTemplateIDPokedexDefenderGymFixFeatureGate                               FeatureGateTemplateID = "POKEDEX_DEFENDER_GYM_FIX_FEATURE_GATE"
 	FeatureGateTemplateIDPokedexRegionMaterialMemoryLeakFixFeatureGateCr                FeatureGateTemplateID = "POKEDEX_REGION_MATERIAL_MEMORY_LEAK_FIX_FEATURE_GATE_CR"
 	FeatureGateTemplateIDPokedexScrollingFixFeatureGate                                 FeatureGateTemplateID = "POKEDEX_SCROLLING_FIX_FEATURE_GATE"
+	FeatureGateTemplateIDPokemonInventoryLongHoldDuplicateFavoriteFeatureGateCr         FeatureGateTemplateID = "POKEMON_INVENTORY_LONG_HOLD_DUPLICATE_FAVORITE_FEATURE_GATE_CR"
 	FeatureGateTemplateIDPokemonNameChipFeatureGate                                     FeatureGateTemplateID = "POKEMON_NAME_CHIP_FEATURE_GATE"
-	FeatureGateTemplateIDPokemonSpawnAvoidanceReworkFeatureGate                         FeatureGateTemplateID = "POKEMON_SPAWN_AVOIDANCE_REWORK_FEATURE_GATE"
 	FeatureGateTemplateIDPoolTrimmerFeatureGate                                         FeatureGateTemplateID = "POOL_TRIMMER_FEATURE_GATE"
 	FeatureGateTemplateIDPrivateMaxLobbiesFeatureGate                                   FeatureGateTemplateID = "PRIVATE_MAX_LOBBIES_FEATURE_GATE"
+	FeatureGateTemplateIDProfileBackgroundStateOnOpenFeatureGateCr                      FeatureGateTemplateID = "PROFILE_BACKGROUND_STATE_ON_OPEN_FEATURE_GATE_CR"
 	FeatureGateTemplateIDProfileFtueRewardsBannerRecheckFeatureGate                     FeatureGateTemplateID = "PROFILE_FTUE_REWARDS_BANNER_RECHECK_FEATURE_GATE"
 	FeatureGateTemplateIDQuestProgressAggregationFeatureGateSr                          FeatureGateTemplateID = "QUEST_PROGRESS_AGGREGATION_FEATURE_GATE_SR"
 	FeatureGateTemplateIDQuestTotalDaysCatchResultFixFeatureGate                        FeatureGateTemplateID = "QUEST_TOTAL_DAYS_CATCH_RESULT_FIX_FEATURE_GATE"
@@ -121,17 +134,24 @@ const (
 	FeatureGateTemplateIDRaidcoinMaterialMemoryLeakFixFeatureGateCr                     FeatureGateTemplateID = "RAIDCOIN_MATERIAL_MEMORY_LEAK_FIX_FEATURE_GATE_CR"
 	FeatureGateTemplateIDReapplyMaterialStateDelegateCacheFeatureGateCr                 FeatureGateTemplateID = "REAPPLY_MATERIAL_STATE_DELEGATE_CACHE_FEATURE_GATE_CR"
 	FeatureGateTemplateIDRegisterDeviceFeatureGate                                      FeatureGateTemplateID = "REGISTER_DEVICE_FEATURE_GATE"
+	FeatureGateTemplateIDRemoteRaidInviteNoPassFixFeatureGateCr                         FeatureGateTemplateID = "REMOTE_RAID_INVITE_NO_PASS_FIX_FEATURE_GATE_CR"
 	FeatureGateTemplateIDRemoteTradeImprovementsFeatureGate                             FeatureGateTemplateID = "REMOTE_TRADE_IMPROVEMENTS_FEATURE_GATE"
 	FeatureGateTemplateIDRemoteTradeSpeedGiftFixFeatureGate                             FeatureGateTemplateID = "REMOTE_TRADE_SPEED_GIFT_FIX_FEATURE_GATE"
+	FeatureGateTemplateIDRemoveUnusedRocketHideoutDecorationsFeatureGateCr              FeatureGateTemplateID = "REMOVE_UNUSED_ROCKET_HIDEOUT_DECORATIONS_FEATURE_GATE_CR"
 	FeatureGateTemplateIDReplaySbVfxFeatureGateCr                                       FeatureGateTemplateID = "REPLAY_SB_VFX_FEATURE_GATE_CR"
+	FeatureGateTemplateIDRouteDetailsRestoreGroundDiscFeatureGateCr                     FeatureGateTemplateID = "ROUTE_DETAILS_RESTORE_GROUND_DISC_FEATURE_GATE_CR"
 	FeatureGateTemplateIDRouteTravelQuestProgressAggregationFeatureGateSr               FeatureGateTemplateID = "ROUTE_TRAVEL_QUEST_PROGRESS_AGGREGATION_FEATURE_GATE_SR"
 	FeatureGateTemplateIDRunCellUpdatesBackgroundThreadProcessingFeatureGate            FeatureGateTemplateID = "RUN_CELL_UPDATES_BACKGROUND_THREAD_PROCESSING_FEATURE_GATE"
 	FeatureGateTemplateIDSanitizeAdventureEffectServerOnlyFieldsFeatureGate             FeatureGateTemplateID = "SANITIZE_ADVENTURE_EFFECT_SERVER_ONLY_FIELDS_FEATURE_GATE"
 	FeatureGateTemplateIDSavePlayerSnapshotImmediateReasonFeatureGate                   FeatureGateTemplateID = "SAVE_PLAYER_SNAPSHOT_IMMEDIATE_REASON_FEATURE_GATE"
+	FeatureGateTemplateIDSavedPartyOwnLeagueFeatureGateCr                               FeatureGateTemplateID = "SAVED_PARTY_OWN_LEAGUE_FEATURE_GATE_CR"
+	FeatureGateTemplateIDSchedulerCallbackAllocationsFeatureGate                        FeatureGateTemplateID = "SCHEDULER_CALLBACK_ALLOCATIONS_FEATURE_GATE"
 	FeatureGateTemplateIDSeafGetMapObjectsRateLimiterFeatureGate                        FeatureGateTemplateID = "SEAF_GET_MAP_OBJECTS_RATE_LIMITER_FEATURE_GATE"
 	FeatureGateTemplateIDSkipZeroLevelBadgesFeatureGateSr                               FeatureGateTemplateID = "SKIP_ZERO_LEVEL_BADGES_FEATURE_GATE_SR"
 	FeatureGateTemplateIDSoftSfidaPastDayRecapFeatureGateCr                             FeatureGateTemplateID = "SOFT_SFIDA_PAST_DAY_RECAP_FEATURE_GATE_CR"
 	FeatureGateTemplateIDSoftSfidaWidgetBackgroundColorFeatureGate                      FeatureGateTemplateID = "SOFT_SFIDA_WIDGET_BACKGROUND_COLOR_FEATURE_GATE"
+	FeatureGateTemplateIDSpatialDiscoveryFeatureGate                                    FeatureGateTemplateID = "SPATIAL_DISCOVERY_FEATURE_GATE"
+	FeatureGateTemplateIDSpecialBackgroundRenderTextureFeatureGateCr                    FeatureGateTemplateID = "SPECIAL_BACKGROUND_RENDER_TEXTURE_FEATURE_GATE_CR"
 	FeatureGateTemplateIDStampRallyMiniGameAnimationLockFixFeatureGate                  FeatureGateTemplateID = "STAMP_RALLY_MINI_GAME_ANIMATION_LOCK_FIX_FEATURE_GATE"
 	FeatureGateTemplateIDStampRallyTimeTravelClientFeatureGate                          FeatureGateTemplateID = "STAMP_RALLY_TIME_TRAVEL_CLIENT_FEATURE_GATE"
 	FeatureGateTemplateIDStampRallyTimeTravelServerFeatureGate                          FeatureGateTemplateID = "STAMP_RALLY_TIME_TRAVEL_SERVER_FEATURE_GATE"
@@ -170,11 +190,14 @@ var FeatureGateTemplateIDValues = [...]FeatureGateTemplateID{
 	FeatureGateTemplateIDAcForegroundCatchEncounterFeatureGate,
 	FeatureGateTemplateIDAcForegroundCatchMapFocusFeatureGate,
 	FeatureGateTemplateIDAcForegroundCatchPoiFocusFeatureGate,
+	FeatureGateTemplateIDAcForegroundHiddenIconFeatureGateCr,
 	FeatureGateTemplateIDAcLoBreadChecksFeatureGate,
 	FeatureGateTemplateIDAcLoSocChecksFeatureGate,
+	FeatureGateTemplateIDAddressablesAssetLifetimeFixFeatureGate,
 	FeatureGateTemplateIDAdminGmNiaOpsOnlyFilterAmsFeatureGate,
 	FeatureGateTemplateIDAdvSyncTwoFeatureGate,
 	FeatureGateTemplateIDAdventureEffectsInLobbyFeatureGate,
+	FeatureGateTemplateIDAlwaysUpdateCpLimiterCacheFeatureGateCr,
 	FeatureGateTemplateIDAmsFeatureGate,
 	FeatureGateTemplateIDAmsFrontendFeatureGate,
 	FeatureGateTemplateIDAppraisalFeatureGate,
@@ -188,6 +211,7 @@ var FeatureGateTemplateIDValues = [...]FeatureGateTemplateID{
 	FeatureGateTemplateIDBuddyScreenRendererSlotFeatureGateCr,
 	FeatureGateTemplateIDBuddySwapPlayerSnapshotFeatureGate,
 	FeatureGateTemplateIDBulkHealQuestProgressAggregationFeatureGateSr,
+	FeatureGateTemplateIDCatchLocationPrivacyDisplayFeatureGateCr,
 	FeatureGateTemplateIDCombatAcceptedTurnSwapSuppressionFeatureGateCr,
 	FeatureGateTemplateIDCombatSuppressFastMovePredictionsOnSwapFeatureGate,
 	FeatureGateTemplateIDCombatVnextAllowLateSimultaneousIbfcFeatureGateCr,
@@ -197,6 +221,7 @@ var FeatureGateTemplateIDValues = [...]FeatureGateTemplateID{
 	FeatureGateTemplateIDCombatVnextPlayMissedFmFeatureGate,
 	FeatureGateTemplateIDCombatVnextPreserveAddressableDirtMaterialBugFixFeatureGate,
 	FeatureGateTemplateIDCombatVnextReactToShieldActionResponseFeatureGateCr,
+	FeatureGateTemplateIDCombatVnextRecoverSamePokemonAfterPredictedKoFeatureGateCr,
 	FeatureGateTemplateIDCombatVnextShowMiniorIbfcToastsFeatureGate,
 	FeatureGateTemplateIDCombatVnextStatChangeBatchingFeatureGate,
 	FeatureGateTemplateIDCombatVnextSuppressFmAtCmScreenPointFixFeatureGateCr,
@@ -207,9 +232,12 @@ var FeatureGateTemplateIDValues = [...]FeatureGateTemplateID{
 	FeatureGateTemplateIDConditionStringFeatureGateCr,
 	FeatureGateTemplateIDCutsceneDismissWaitsForPlayedStateFeatureGateCr,
 	FeatureGateTemplateIDDailyEncounterGenerationContextFeatureGate,
+	FeatureGateTemplateIDDeleteLegacyBattleLogsFeatureGateCr,
 	FeatureGateTemplateIDDeprecateVerifyEligibilityFeatureGate,
+	FeatureGateTemplateIDDerivedCullingMaskFeatureGateCr,
 	FeatureGateTemplateIDDetailRendererDuplicateModelsFeatureGate,
 	FeatureGateTemplateIDDisableLegacyNearbyPokemonFeatureGate,
+	FeatureGateTemplateIDDisabledCamReuseDepthTextureFeatureGate,
 	FeatureGateTemplateIDDismissPokedexOnAdventureEffectFeatureGate,
 	FeatureGateTemplateIDDmaxGachaSystemRemovalFeatureGate,
 	FeatureGateTemplateIDDynamicRewardArrowPaddingFeatureGateCr,
@@ -227,14 +255,17 @@ var FeatureGateTemplateIDValues = [...]FeatureGateTemplateID{
 	FeatureGateTemplateIDFortSearchTimeTravelFeatureGateSr,
 	FeatureGateTemplateIDFortStableDataDiffingFeatureGate,
 	FeatureGateTemplateIDFriendshipLevelPageRefreshFeatureGate,
+	FeatureGateTemplateIDGarbageCollectIncrementalFeatureGate,
 	FeatureGateTemplateIDGetGmtAnalysisForPlayerFeatureGate,
 	FeatureGateTemplateIDGlobalChallengeBonusesModalShownFeatureGateCr,
 	FeatureGateTemplateIDGmoWildPokemonS2LocationFeatureGate,
 	FeatureGateTemplateIDGmoWildPokemonS2LocationServerFeatureGate,
+	FeatureGateTemplateIDGoogleFitFeatureGate,
 	FeatureGateTemplateIDGrantCheckInBadgeWithoutRewardsFeatureGate,
 	FeatureGateTemplateIDGymDefaultRaidLevelFeatureGate,
 	FeatureGateTemplateIDGymSpriteFixFeatureGate,
 	FeatureGateTemplateIDHideUiInMiniorIbfcFeatureGate,
+	FeatureGateTemplateIDI18nThrottleRemoteLoadsFeatureGateCr,
 	FeatureGateTemplateIDImmersiveCatchSummaryFeatureGate,
 	FeatureGateTemplateIDImpersonationStatSyncFeatureGateSr,
 	FeatureGateTemplateIDItemUseSortContextFeatureGate,
@@ -263,6 +294,7 @@ var FeatureGateTemplateIDValues = [...]FeatureGateTemplateID{
 	FeatureGateTemplateIDNeutralAvatarShopItemForceRebuildOptimizationFeatureGate,
 	FeatureGateTemplateIDNpcGiftAutoClaimFeatureGate,
 	FeatureGateTemplateIDPairedDeviceHelpFeatureGate,
+	FeatureGateTemplateIDPersistedInventorySnapshot,
 	FeatureGateTemplateIDPhoneBoothLateSpawnFeatureGateCr,
 	FeatureGateTemplateIDPhotobombTimePortalFutureFeatureGateSr,
 	FeatureGateTemplateIDPlayPokemonPoolReuseFeatureGateCr,
@@ -271,10 +303,11 @@ var FeatureGateTemplateIDValues = [...]FeatureGateTemplateID{
 	FeatureGateTemplateIDPokedexDefenderGymFixFeatureGate,
 	FeatureGateTemplateIDPokedexRegionMaterialMemoryLeakFixFeatureGateCr,
 	FeatureGateTemplateIDPokedexScrollingFixFeatureGate,
+	FeatureGateTemplateIDPokemonInventoryLongHoldDuplicateFavoriteFeatureGateCr,
 	FeatureGateTemplateIDPokemonNameChipFeatureGate,
-	FeatureGateTemplateIDPokemonSpawnAvoidanceReworkFeatureGate,
 	FeatureGateTemplateIDPoolTrimmerFeatureGate,
 	FeatureGateTemplateIDPrivateMaxLobbiesFeatureGate,
+	FeatureGateTemplateIDProfileBackgroundStateOnOpenFeatureGateCr,
 	FeatureGateTemplateIDProfileFtueRewardsBannerRecheckFeatureGate,
 	FeatureGateTemplateIDQuestProgressAggregationFeatureGateSr,
 	FeatureGateTemplateIDQuestTotalDaysCatchResultFixFeatureGate,
@@ -283,17 +316,24 @@ var FeatureGateTemplateIDValues = [...]FeatureGateTemplateID{
 	FeatureGateTemplateIDRaidcoinMaterialMemoryLeakFixFeatureGateCr,
 	FeatureGateTemplateIDReapplyMaterialStateDelegateCacheFeatureGateCr,
 	FeatureGateTemplateIDRegisterDeviceFeatureGate,
+	FeatureGateTemplateIDRemoteRaidInviteNoPassFixFeatureGateCr,
 	FeatureGateTemplateIDRemoteTradeImprovementsFeatureGate,
 	FeatureGateTemplateIDRemoteTradeSpeedGiftFixFeatureGate,
+	FeatureGateTemplateIDRemoveUnusedRocketHideoutDecorationsFeatureGateCr,
 	FeatureGateTemplateIDReplaySbVfxFeatureGateCr,
+	FeatureGateTemplateIDRouteDetailsRestoreGroundDiscFeatureGateCr,
 	FeatureGateTemplateIDRouteTravelQuestProgressAggregationFeatureGateSr,
 	FeatureGateTemplateIDRunCellUpdatesBackgroundThreadProcessingFeatureGate,
 	FeatureGateTemplateIDSanitizeAdventureEffectServerOnlyFieldsFeatureGate,
 	FeatureGateTemplateIDSavePlayerSnapshotImmediateReasonFeatureGate,
+	FeatureGateTemplateIDSavedPartyOwnLeagueFeatureGateCr,
+	FeatureGateTemplateIDSchedulerCallbackAllocationsFeatureGate,
 	FeatureGateTemplateIDSeafGetMapObjectsRateLimiterFeatureGate,
 	FeatureGateTemplateIDSkipZeroLevelBadgesFeatureGateSr,
 	FeatureGateTemplateIDSoftSfidaPastDayRecapFeatureGateCr,
 	FeatureGateTemplateIDSoftSfidaWidgetBackgroundColorFeatureGate,
+	FeatureGateTemplateIDSpatialDiscoveryFeatureGate,
+	FeatureGateTemplateIDSpecialBackgroundRenderTextureFeatureGateCr,
 	FeatureGateTemplateIDStampRallyMiniGameAnimationLockFixFeatureGate,
 	FeatureGateTemplateIDStampRallyTimeTravelClientFeatureGate,
 	FeatureGateTemplateIDStampRallyTimeTravelServerFeatureGate,

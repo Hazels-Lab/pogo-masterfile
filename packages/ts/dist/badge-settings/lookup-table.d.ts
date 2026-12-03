@@ -220,6 +220,7 @@ import type {
 	BadgeSettingsEvent0288,
 	BadgeSettingsEvent0289,
 	BadgeSettingsEvent0290,
+	BadgeSettingsEvent0291,
 	BadgeSettingsEvent0295,
 	BadgeSettingsEvolvedTotal,
 	BadgeSettingsGlobalTicketedEvent,
@@ -1341,6 +1342,7 @@ export interface BadgeSettingsLookup {
 	BADGE_EVENT_0288: BadgeSettingsEvent0288;
 	BADGE_EVENT_0289: BadgeSettingsEvent0289;
 	BADGE_EVENT_0290: BadgeSettingsEvent0290;
+	BADGE_EVENT_0291: BadgeSettingsEvent0291;
 	BADGE_EVENT_0295: BadgeSettingsEvent0295;
 	BADGE_EVOLVED_TOTAL: BadgeSettingsEvolvedTotal;
 	BADGE_GLOBAL_TICKETED_EVENT: BadgeSettingsGlobalTicketedEvent;

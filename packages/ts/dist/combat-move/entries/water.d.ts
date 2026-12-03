@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "water", 33 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "water", 34 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -420,6 +420,22 @@ export type CombatMoveV0616MoveSoakFast = S<
 		}
 	>
 >;
+export type CombatMoveVmMoveTempEvolutionMegaV0080PokemonSlowbro = S<
+	CombatMove<
+		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO",
+		{
+			buffs: {
+				buffActivationChance: 1;
+				targetAttackStatStageChange: -1;
+			};
+			energyDelta: -40;
+			power: 45;
+			type: "POKEMON_TYPE_WATER";
+			uniqueId: "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO";
+			vfxName: "chilling_water";
+		}
+	>
+>;
 export type CombatMoveVmMoveTempEvolutionMegaV0121PokemonStarmie = S<
 	CombatMove<
 		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE",
@@ -481,5 +497,6 @@ export type CombatMoveWaterMasterfileEntry =
 	| CombatMoveV0592MoveSnipeShot
 	| CombatMoveV0593MoveDive
 	| CombatMoveV0616MoveSoakFast
+	| CombatMoveVmMoveTempEvolutionMegaV0080PokemonSlowbro
 	| CombatMoveVmMoveTempEvolutionMegaV0121PokemonStarmie
 	| CombatMoveVmMoveTempEvolutionMegaV0658PokemonGreninja;

@@ -87,6 +87,7 @@ import type {
 	ItemSettingsItemEventTicketS23202612ToGift,
 	ItemSettingsItemEventTicketS25202601,
 	ItemSettingsItemEventTicketS25202602,
+	ItemSettingsItemEventTicketS25202604,
 	ItemSettingsItemEventTicketS25202616,
 	ItemSettingsItemEvergreenTicket,
 	ItemSettingsItemEvergreenTicketToGift,
@@ -270,6 +271,7 @@ export interface ItemSettingsLookup {
 	ITEM_EVENT_TICKET_S24_SEP_26_CATCH: ItemSettingsItemEventTicketS24Sep26Catch;
 	ITEM_EVENT_TICKET_S25_2026_01: ItemSettingsItemEventTicketS25202601;
 	ITEM_EVENT_TICKET_S25_2026_02: ItemSettingsItemEventTicketS25202602;
+	ITEM_EVENT_TICKET_S25_2026_04: ItemSettingsItemEventTicketS25202604;
 	ITEM_EVENT_TICKET_S25_2026_16: ItemSettingsItemEventTicketS25202616;
 	ITEM_EVERGREEN_TICKET: ItemSettingsItemEvergreenTicket;
 	ITEM_EVERGREEN_TICKET_TO_GIFT: ItemSettingsItemEvergreenTicketToGift;

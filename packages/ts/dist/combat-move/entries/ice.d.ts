@@ -191,7 +191,7 @@ export type CombatMoveV0391MoveTripleAxel = S<
 				attackerAttackStatStageChange: 1;
 				buffActivationChance: 1;
 			};
-			energyDelta: -45;
+			energyDelta: -40;
 			power: 60;
 			type: "POKEMON_TYPE_ICE";
 			uniqueId: "TRIPLE_AXEL";

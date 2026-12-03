@@ -10444,7 +10444,7 @@ export type PokemonSettingsV0398PokemonStaraptor = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["BRAVE_BIRD", "HEAT_WAVE", "CLOSE_COMBAT", "FLY"];
+			cinematicMoves: ["BRAVE_BIRD", "HEAT_WAVE", "CLOSE_COMBAT", "FLY", "BLAZE_KICK"];
 			eliteQuickMove: ["GUST_FAST"];
 			encounter: {
 				attackProbability: 0.2;
@@ -10555,7 +10555,7 @@ export type PokemonSettingsV0398PokemonStaraptorNormal = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["BRAVE_BIRD", "HEAT_WAVE", "CLOSE_COMBAT", "FLY"];
+			cinematicMoves: ["BRAVE_BIRD", "HEAT_WAVE", "CLOSE_COMBAT", "FLY", "BLAZE_KICK"];
 			eliteQuickMove: ["GUST_FAST"];
 			encounter: {
 				attackProbability: 0.2;
@@ -18570,7 +18570,7 @@ export type PokemonSettingsV0780PokemonDrampa = S<
 				cylinderHeightM: 1.4;
 				cylinderRadiusM: 1.3;
 			};
-			cinematicMoves: ["OUTRAGE", "DRAGON_PULSE", "FLY", "SWIFT"];
+			cinematicMoves: ["OUTRAGE", "DRAGON_PULSE", "FLY", "SWIFT", "HEAT_WAVE"];
 			encounter: {
 				attackProbability: 0.1;
 				cameraDistance: 4;
@@ -18627,7 +18627,7 @@ export type PokemonSettingsV0780PokemonDrampaNormal = S<
 				cylinderHeightM: 1.4;
 				cylinderRadiusM: 1.3;
 			};
-			cinematicMoves: ["OUTRAGE", "DRAGON_PULSE", "FLY", "SWIFT"];
+			cinematicMoves: ["OUTRAGE", "DRAGON_PULSE", "FLY", "SWIFT", "HEAT_WAVE"];
 			encounter: {
 				attackProbability: 0.1;
 				cameraDistance: 4;

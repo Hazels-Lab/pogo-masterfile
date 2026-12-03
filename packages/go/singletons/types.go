@@ -1078,8 +1078,7 @@ type MainMenuChanges struct {
 }
 
 type MapDisplaySettings struct {
-	ShowEnhancedSky bool   `json:"showEnhancedSky"`
-	SkyEffectName   string `json:"skyEffectName"`
+	ShowEnhancedSky bool `json:"showEnhancedSky"`
 }
 
 type MapObjectCollisionAvoidanceSettings struct {
@@ -2169,7 +2168,7 @@ type VnextBattleConfig struct {
 }
 
 type VsSeekerClientSettings struct {
-	AllowedVsSeekerLeagueTemplateId [2]string `json:"allowedVsSeekerLeagueTemplateId"`
+	AllowedVsSeekerLeagueTemplateId [3]string `json:"allowedVsSeekerLeagueTemplateId"`
 }
 
 type VsSeekerScheduleSettingsVsSeekerSchedules struct {
@@ -2182,6 +2181,12 @@ type VsSeekerScheduleSettingsVsSeekerSchedulesV2 struct {
 	EndTimeMs                string    `json:"endTimeMs"`
 	StartTimeMs              string    `json:"startTimeMs"`
 	VsSeekerLeagueTempalteId [2]string `json:"vsSeekerLeagueTempalteId"`
+}
+
+type VsSeekerScheduleSettingsVsSeekerSchedulesV3 struct {
+	EndTimeMs                string    `json:"endTimeMs"`
+	StartTimeMs              string    `json:"startTimeMs"`
+	VsSeekerLeagueTempalteId [4]string `json:"vsSeekerLeagueTempalteId"`
 }
 
 type VsSeekerScheduleSettingsSeasonSchedules struct {

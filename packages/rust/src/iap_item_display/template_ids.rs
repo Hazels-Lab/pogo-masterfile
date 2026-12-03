@@ -515,6 +515,12 @@ pub enum IapItemDisplayTemplateId {
     BundleZoruamakegood2022,
     #[serde(rename = "bundle.zzraid.1")]
     BundleZzraid1,
+    #[serde(rename = "december1_2026_deluxe_event_pass_track_unlock")]
+    December12026DeluxeEventPassTrackUnlock,
+    #[serde(rename = "december1_2026_deluxe_event_pass_track_unlock_plus_points")]
+    December12026DeluxeEventPassTrackUnlockPlusPoints,
+    #[serde(rename = "december1_2026_deluxe_event_pass_track_unlock_redirect")]
+    December12026DeluxeEventPassTrackUnlockRedirect,
     #[serde(rename = "diademuertos")]
     Diademuertos,
     #[serde(rename = "EVENT_PASS_MONTH1_SEASON_STORE_REDIRECT")]
@@ -575,8 +581,14 @@ pub enum IapItemDisplayTemplateId {
     Maxrevive3,
     #[serde(rename = "maxrevive.6")]
     Maxrevive6,
+    #[serde(rename = "month1_deluxe_event_pass_track_redirect")]
+    Month1DeluxeEventPassTrackRedirect,
+    #[serde(rename = "month1_deluxe_event_pass_track_unlock")]
+    Month1DeluxeEventPassTrackUnlock,
     #[serde(rename = "MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK")]
     Month1DeluxeEventPassTrackUnlock,
+    #[serde(rename = "month1_deluxe_event_pass_track_unlock_plus_points")]
+    Month1DeluxeEventPassTrackUnlockPlusPoints,
     #[serde(rename = "MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS")]
     Month1DeluxeEventPassTrackUnlockPlusPoints,
     #[serde(rename = "month3_deluxe_event_pass_track_redirect")]

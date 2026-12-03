@@ -7156,7 +7156,7 @@ export type PokemonSettingsV0460PokemonAbomasnow = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["BLIZZARD", "ENERGY_BALL", "OUTRAGE", "WEATHER_BALL_ICE", "ICY_WIND"];
+			cinematicMoves: ["BLIZZARD", "ENERGY_BALL", "OUTRAGE", "WEATHER_BALL_ICE", "ICY_WIND", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.2;
 				attackTimerS: 29;
@@ -7264,7 +7264,7 @@ export type PokemonSettingsV0460PokemonAbomasnowNormal = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["BLIZZARD", "ENERGY_BALL", "OUTRAGE", "WEATHER_BALL_ICE", "ICY_WIND"];
+			cinematicMoves: ["BLIZZARD", "ENERGY_BALL", "OUTRAGE", "WEATHER_BALL_ICE", "ICY_WIND", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.2;
 				attackTimerS: 29;

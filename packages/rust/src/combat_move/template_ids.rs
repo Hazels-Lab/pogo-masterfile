@@ -665,6 +665,8 @@ pub enum CombatMoveTemplateId {
     CombatVmMoveTempEvolutionMegaV0036PokemonClefable,
     #[serde(rename = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL")]
     CombatVmMoveTempEvolutionMegaV0071PokemonVictreebel,
+    #[serde(rename = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO")]
+    CombatVmMoveTempEvolutionMegaV0080PokemonSlowbro,
     #[serde(rename = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE")]
     CombatVmMoveTempEvolutionMegaV0121PokemonStarmie,
     #[serde(rename = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE")]

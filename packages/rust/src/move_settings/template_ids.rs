@@ -673,6 +673,8 @@ pub enum MoveSettingsTemplateId {
     VmMoveTempEvolutionMegaV0036PokemonClefable,
     #[serde(rename = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL")]
     VmMoveTempEvolutionMegaV0071PokemonVictreebel,
+    #[serde(rename = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO")]
+    VmMoveTempEvolutionMegaV0080PokemonSlowbro,
     #[serde(rename = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE")]
     VmMoveTempEvolutionMegaV0121PokemonStarmie,
     #[serde(rename = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE")]

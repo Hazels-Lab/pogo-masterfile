@@ -127,7 +127,7 @@ export type CombatMoveV0367MoveBrutalSwing = S<
 		"COMBAT_V0367_MOVE_BRUTAL_SWING",
 		{
 			energyDelta: -35;
-			power: 55;
+			power: 60;
 			type: "POKEMON_TYPE_DARK";
 			uniqueId: "BRUTAL_SWING";
 			vfxName: "brutal_swing";

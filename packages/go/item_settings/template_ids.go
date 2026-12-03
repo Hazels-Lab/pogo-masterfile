@@ -91,6 +91,7 @@ const (
 	ItemSettingsTemplateIDItemEventTicketS24Sep26Catch           ItemSettingsTemplateID = "ITEM_EVENT_TICKET_S24_SEP_26_CATCH"
 	ItemSettingsTemplateIDItemEventTicketS25202601               ItemSettingsTemplateID = "ITEM_EVENT_TICKET_S25_2026_01"
 	ItemSettingsTemplateIDItemEventTicketS25202602               ItemSettingsTemplateID = "ITEM_EVENT_TICKET_S25_2026_02"
+	ItemSettingsTemplateIDItemEventTicketS25202604               ItemSettingsTemplateID = "ITEM_EVENT_TICKET_S25_2026_04"
 	ItemSettingsTemplateIDItemEventTicketS25202616               ItemSettingsTemplateID = "ITEM_EVENT_TICKET_S25_2026_16"
 	ItemSettingsTemplateIDItemEvergreenTicket                    ItemSettingsTemplateID = "ITEM_EVERGREEN_TICKET"
 	ItemSettingsTemplateIDItemEvergreenTicketToGift              ItemSettingsTemplateID = "ITEM_EVERGREEN_TICKET_TO_GIFT"
@@ -274,6 +275,7 @@ var ItemSettingsTemplateIDValues = [...]ItemSettingsTemplateID{
 	ItemSettingsTemplateIDItemEventTicketS24Sep26Catch,
 	ItemSettingsTemplateIDItemEventTicketS25202601,
 	ItemSettingsTemplateIDItemEventTicketS25202602,
+	ItemSettingsTemplateIDItemEventTicketS25202604,
 	ItemSettingsTemplateIDItemEventTicketS25202616,
 	ItemSettingsTemplateIDItemEvergreenTicket,
 	ItemSettingsTemplateIDItemEvergreenTicketToGift,

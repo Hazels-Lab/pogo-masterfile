@@ -1,23 +1,44 @@
-// Generated from Pokémon GO masterfile — group "iapItemDisplay", split "global-event-ticket", 6 entries.
+// Generated from Pokémon GO masterfile — group "iapItemDisplay", split "global-event-ticket", 8 entries.
 
 import type { S } from "../../_utils";
 import type { IapItemDisplay } from "../types";
 
+export type IapItemDisplayDecember12026DeluxeEventPassTrackUnlockRedirect = S<
+	IapItemDisplay<
+		"december1_2026_deluxe_event_pass_track_unlock_redirect",
+		{
+			category: "IAP_CATEGORY_GLOBAL_EVENT_TICKET";
+			description: "deluxe_event_pass_track_unlock_description";
+			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa04832af_PGO-MCS_Tropical_Paradise_Pyukumuku_TICKET_v1-1024x576.jpg";
+			sku: "pgorelease.december1_2026_deluxe_event_pass_track_unlock_redirect";
+			skuDisableTime: "2026-12-09T20:00:00";
+			skuDisableTimeUtcMs: "1796846400000";
+			skuEnableTime: "2026-09-01T00:00:00";
+			skuEnableTimeUtcMs: "1788220800000";
+			sortOrder: 1;
+			title: "live_ops_event_pass_2026_tropical_paradise_deluxe_track_title";
+			useEnvironmentPrefix: true;
+		}
+	>
+>;
 export type IapItemDisplayGeneral1Ticket5 = S<
 	IapItemDisplay<
 		"general1.ticket.5",
 		{
 			category: "IAP_CATEGORY_GLOBAL_EVENT_TICKET";
-			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F93565839_PGO-MCS_Clefable_Super_Mega_Raid_Day_v1-1024x576.jpg";
+			hidden: true;
+			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fpgo-entei-shadow-raid-day-2026-nologo.jpg";
 			sku: "pgorelease.general1.ticket.5";
-			skuDisableTime: "2026-11-28T17:00:00";
-			skuDisableTimeUtcMs: "1795885200000";
+			skuDisableTime: "2026-05-02T17:00:00";
+			skuDisableTimeUtcMs: "1777741200000";
 			skuEnableTime: "2019-03-14T08:00:00";
 			skuEnableTimeUtcMs: "1552550400000";
 			sortOrder: 2;
-			spriteId: "general2.ticket.5";
-			title: "general2.ticket.5_MegaClefableRaidDay";
+			spriteId: "general1.ticket.5";
+			title: "general1.ticket.5.ENTEI_SHADOW_RAID_DAY";
 			useEnvironmentPrefix: true;
+			webstoreSkuId: "web-shadow-entei-raid-box-ultra";
+			webstoreSkuPriceE6: 4990000;
 		}
 	>
 >;
@@ -76,6 +97,24 @@ export type IapItemDisplayGotourticket1 = S<
 		}
 	>
 >;
+export type IapItemDisplayMonth1DeluxeEventPassTrackRedirect = S<
+	IapItemDisplay<
+		"month1_deluxe_event_pass_track_redirect",
+		{
+			category: "IAP_CATEGORY_GLOBAL_EVENT_TICKET";
+			description: "deluxe_event_pass_track_unlock_description";
+			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F913b0f4f_PGO-MCS_GO_Pass_December_2026_Timed_Incubator_1024x576.jpg";
+			sku: "pgorelease.month1_deluxe_event_pass_track_redirect";
+			skuDisableTime: "2027-01-07T20:00:00";
+			skuDisableTimeUtcMs: "1799352000000";
+			skuEnableTime: "2025-12-01T10:00:00";
+			skuEnableTimeUtcMs: "1764583200000";
+			sortOrder: 1;
+			title: "season_pass_premium_track_title_dec";
+			useEnvironmentPrefix: true;
+		}
+	>
+>;
 export type IapItemDisplayMonth3DeluxeEventPassTrackRedirect = S<
 	IapItemDisplay<
 		"month3_deluxe_event_pass_track_redirect",
@@ -114,9 +153,11 @@ export type IapItemDisplayNovember12026DeluxeEventPassTrackUnlockRedirect = S<
 >;
 
 export type IapItemDisplayGlobalEventTicketMasterfileEntry =
+	| IapItemDisplayDecember12026DeluxeEventPassTrackUnlockRedirect
 	| IapItemDisplayGeneral1Ticket5
 	| IapItemDisplayGeneral2Ticket3
 	| IapItemDisplayGeneral2Ticket11
 	| IapItemDisplayGotourticket1
+	| IapItemDisplayMonth1DeluxeEventPassTrackRedirect
 	| IapItemDisplayMonth3DeluxeEventPassTrackRedirect
 	| IapItemDisplayNovember12026DeluxeEventPassTrackUnlockRedirect;

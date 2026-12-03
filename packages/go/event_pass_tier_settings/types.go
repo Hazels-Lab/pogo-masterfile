@@ -28,8 +28,9 @@ type EventPassTierSettingsNeutralAvatarItemTemplate struct {
 }
 
 type EventPassTierSettingsPlayerAttribute struct {
-	DurationMins uint64 `json:"durationMins"`
-	Key          string `json:"key"`
+	DurationMins uint64  `json:"durationMins"`
+	Key          string  `json:"key"`
+	Value        *string `json:"value,omitempty"`
 }
 
 type EventPassTierSettingsPokemonDisplay struct {

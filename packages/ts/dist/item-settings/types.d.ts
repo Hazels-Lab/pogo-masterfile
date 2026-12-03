@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "itemSettings", 180 entries (structural types).
+// Generated from Pokémon GO masterfile — group "itemSettings", 181 entries (structural types).
 
 import type { W } from "../_utils";
 
@@ -44,6 +44,7 @@ export interface ItemSettingsData {
 		| "ITEM_CATEGORY_UTILITES"
 		| "ITEM_CATEGORY_XP_BOOST";
 	descriptionOverride?:
+		| "chingling_hatch_day_ticket_description"
 		| "inteleon_gmax_2026_ticket_description"
 		| "item_event_ticket_02_desc_catch_mastery_Phantump"
 		| "item_event_ticket_02_details_CATCH_MASTERY_ORICORIO"
@@ -143,6 +144,7 @@ export interface ItemSettingsData {
 		backgroundImageUrl?:
 			| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F0ba8ff0a_20260508_pgo_s23_megarayquaza_1024x576_nologo.jpg"
 			| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F19ec3f96_PGO-MCS_GO_Tour_2027_Shiny_Poipole_v2-1025x512.jpg"
+			| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F22d3d834_PGO-MCS_Chingling_Hatch_Day_v3_1024x576.jpg"
 			| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F97c2eaee_PGO-MCS_Raichu_Super_Mega_Raid_Day_v3-1024x576-nologo.jpg"
 			| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F440cb25d_PGO-MCS_Sandile_Hatch_Day_v1-1024x576%20No%20Logo.png"
 			| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F452fd1a0_PGO-MCS_Chandelure_Super_Mega_Raid_Day_v3_1024x576.jpg"
@@ -216,6 +218,7 @@ export interface ItemSettingsData {
 			| "1796490000000"
 			| "1797195600000"
 			| "1797422400000"
+			| "1798304400000"
 			| "1803837600000";
 		clientEventStartTimeUtcMs:
 			| "1696845600000"
@@ -259,13 +262,15 @@ export interface ItemSettingsData {
 			| "1796112000000"
 			| "1796479200000"
 			| "1797066000000"
+			| "1798282800000"
 			| "1803722400000";
-		cnnkfighcfj?: "community_day_Dec2026_event_name";
+		cnnkfighcfj?: "chingling_hatch_day_event_name" | "community_day_Dec2026_event_name" | "inteleon_gmax_2026_event_title";
 		conflictStoryQuestIds?: ["RERUN_MASTERWORK_SHINY_SHAYMIN_SET_0_HEADER", "MASTERWORK_SHINY_SHAYMIN_SET_0_HEADER"];
 		detailsLinkKey?:
 			| "details_link_key"
 			| "details_link_key_10th_anniversary"
 			| "details_link_key_CD_Dec2026"
+			| "details_link_key_chingling_hatch_day_2026Dec"
 			| "details_link_key_dmax_sinnoh_lake_max_battle"
 			| "details_link_key_ENTEI_SHADOW_RAID_DAY"
 			| "details_link_key_fashion_raid_day"
@@ -292,6 +297,7 @@ export interface ItemSettingsData {
 		eventBannerUrl?:
 			| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F0ba8ff0a_20260508_pgo_s23_megarayquaza_1024x576_nologo.jpg"
 			| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F19ec3f96_PGO-MCS_GO_Tour_2027_Shiny_Poipole_v2-1025x512.jpg"
+			| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F22d3d834_PGO-MCS_Chingling_Hatch_Day_v3_1024x576.jpg"
 			| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F31e2d68a_PGO-MCS_CD_December_Recap_2026_v5-1024x576.jpg"
 			| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F97c2eaee_PGO-MCS_Raichu_Super_Mega_Raid_Day_v3-1024x576-nologo.jpg"
 			| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F440cb25d_PGO-MCS_Sandile_Hatch_Day_v1-1024x576%20No%20Logo.png"
@@ -398,6 +404,7 @@ export interface ItemSettingsData {
 			| "2026-12-05T17:00:00"
 			| "2026-12-13T21:00:00"
 			| "2026-12-16T12:00:00"
+			| "2026-12-26T17:00:00"
 			| "2027-02-28T18:00:00";
 		eventStartTime:
 			| "2023-10-09T10:00:00"
@@ -441,6 +448,7 @@ export interface ItemSettingsData {
 			| "2026-12-01T08:00:00"
 			| "2026-12-05T14:00:00"
 			| "2026-12-12T09:00:00"
+			| "2026-12-26T11:00:00"
 			| "2027-02-27T10:00:00";
 		giftable?: boolean;
 		giftItem?:
@@ -570,6 +578,7 @@ export interface ItemSettingsData {
 			type: "AVATAR_CLOTHING" | "CANDY" | "EXPERIENCE" | "ITEM" | "POKEMON_ENCOUNTER" | "STARDUST";
 		}>;
 		itemBagDescriptionKey:
+			| "chingling_hatch_day_ticket_details"
 			| "inteleon_gmax_2026_ticket_details"
 			| "item_battle_pass_ticket_desc"
 			| "item_event_ticket_02_desc_CATCH_MASTERY_ORICORIO"
@@ -619,6 +628,7 @@ export interface ItemSettingsData {
 			| "item_ticket_city_safari_01_desc"
 			| "item_ticket_city_safari_02_desc";
 		textRewardsKey?:
+			| "chingling_hatch_day_ticket_rewards"
 			| "inteleon_gmax_2026_ticket_rewards"
 			| "text_rewards_key_10THPARTY0726"
 			| "text_rewards_key_CATCH_MASTERY_ORICORIO"
@@ -733,6 +743,7 @@ export interface ItemSettingsData {
 		| "ITEM_TYPE_TEAM_CHANGE"
 		| "ITEM_TYPE_XP_BOOST";
 	nameOverride?:
+		| "chingling_hatch_day_ticket_title"
 		| "general1.ticket_CD_Dec2026_title"
 		| "general1.ticket_CD_Frigibax26_title"
 		| "general1.ticket_CD_Nickit26_title"
@@ -791,7 +802,7 @@ export interface ItemSettingsData {
 	};
 	timePeriodCounters?: {
 		playerActivity: {
-			limit?: number;
+			limit: number;
 		};
 	};
 	xpBoost?: {

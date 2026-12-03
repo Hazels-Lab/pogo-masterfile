@@ -13,16 +13,22 @@ pub enum FeatureGateTemplateId {
     AcForegroundCatchMapFocusFeatureGate,
     #[serde(rename = "AC_FOREGROUND_CATCH_POI_FOCUS_FEATURE_GATE")]
     AcForegroundCatchPoiFocusFeatureGate,
+    #[serde(rename = "AC_FOREGROUND_HIDDEN_ICON_FEATURE_GATE_CR")]
+    AcForegroundHiddenIconFeatureGateCr,
     #[serde(rename = "AC_LO_BREAD_CHECKS_FEATURE_GATE")]
     AcLoBreadChecksFeatureGate,
     #[serde(rename = "AC_LO_SOC_CHECKS_FEATURE_GATE")]
     AcLoSocChecksFeatureGate,
+    #[serde(rename = "ADDRESSABLES_ASSET_LIFETIME_FIX_FEATURE_GATE")]
+    AddressablesAssetLifetimeFixFeatureGate,
     #[serde(rename = "ADMIN_GM_NIA_OPS_ONLY_FILTER_AMS_FEATURE_GATE")]
     AdminGmNiaOpsOnlyFilterAmsFeatureGate,
     #[serde(rename = "ADV_SYNC_TWO_FEATURE_GATE")]
     AdvSyncTwoFeatureGate,
     #[serde(rename = "ADVENTURE_EFFECTS_IN_LOBBY_FEATURE_GATE")]
     AdventureEffectsInLobbyFeatureGate,
+    #[serde(rename = "ALWAYS_UPDATE_CP_LIMITER_CACHE_FEATURE_GATE_CR")]
+    AlwaysUpdateCpLimiterCacheFeatureGateCr,
     #[serde(rename = "AMS_FEATURE_GATE")]
     AmsFeatureGate,
     #[serde(rename = "AMS_FRONTEND_FEATURE_GATE")]
@@ -49,6 +55,8 @@ pub enum FeatureGateTemplateId {
     BuddySwapPlayerSnapshotFeatureGate,
     #[serde(rename = "BULK_HEAL_QUEST_PROGRESS_AGGREGATION_FEATURE_GATE_SR")]
     BulkHealQuestProgressAggregationFeatureGateSr,
+    #[serde(rename = "CATCH_LOCATION_PRIVACY_DISPLAY_FEATURE_GATE_CR")]
+    CatchLocationPrivacyDisplayFeatureGateCr,
     #[serde(rename = "COMBAT_ACCEPTED_TURN_SWAP_SUPPRESSION_FEATURE_GATE_CR")]
     CombatAcceptedTurnSwapSuppressionFeatureGateCr,
     #[serde(rename = "COMBAT_SUPPRESS_FAST_MOVE_PREDICTIONS_ON_SWAP_FEATURE_GATE")]
@@ -67,6 +75,8 @@ pub enum FeatureGateTemplateId {
     CombatVnextPreserveAddressableDirtMaterialBugFixFeatureGate,
     #[serde(rename = "COMBAT_VNEXT_REACT_TO_SHIELD_ACTION_RESPONSE_FEATURE_GATE_CR")]
     CombatVnextReactToShieldActionResponseFeatureGateCr,
+    #[serde(rename = "COMBAT_VNEXT_RECOVER_SAME_POKEMON_AFTER_PREDICTED_KO_FEATURE_GATE_CR")]
+    CombatVnextRecoverSamePokemonAfterPredictedKoFeatureGateCr,
     #[serde(rename = "COMBAT_VNEXT_SHOW_MINIOR_IBFC_TOASTS_FEATURE_GATE")]
     CombatVnextShowMiniorIbfcToastsFeatureGate,
     #[serde(rename = "COMBAT_VNEXT_STAT_CHANGE_BATCHING_FEATURE_GATE")]
@@ -87,12 +97,18 @@ pub enum FeatureGateTemplateId {
     CutsceneDismissWaitsForPlayedStateFeatureGateCr,
     #[serde(rename = "DAILY_ENCOUNTER_GENERATION_CONTEXT_FEATURE_GATE")]
     DailyEncounterGenerationContextFeatureGate,
+    #[serde(rename = "DELETE_LEGACY_BATTLE_LOGS_FEATURE_GATE_CR")]
+    DeleteLegacyBattleLogsFeatureGateCr,
     #[serde(rename = "DEPRECATE_VERIFY_ELIGIBILITY_FEATURE_GATE")]
     DeprecateVerifyEligibilityFeatureGate,
+    #[serde(rename = "DERIVED_CULLING_MASK_FEATURE_GATE_CR")]
+    DerivedCullingMaskFeatureGateCr,
     #[serde(rename = "DETAIL_RENDERER_DUPLICATE_MODELS_FEATURE_GATE")]
     DetailRendererDuplicateModelsFeatureGate,
     #[serde(rename = "DISABLE_LEGACY_NEARBY_POKEMON_FEATURE_GATE")]
     DisableLegacyNearbyPokemonFeatureGate,
+    #[serde(rename = "DISABLED_CAM_REUSE_DEPTH_TEXTURE_FEATURE_GATE")]
+    DisabledCamReuseDepthTextureFeatureGate,
     #[serde(rename = "DISMISS_POKEDEX_ON_ADVENTURE_EFFECT_FEATURE_GATE")]
     DismissPokedexOnAdventureEffectFeatureGate,
     #[serde(rename = "DMAX_GACHA_SYSTEM_REMOVAL_FEATURE_GATE")]
@@ -127,6 +143,8 @@ pub enum FeatureGateTemplateId {
     FortStableDataDiffingFeatureGate,
     #[serde(rename = "FRIENDSHIP_LEVEL_PAGE_REFRESH_FEATURE_GATE")]
     FriendshipLevelPageRefreshFeatureGate,
+    #[serde(rename = "GARBAGE_COLLECT_INCREMENTAL_FEATURE_GATE")]
+    GarbageCollectIncrementalFeatureGate,
     #[serde(rename = "GET_GMT_ANALYSIS_FOR_PLAYER_FEATURE_GATE")]
     GetGmtAnalysisForPlayerFeatureGate,
     #[serde(rename = "GLOBAL_CHALLENGE_BONUSES_MODAL_SHOWN_FEATURE_GATE_CR")]
@@ -135,6 +153,8 @@ pub enum FeatureGateTemplateId {
     GmoWildPokemonS2LocationFeatureGate,
     #[serde(rename = "GMO_WILD_POKEMON_S2_LOCATION_SERVER_FEATURE_GATE")]
     GmoWildPokemonS2LocationServerFeatureGate,
+    #[serde(rename = "GOOGLE_FIT_FEATURE_GATE")]
+    GoogleFitFeatureGate,
     #[serde(rename = "GRANT_CHECK_IN_BADGE_WITHOUT_REWARDS_FEATURE_GATE")]
     GrantCheckInBadgeWithoutRewardsFeatureGate,
     #[serde(rename = "GYM_DEFAULT_RAID_LEVEL_FEATURE_GATE")]
@@ -143,6 +163,8 @@ pub enum FeatureGateTemplateId {
     GymSpriteFixFeatureGate,
     #[serde(rename = "HIDE_UI_IN_MINIOR_IBFC_FEATURE_GATE")]
     HideUiInMiniorIbfcFeatureGate,
+    #[serde(rename = "I18N_THROTTLE_REMOTE_LOADS_FEATURE_GATE_CR")]
+    I18nThrottleRemoteLoadsFeatureGateCr,
     #[serde(rename = "IMMERSIVE_CATCH_SUMMARY_FEATURE_GATE")]
     ImmersiveCatchSummaryFeatureGate,
     #[serde(rename = "IMPERSONATION_STAT_SYNC_FEATURE_GATE_SR")]
@@ -199,6 +221,8 @@ pub enum FeatureGateTemplateId {
     NpcGiftAutoClaimFeatureGate,
     #[serde(rename = "PAIRED_DEVICE_HELP_FEATURE_GATE")]
     PairedDeviceHelpFeatureGate,
+    #[serde(rename = "PERSISTED_INVENTORY_SNAPSHOT")]
+    PersistedInventorySnapshot,
     #[serde(rename = "PHONE_BOOTH_LATE_SPAWN_FEATURE_GATE_CR")]
     PhoneBoothLateSpawnFeatureGateCr,
     #[serde(rename = "PHOTOBOMB_TIME_PORTAL_FUTURE_FEATURE_GATE_SR")]
@@ -215,14 +239,16 @@ pub enum FeatureGateTemplateId {
     PokedexRegionMaterialMemoryLeakFixFeatureGateCr,
     #[serde(rename = "POKEDEX_SCROLLING_FIX_FEATURE_GATE")]
     PokedexScrollingFixFeatureGate,
+    #[serde(rename = "POKEMON_INVENTORY_LONG_HOLD_DUPLICATE_FAVORITE_FEATURE_GATE_CR")]
+    PokemonInventoryLongHoldDuplicateFavoriteFeatureGateCr,
     #[serde(rename = "POKEMON_NAME_CHIP_FEATURE_GATE")]
     PokemonNameChipFeatureGate,
-    #[serde(rename = "POKEMON_SPAWN_AVOIDANCE_REWORK_FEATURE_GATE")]
-    PokemonSpawnAvoidanceReworkFeatureGate,
     #[serde(rename = "POOL_TRIMMER_FEATURE_GATE")]
     PoolTrimmerFeatureGate,
     #[serde(rename = "PRIVATE_MAX_LOBBIES_FEATURE_GATE")]
     PrivateMaxLobbiesFeatureGate,
+    #[serde(rename = "PROFILE_BACKGROUND_STATE_ON_OPEN_FEATURE_GATE_CR")]
+    ProfileBackgroundStateOnOpenFeatureGateCr,
     #[serde(rename = "PROFILE_FTUE_REWARDS_BANNER_RECHECK_FEATURE_GATE")]
     ProfileFtueRewardsBannerRecheckFeatureGate,
     #[serde(rename = "QUEST_PROGRESS_AGGREGATION_FEATURE_GATE_SR")]
@@ -239,12 +265,18 @@ pub enum FeatureGateTemplateId {
     ReapplyMaterialStateDelegateCacheFeatureGateCr,
     #[serde(rename = "REGISTER_DEVICE_FEATURE_GATE")]
     RegisterDeviceFeatureGate,
+    #[serde(rename = "REMOTE_RAID_INVITE_NO_PASS_FIX_FEATURE_GATE_CR")]
+    RemoteRaidInviteNoPassFixFeatureGateCr,
     #[serde(rename = "REMOTE_TRADE_IMPROVEMENTS_FEATURE_GATE")]
     RemoteTradeImprovementsFeatureGate,
     #[serde(rename = "REMOTE_TRADE_SPEED_GIFT_FIX_FEATURE_GATE")]
     RemoteTradeSpeedGiftFixFeatureGate,
+    #[serde(rename = "REMOVE_UNUSED_ROCKET_HIDEOUT_DECORATIONS_FEATURE_GATE_CR")]
+    RemoveUnusedRocketHideoutDecorationsFeatureGateCr,
     #[serde(rename = "REPLAY_SB_VFX_FEATURE_GATE_CR")]
     ReplaySbVfxFeatureGateCr,
+    #[serde(rename = "ROUTE_DETAILS_RESTORE_GROUND_DISC_FEATURE_GATE_CR")]
+    RouteDetailsRestoreGroundDiscFeatureGateCr,
     #[serde(rename = "ROUTE_TRAVEL_QUEST_PROGRESS_AGGREGATION_FEATURE_GATE_SR")]
     RouteTravelQuestProgressAggregationFeatureGateSr,
     #[serde(rename = "RUN_CELL_UPDATES_BACKGROUND_THREAD_PROCESSING_FEATURE_GATE")]
@@ -253,6 +285,10 @@ pub enum FeatureGateTemplateId {
     SanitizeAdventureEffectServerOnlyFieldsFeatureGate,
     #[serde(rename = "SAVE_PLAYER_SNAPSHOT_IMMEDIATE_REASON_FEATURE_GATE")]
     SavePlayerSnapshotImmediateReasonFeatureGate,
+    #[serde(rename = "SAVED_PARTY_OWN_LEAGUE_FEATURE_GATE_CR")]
+    SavedPartyOwnLeagueFeatureGateCr,
+    #[serde(rename = "SCHEDULER_CALLBACK_ALLOCATIONS_FEATURE_GATE")]
+    SchedulerCallbackAllocationsFeatureGate,
     #[serde(rename = "SEAF_GET_MAP_OBJECTS_RATE_LIMITER_FEATURE_GATE")]
     SeafGetMapObjectsRateLimiterFeatureGate,
     #[serde(rename = "SKIP_ZERO_LEVEL_BADGES_FEATURE_GATE_SR")]
@@ -261,6 +297,10 @@ pub enum FeatureGateTemplateId {
     SoftSfidaPastDayRecapFeatureGateCr,
     #[serde(rename = "SOFT_SFIDA_WIDGET_BACKGROUND_COLOR_FEATURE_GATE")]
     SoftSfidaWidgetBackgroundColorFeatureGate,
+    #[serde(rename = "SPATIAL_DISCOVERY_FEATURE_GATE")]
+    SpatialDiscoveryFeatureGate,
+    #[serde(rename = "SPECIAL_BACKGROUND_RENDER_TEXTURE_FEATURE_GATE_CR")]
+    SpecialBackgroundRenderTextureFeatureGateCr,
     #[serde(rename = "STAMP_RALLY_MINI_GAME_ANIMATION_LOCK_FIX_FEATURE_GATE")]
     StampRallyMiniGameAnimationLockFixFeatureGate,
     #[serde(rename = "STAMP_RALLY_TIME_TRAVEL_CLIENT_FEATURE_GATE")]

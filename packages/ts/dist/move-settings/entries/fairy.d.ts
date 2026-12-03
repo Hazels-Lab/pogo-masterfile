@@ -203,7 +203,7 @@ export type MoveSettingsVmMoveTempEvolutionMegaV0036PokemonClefable = S<
 			isLocked: true;
 			movementId: "TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE";
 			pokemonType: "POKEMON_TYPE_FAIRY";
-			power: 160;
+			power: 192;
 			staminaLossScalar: 0.095;
 			trainerLevelMax: 100;
 			trainerLevelMin: 1;

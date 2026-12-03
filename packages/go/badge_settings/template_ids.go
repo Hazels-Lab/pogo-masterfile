@@ -224,6 +224,7 @@ const (
 	BadgeSettingsTemplateIDBadgeEvent0288                                   BadgeSettingsTemplateID = "BADGE_EVENT_0288"
 	BadgeSettingsTemplateIDBadgeEvent0289                                   BadgeSettingsTemplateID = "BADGE_EVENT_0289"
 	BadgeSettingsTemplateIDBadgeEvent0290                                   BadgeSettingsTemplateID = "BADGE_EVENT_0290"
+	BadgeSettingsTemplateIDBadgeEvent0291                                   BadgeSettingsTemplateID = "BADGE_EVENT_0291"
 	BadgeSettingsTemplateIDBadgeEvent0295                                   BadgeSettingsTemplateID = "BADGE_EVENT_0295"
 	BadgeSettingsTemplateIDBadgeEvolvedTotal                                BadgeSettingsTemplateID = "BADGE_EVOLVED_TOTAL"
 	BadgeSettingsTemplateIDBadgeGlobalTicketedEvent                         BadgeSettingsTemplateID = "BADGE_GLOBAL_TICKETED_EVENT"
@@ -1345,6 +1346,7 @@ var BadgeSettingsTemplateIDValues = [...]BadgeSettingsTemplateID{
 	BadgeSettingsTemplateIDBadgeEvent0288,
 	BadgeSettingsTemplateIDBadgeEvent0289,
 	BadgeSettingsTemplateIDBadgeEvent0290,
+	BadgeSettingsTemplateIDBadgeEvent0291,
 	BadgeSettingsTemplateIDBadgeEvent0295,
 	BadgeSettingsTemplateIDBadgeEvolvedTotal,
 	BadgeSettingsTemplateIDBadgeGlobalTicketedEvent,

@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "water", 39 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "water", 40 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -626,6 +626,27 @@ export type MoveSettingsV0616MoveSoakFast = S<
 		}
 	>
 >;
+export type MoveSettingsVmMoveTempEvolutionMegaV0080PokemonSlowbro = S<
+	MoveSettings<
+		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 3100;
+			damageWindowStartMs: 2050;
+			durationMs: 3500;
+			energyDelta: -100;
+			isLocked: true;
+			movementId: "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO";
+			pokemonType: "POKEMON_TYPE_WATER";
+			power: 160;
+			staminaLossScalar: 0.01;
+			trainerLevelMax: 100;
+			trainerLevelMin: 1;
+			vfxName: "chilling_water";
+		}
+	>
+>;
 export type MoveSettingsVmMoveTempEvolutionMegaV0121PokemonStarmie = S<
 	MoveSettings<
 		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE",
@@ -809,6 +830,7 @@ export type MoveSettingsWaterMasterfileEntry =
 	| MoveSettingsV0592MoveSnipeShot
 	| MoveSettingsV0593MoveDive
 	| MoveSettingsV0616MoveSoakFast
+	| MoveSettingsVmMoveTempEvolutionMegaV0080PokemonSlowbro
 	| MoveSettingsVmMoveTempEvolutionMegaV0121PokemonStarmie
 	| MoveSettingsVmMoveTempEvolutionMegaV0658PokemonGreninja
 	| MoveSettingsVnBm009

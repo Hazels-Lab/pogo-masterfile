@@ -40,6 +40,7 @@ pub struct NeutralAvatarItemTemplate {
 pub struct PlayerAttribute {
     pub duration_mins: u64,
     pub key: String,
+    pub value: Option<String>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
