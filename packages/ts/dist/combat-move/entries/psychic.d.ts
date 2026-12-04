@@ -59,7 +59,7 @@ export type CombatMoveV0109MovePsystrike = S<
 	CombatMove<
 		"COMBAT_V0109_MOVE_PSYSTRIKE",
 		{
-			energyDelta: -45;
+			energyDelta: -50;
 			power: 90;
 			type: "POKEMON_TYPE_PSYCHIC";
 			uniqueId: "PSYSTRIKE";
@@ -163,8 +163,8 @@ export type CombatMoveV0324MoveSynchronoise = S<
 	CombatMove<
 		"COMBAT_V0324_MOVE_SYNCHRONOISE",
 		{
-			energyDelta: -50;
-			power: 80;
+			energyDelta: -35;
+			power: 65;
 			type: "POKEMON_TYPE_PSYCHIC";
 			uniqueId: "SYNCHRONOISE";
 			vfxName: "synchronoise";

@@ -22,13 +22,13 @@ export interface VsSeekerPokemonRewards<TemplateID extends string = string, TDat
 						};
 					};
 					guaranteedLimitedPokemonReward: {
-						identifier: "season30_toxtricity";
+						identifier: "season31_altaria";
 						lifetimeMaxCount: 1;
 						pokemon: {
 							pokemonDisplay: {
-								form: "TOXTRICITY_LOW_KEY";
+								form: "ALTARIA_NORMAL";
 							};
-							pokemonId: "TOXTRICITY";
+							pokemonId: "ALTARIA";
 						};
 					};
 					staminaIvOverride: {
@@ -81,9 +81,9 @@ export interface VsSeekerPokemonRewards<TemplateID extends string = string, TDat
 					};
 					pokemon: {
 						pokemonDisplay: {
-							form: "BELLSPROUT_NORMAL";
+							form: "MAREEP_NORMAL";
 						};
-						pokemonId: "BELLSPROUT";
+						pokemonId: "MAREEP";
 					};
 					staminaIvOverride: {
 						range: {
@@ -108,9 +108,9 @@ export interface VsSeekerPokemonRewards<TemplateID extends string = string, TDat
 					};
 					pokemon: {
 						pokemonDisplay: {
-							form: "VULPIX_NORMAL";
+							form: "WOOPER_NORMAL";
 						};
-						pokemonId: "VULPIX";
+						pokemonId: "WOOPER";
 					};
 					staminaIvOverride: {
 						range: {
@@ -135,9 +135,9 @@ export interface VsSeekerPokemonRewards<TemplateID extends string = string, TDat
 					};
 					pokemon: {
 						pokemonDisplay: {
-							form: "INKAY_NORMAL";
+							form: "ROOKIDEE_NORMAL";
 						};
-						pokemonId: "INKAY";
+						pokemonId: "ROOKIDEE";
 					};
 					staminaIvOverride: {
 						range: {
@@ -189,9 +189,9 @@ export interface VsSeekerPokemonRewards<TemplateID extends string = string, TDat
 					};
 					pokemon: {
 						pokemonDisplay: {
-							form: "AUDINO_NORMAL";
+							form: "NACLI_NORMAL";
 						};
-						pokemonId: "AUDINO";
+						pokemonId: "NACLI";
 					};
 					staminaIvOverride: {
 						range: {
@@ -216,9 +216,9 @@ export interface VsSeekerPokemonRewards<TemplateID extends string = string, TDat
 					};
 					pokemon: {
 						pokemonDisplay: {
-							form: "VOLTORB_HISUIAN";
+							form: "TYNAMO_NORMAL";
 						};
-						pokemonId: "VOLTORB";
+						pokemonId: "TYNAMO";
 					};
 					staminaIvOverride: {
 						range: {
@@ -443,6 +443,130 @@ export interface VsSeekerPokemonRewards<TemplateID extends string = string, TDat
 						};
 					};
 					unlockedAtRank: 16;
+				},
+				{
+					attackIvOverride: {
+						range: {
+							max: 15;
+							min: 10;
+						};
+					};
+					defenseIvOverride: {
+						range: {
+							max: 15;
+							min: 10;
+						};
+					};
+					guaranteedLimitedPokemonReward: {
+						identifier: "season31_alolan_golem";
+						lifetimeMaxCount: 1;
+						pokemon: {
+							pokemonDisplay: {
+								form: "GOLEM_ALOLA";
+							};
+							pokemonId: "GOLEM";
+						};
+					};
+					staminaIvOverride: {
+						range: {
+							max: 15;
+							min: 10;
+						};
+					};
+					unlockedAtRank: 21;
+				},
+				{
+					attackIvOverride: {
+						range: {
+							max: 15;
+							min: 10;
+						};
+					};
+					defenseIvOverride: {
+						range: {
+							max: 15;
+							min: 10;
+						};
+					};
+					guaranteedLimitedPokemonReward: {
+						identifier: "season31_drampa";
+						lifetimeMaxCount: 1;
+						pokemon: {
+							pokemonDisplay: {
+								form: "DRAMPA_NORMAL";
+							};
+							pokemonId: "DRAMPA";
+						};
+					};
+					staminaIvOverride: {
+						range: {
+							max: 15;
+							min: 10;
+						};
+					};
+					unlockedAtRank: 22;
+				},
+				{
+					attackIvOverride: {
+						range: {
+							max: 15;
+							min: 10;
+						};
+					};
+					defenseIvOverride: {
+						range: {
+							max: 15;
+							min: 10;
+						};
+					};
+					guaranteedLimitedPokemonReward: {
+						identifier: "season31_duraludon";
+						lifetimeMaxCount: 1;
+						pokemon: {
+							pokemonDisplay: {
+								form: "DURALUDON_NORMAL";
+							};
+							pokemonId: "DURALUDON";
+						};
+					};
+					staminaIvOverride: {
+						range: {
+							max: 15;
+							min: 10;
+						};
+					};
+					unlockedAtRank: 23;
+				},
+				{
+					attackIvOverride: {
+						range: {
+							max: 15;
+							min: 10;
+						};
+					};
+					defenseIvOverride: {
+						range: {
+							max: 15;
+							min: 10;
+						};
+					};
+					guaranteedLimitedPokemonReward: {
+						identifier: "seasonalLibre";
+						perCompetitiveCombatSeasonMaxCount: 1;
+						pokemon: {
+							pokemonDisplay: {
+								form: "PIKACHU_VS_2019";
+							};
+							pokemonId: "PIKACHU";
+						};
+					};
+					staminaIvOverride: {
+						range: {
+							max: 15;
+							min: 10;
+						};
+					};
+					unlockedAtRank: 24;
 				},
 				{
 					attackIvOverride: {
@@ -1675,130 +1799,6 @@ export interface VsSeekerPokemonRewards<TemplateID extends string = string, TDat
 						};
 					};
 					unlockedAtRank: 20;
-				},
-				{
-					attackIvOverride: {
-						range: {
-							max: 15;
-							min: 10;
-						};
-					};
-					defenseIvOverride: {
-						range: {
-							max: 15;
-							min: 10;
-						};
-					};
-					guaranteedLimitedPokemonReward: {
-						identifier: "season30_dondozo";
-						lifetimeMaxCount: 1;
-						pokemon: {
-							pokemonDisplay: {
-								form: "DONDOZO_NORMAL";
-							};
-							pokemonId: "DONDOZO";
-						};
-					};
-					staminaIvOverride: {
-						range: {
-							max: 15;
-							min: 10;
-						};
-					};
-					unlockedAtRank: 21;
-				},
-				{
-					attackIvOverride: {
-						range: {
-							max: 15;
-							min: 10;
-						};
-					};
-					defenseIvOverride: {
-						range: {
-							max: 15;
-							min: 10;
-						};
-					};
-					guaranteedLimitedPokemonReward: {
-						identifier: "season30_kingdra";
-						lifetimeMaxCount: 1;
-						pokemon: {
-							pokemonDisplay: {
-								form: "KINGDRA_NORMAL";
-							};
-							pokemonId: "KINGDRA";
-						};
-					};
-					staminaIvOverride: {
-						range: {
-							max: 15;
-							min: 10;
-						};
-					};
-					unlockedAtRank: 22;
-				},
-				{
-					attackIvOverride: {
-						range: {
-							max: 15;
-							min: 10;
-						};
-					};
-					defenseIvOverride: {
-						range: {
-							max: 15;
-							min: 10;
-						};
-					};
-					guaranteedLimitedPokemonReward: {
-						identifier: "season30_duraludon";
-						lifetimeMaxCount: 1;
-						pokemon: {
-							pokemonDisplay: {
-								form: "DURALUDON_NORMAL";
-							};
-							pokemonId: "DURALUDON";
-						};
-					};
-					staminaIvOverride: {
-						range: {
-							max: 15;
-							min: 10;
-						};
-					};
-					unlockedAtRank: 23;
-				},
-				{
-					attackIvOverride: {
-						range: {
-							max: 15;
-							min: 10;
-						};
-					};
-					defenseIvOverride: {
-						range: {
-							max: 15;
-							min: 10;
-						};
-					};
-					guaranteedLimitedPokemonReward: {
-						identifier: "seasonalLibre";
-						perCompetitiveCombatSeasonMaxCount: 1;
-						pokemon: {
-							pokemonDisplay: {
-								form: "PIKACHU_VS_2019";
-							};
-							pokemonId: "PIKACHU";
-						};
-					};
-					staminaIvOverride: {
-						range: {
-							max: 15;
-							min: 10;
-						};
-					};
-					unlockedAtRank: 24;
 				},
 			];
 		};

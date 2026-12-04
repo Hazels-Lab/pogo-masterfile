@@ -663,6 +663,8 @@ pub enum MoveSettingsTemplateId {
     V0594MoveGulpMissileGulping,
     #[serde(rename = "V0595_MOVE_GULP_MISSILE_GORGING")]
     V0595MoveGulpMissileGorging,
+    #[serde(rename = "V0597_MOVE_MULTI_ATTACK_NORMAL")]
+    V0597MoveMultiAttackNormal,
     #[serde(rename = "V0615_MOVE_KOWTOW_CLEAVE")]
     V0615MoveKowtowCleave,
     #[serde(rename = "V0616_MOVE_SOAK_FAST")]
@@ -673,6 +675,8 @@ pub enum MoveSettingsTemplateId {
     VmMoveTempEvolutionMegaV0036PokemonClefable,
     #[serde(rename = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL")]
     VmMoveTempEvolutionMegaV0071PokemonVictreebel,
+    #[serde(rename = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO")]
+    VmMoveTempEvolutionMegaV0080PokemonSlowbro,
     #[serde(rename = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE")]
     VmMoveTempEvolutionMegaV0121PokemonStarmie,
     #[serde(rename = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE")]

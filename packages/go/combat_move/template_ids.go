@@ -329,11 +329,13 @@ const (
 	CombatMoveTemplateIDCombatV0593MoveDive                                 CombatMoveTemplateID = "COMBAT_V0593_MOVE_DIVE"
 	CombatMoveTemplateIDCombatV0594MoveGulpMissileGulping                   CombatMoveTemplateID = "COMBAT_V0594_MOVE_GULP_MISSILE_GULPING"
 	CombatMoveTemplateIDCombatV0595MoveGulpMissileGorging                   CombatMoveTemplateID = "COMBAT_V0595_MOVE_GULP_MISSILE_GORGING"
+	CombatMoveTemplateIDCombatV0597MoveMultiAttackNormal                    CombatMoveTemplateID = "COMBAT_V0597_MOVE_MULTI_ATTACK_NORMAL"
 	CombatMoveTemplateIDCombatV0615MoveKowtowCleave                         CombatMoveTemplateID = "COMBAT_V0615_MOVE_KOWTOW_CLEAVE"
 	CombatMoveTemplateIDCombatV0616MoveSoakFast                             CombatMoveTemplateID = "COMBAT_V0616_MOVE_SOAK_FAST"
 	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0015PokemonBeedrill   CombatMoveTemplateID = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL"
 	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0036PokemonClefable   CombatMoveTemplateID = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE"
 	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0071PokemonVictreebel CombatMoveTemplateID = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL"
+	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0080PokemonSlowbro    CombatMoveTemplateID = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO"
 	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0121PokemonStarmie    CombatMoveTemplateID = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE"
 	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0149PokemonDragonite  CombatMoveTemplateID = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE"
 	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0227PokemonSkarmory   CombatMoveTemplateID = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0227_POKEMON_SKARMORY"
@@ -678,11 +680,13 @@ var CombatMoveTemplateIDValues = [...]CombatMoveTemplateID{
 	CombatMoveTemplateIDCombatV0593MoveDive,
 	CombatMoveTemplateIDCombatV0594MoveGulpMissileGulping,
 	CombatMoveTemplateIDCombatV0595MoveGulpMissileGorging,
+	CombatMoveTemplateIDCombatV0597MoveMultiAttackNormal,
 	CombatMoveTemplateIDCombatV0615MoveKowtowCleave,
 	CombatMoveTemplateIDCombatV0616MoveSoakFast,
 	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0015PokemonBeedrill,
 	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0036PokemonClefable,
 	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0071PokemonVictreebel,
+	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0080PokemonSlowbro,
 	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0121PokemonStarmie,
 	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0149PokemonDragonite,
 	CombatMoveTemplateIDCombatVmMoveTempEvolutionMegaV0227PokemonSkarmory,

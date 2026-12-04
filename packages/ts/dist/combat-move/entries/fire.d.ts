@@ -32,7 +32,7 @@ export type CombatMoveV0042MoveHeatWave = S<
 		"COMBAT_V0042_MOVE_HEAT_WAVE",
 		{
 			energyDelta: -45;
-			power: 75;
+			power: 85;
 			type: "POKEMON_TYPE_FIRE";
 			uniqueId: "HEAT_WAVE";
 			vfxName: "heat_wave";

@@ -264,7 +264,7 @@ export type CombatMoveV0395MoveBleakwindStorm = S<
 				targetAttackStatStageChange: -1;
 			};
 			energyDelta: -45;
-			power: 60;
+			power: 70;
 			type: "POKEMON_TYPE_FLYING";
 			uniqueId: "BLEAKWIND_STORM";
 			vfxName: "bleakwind_storm";

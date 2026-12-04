@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "itemSettings", split "global-event-ticket", 65 entries.
+// Generated from Pokémon GO masterfile — group "itemSettings", split "global-event-ticket", 67 entries.
 
 import type { S } from "../../_utils";
 import type { ItemSettings } from "../types";
@@ -1992,6 +1992,7 @@ export type ItemSettingsItemEventTicketS25202601 = S<
 				backgroundImageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fbda72c6e_PGO-MCS_GMAX_Inteleon_v1_1024x576.jpg";
 				clientEventEndTimeUtcMs: "1796490000000";
 				clientEventStartTimeUtcMs: "1796479200000";
+				cnnkfighcfj: "inteleon_gmax_2026_event_title";
 				detailsLinkKey: "inteleon_gmax_2026_details_link";
 				displayV2Enabled: true;
 				eventBannerUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fbda72c6e_PGO-MCS_GMAX_Inteleon_v1_1024x576.jpg";
@@ -2077,6 +2078,82 @@ export type ItemSettingsItemEventTicketS25202602 = S<
 			itemId: 2276;
 			itemType: "ITEM_TYPE_GLOBAL_EVENT_TICKET";
 			nameOverride: "general1.ticket_CD_Dec2026_title";
+		}
+	>
+>;
+export type ItemSettingsItemEventTicketS25202603 = S<
+	ItemSettings<
+		"ITEM_EVENT_TICKET_S25_2026_03",
+		{
+			category: "ITEM_CATEGORY_GLOBAL_EVENT_TICKET";
+			descriptionOverride: "item_event_ticket_gray_desc_ArmoredMewtwoRaidDay";
+			globalEventTicket: {
+				backgroundImageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa4370ef9_PGO-MCS_Armored-Mewtwo-Clones_v3-1024x576.jpg";
+				clientEventEndTimeUtcMs: "1797724740000";
+				clientEventStartTimeUtcMs: "1797638400000";
+				detailsLinkKey: "details_link_key_armored_mewtwo_raid_day";
+				displayV2Enabled: true;
+				eventBannerUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa4370ef9_PGO-MCS_Armored-Mewtwo-Clones_v3-1024x576.jpg";
+				eventDatetimeRangeKey: "event_datetime_range_key_ArmoredMewtwoRaidDay";
+				eventEndTime: "2026-12-19T23:59:00";
+				eventStartTime: "2026-12-19T00:00:00";
+				giftable: true;
+				giftItem: 2293;
+				itemBagDescriptionKey: "item_event_ticket_gray_details_ArmoredMewtwoRaidDay";
+				textRewardsKey: "text_rewards_key_ArmoredMewtwoRaidDay";
+			};
+			ignoreInventorySpace: true;
+			itemId: 2277;
+			itemType: "ITEM_TYPE_GLOBAL_EVENT_TICKET";
+			nameOverride: "general1.ticket.5_ArmoredMewtwoRaidDay";
+		}
+	>
+>;
+export type ItemSettingsItemEventTicketS25202604 = S<
+	ItemSettings<
+		"ITEM_EVENT_TICKET_S25_2026_04",
+		{
+			category: "ITEM_CATEGORY_GLOBAL_EVENT_TICKET";
+			descriptionOverride: "chingling_hatch_day_ticket_description";
+			globalEventTicket: {
+				backgroundImageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F22d3d834_PGO-MCS_Chingling_Hatch_Day_v3_1024x576.jpg";
+				clientEventEndTimeUtcMs: "1798304400000";
+				clientEventStartTimeUtcMs: "1798282800000";
+				cnnkfighcfj: "chingling_hatch_day_event_name";
+				detailsLinkKey: "details_link_key_chingling_hatch_day_2026Dec";
+				displayV2Enabled: true;
+				eventBannerUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F22d3d834_PGO-MCS_Chingling_Hatch_Day_v3_1024x576.jpg";
+				eventEndTime: "2026-12-26T17:00:00";
+				eventStartTime: "2026-12-26T11:00:00";
+				giftable: true;
+				giftItem: 2294;
+				iconRewards: [
+					{
+						item: {
+							amount: 2;
+							item: "ITEM_INCUBATOR_SUPER";
+						};
+						type: "ITEM";
+					},
+					{
+						item: {
+							amount: 1;
+							item: "ITEM_STAR_PIECE";
+						};
+						type: "ITEM";
+					},
+					{
+						exp: 10000;
+						type: "EXPERIENCE";
+					},
+				];
+				itemBagDescriptionKey: "chingling_hatch_day_ticket_details";
+				textRewardsKey: "chingling_hatch_day_ticket_rewards";
+			};
+			ignoreInventorySpace: true;
+			itemId: 2278;
+			itemType: "ITEM_TYPE_GLOBAL_EVENT_TICKET";
+			nameOverride: "chingling_hatch_day_ticket_title";
 		}
 	>
 >;
@@ -2402,6 +2479,8 @@ export type ItemSettingsGlobalEventTicketMasterfileEntry =
 	| ItemSettingsItemEventTicketS24Sep26Catch
 	| ItemSettingsItemEventTicketS25202601
 	| ItemSettingsItemEventTicketS25202602
+	| ItemSettingsItemEventTicketS25202603
+	| ItemSettingsItemEventTicketS25202604
 	| ItemSettingsItemEventTicketS25202616
 	| ItemSettingsItemEvergreenTicket
 	| ItemSettingsItemEvergreenTicketToGift

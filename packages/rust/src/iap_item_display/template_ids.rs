@@ -515,6 +515,12 @@ pub enum IapItemDisplayTemplateId {
     BundleZoruamakegood2022,
     #[serde(rename = "bundle.zzraid.1")]
     BundleZzraid1,
+    #[serde(rename = "december1_2026_deluxe_event_pass_track_unlock")]
+    December12026DeluxeEventPassTrackUnlock,
+    #[serde(rename = "december1_2026_deluxe_event_pass_track_unlock_plus_points")]
+    December12026DeluxeEventPassTrackUnlockPlusPoints,
+    #[serde(rename = "december1_2026_deluxe_event_pass_track_unlock_redirect")]
+    December12026DeluxeEventPassTrackUnlockRedirect,
     #[serde(rename = "diademuertos")]
     Diademuertos,
     #[serde(rename = "EVENT_PASS_MONTH1_SEASON_STORE_REDIRECT")]
@@ -529,6 +535,8 @@ pub enum IapItemDisplayTemplateId {
     General1Ticket5,
     #[serde(rename = "general2.ticket.3")]
     General2Ticket3,
+    #[serde(rename = "general2.ticket.9")]
+    General2Ticket9,
     #[serde(rename = "general2.ticket.11")]
     General2Ticket11,
     #[serde(rename = "general4.medium.1")]
@@ -575,16 +583,16 @@ pub enum IapItemDisplayTemplateId {
     Maxrevive3,
     #[serde(rename = "maxrevive.6")]
     Maxrevive6,
+    #[serde(rename = "month1_deluxe_event_pass_track_redirect")]
+    Month1DeluxeEventPassTrackRedirect,
+    #[serde(rename = "month1_deluxe_event_pass_track_unlock")]
+    Month1DeluxeEventPassTrackUnlock,
     #[serde(rename = "MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK")]
     Month1DeluxeEventPassTrackUnlock,
+    #[serde(rename = "month1_deluxe_event_pass_track_unlock_plus_points")]
+    Month1DeluxeEventPassTrackUnlockPlusPoints,
     #[serde(rename = "MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS")]
     Month1DeluxeEventPassTrackUnlockPlusPoints,
-    #[serde(rename = "month3_deluxe_event_pass_track_redirect")]
-    Month3DeluxeEventPassTrackRedirect,
-    #[serde(rename = "month3_deluxe_event_pass_track_unlock")]
-    Month3DeluxeEventPassTrackUnlock,
-    #[serde(rename = "month3_deluxe_event_pass_track_unlock_plus_points")]
-    Month3DeluxeEventPassTrackUnlockPlusPoints,
     #[serde(rename = "mp_replenish_rrp.1")]
     MpReplenishRrp1,
     #[serde(rename = "mp_replenish_rrp.3")]
@@ -593,12 +601,6 @@ pub enum IapItemDisplayTemplateId {
     MpReplenish1,
     #[serde(rename = "mp_replenish.3")]
     MpReplenish3,
-    #[serde(rename = "november1_2026_deluxe_event_pass_track_unlock")]
-    November12026DeluxeEventPassTrackUnlock,
-    #[serde(rename = "november1_2026_deluxe_event_pass_track_unlock_plus_points")]
-    November12026DeluxeEventPassTrackUnlockPlusPoints,
-    #[serde(rename = "november1_2026_deluxe_event_pass_track_unlock_redirect")]
-    November12026DeluxeEventPassTrackUnlockRedirect,
     #[serde(rename = "OCTOBER1_2026_DELUXE_EVENT_PASS_TRACK_UNLOCK")]
     October12026DeluxeEventPassTrackUnlock,
     #[serde(rename = "OCTOBER1_2026_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS")]

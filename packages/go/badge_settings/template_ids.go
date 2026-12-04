@@ -208,6 +208,7 @@ const (
 	BadgeSettingsTemplateIDBadgeEvent0260                                   BadgeSettingsTemplateID = "BADGE_EVENT_0260"
 	BadgeSettingsTemplateIDBadgeEvent0262                                   BadgeSettingsTemplateID = "BADGE_EVENT_0262"
 	BadgeSettingsTemplateIDBadgeEvent0263                                   BadgeSettingsTemplateID = "BADGE_EVENT_0263"
+	BadgeSettingsTemplateIDBadgeEvent0264                                   BadgeSettingsTemplateID = "BADGE_EVENT_0264"
 	BadgeSettingsTemplateIDBadgeEvent0271                                   BadgeSettingsTemplateID = "BADGE_EVENT_0271"
 	BadgeSettingsTemplateIDBadgeEvent0272                                   BadgeSettingsTemplateID = "BADGE_EVENT_0272"
 	BadgeSettingsTemplateIDBadgeEvent0273                                   BadgeSettingsTemplateID = "BADGE_EVENT_0273"
@@ -224,6 +225,7 @@ const (
 	BadgeSettingsTemplateIDBadgeEvent0288                                   BadgeSettingsTemplateID = "BADGE_EVENT_0288"
 	BadgeSettingsTemplateIDBadgeEvent0289                                   BadgeSettingsTemplateID = "BADGE_EVENT_0289"
 	BadgeSettingsTemplateIDBadgeEvent0290                                   BadgeSettingsTemplateID = "BADGE_EVENT_0290"
+	BadgeSettingsTemplateIDBadgeEvent0291                                   BadgeSettingsTemplateID = "BADGE_EVENT_0291"
 	BadgeSettingsTemplateIDBadgeEvent0295                                   BadgeSettingsTemplateID = "BADGE_EVENT_0295"
 	BadgeSettingsTemplateIDBadgeEvolvedTotal                                BadgeSettingsTemplateID = "BADGE_EVOLVED_TOTAL"
 	BadgeSettingsTemplateIDBadgeGlobalTicketedEvent                         BadgeSettingsTemplateID = "BADGE_GLOBAL_TICKETED_EVENT"
@@ -1329,6 +1331,7 @@ var BadgeSettingsTemplateIDValues = [...]BadgeSettingsTemplateID{
 	BadgeSettingsTemplateIDBadgeEvent0260,
 	BadgeSettingsTemplateIDBadgeEvent0262,
 	BadgeSettingsTemplateIDBadgeEvent0263,
+	BadgeSettingsTemplateIDBadgeEvent0264,
 	BadgeSettingsTemplateIDBadgeEvent0271,
 	BadgeSettingsTemplateIDBadgeEvent0272,
 	BadgeSettingsTemplateIDBadgeEvent0273,
@@ -1345,6 +1348,7 @@ var BadgeSettingsTemplateIDValues = [...]BadgeSettingsTemplateID{
 	BadgeSettingsTemplateIDBadgeEvent0288,
 	BadgeSettingsTemplateIDBadgeEvent0289,
 	BadgeSettingsTemplateIDBadgeEvent0290,
+	BadgeSettingsTemplateIDBadgeEvent0291,
 	BadgeSettingsTemplateIDBadgeEvent0295,
 	BadgeSettingsTemplateIDBadgeEvolvedTotal,
 	BadgeSettingsTemplateIDBadgeGlobalTicketedEvent,

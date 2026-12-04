@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "normal", 35 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "normal", 36 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -444,6 +444,18 @@ export type CombatMoveV0595MoveGulpMissileGorging = S<
 		}
 	>
 >;
+export type CombatMoveV0597MoveMultiAttackNormal = S<
+	CombatMove<
+		"COMBAT_V0597_MOVE_MULTI_ATTACK_NORMAL",
+		{
+			energyDelta: -55;
+			power: 120;
+			type: "POKEMON_TYPE_NORMAL";
+			uniqueId: 597;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 
 export type CombatMoveNormalMasterfileEntry =
 	| CombatMoveV0013MoveWrap
@@ -480,4 +492,5 @@ export type CombatMoveNormalMasterfileEntry =
 	| CombatMoveV0380MoveBoomburst
 	| CombatMoveV0485MoveCrushGrip
 	| CombatMoveV0594MoveGulpMissileGulping
-	| CombatMoveV0595MoveGulpMissileGorging;
+	| CombatMoveV0595MoveGulpMissileGorging
+	| CombatMoveV0597MoveMultiAttackNormal;

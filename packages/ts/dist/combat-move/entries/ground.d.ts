@@ -7,7 +7,7 @@ export type CombatMoveV0026MoveDig = S<
 	CombatMove<
 		"COMBAT_V0026_MOVE_DIG",
 		{
-			energyDelta: -50;
+			energyDelta: -45;
 			power: 70;
 			type: "POKEMON_TYPE_GROUND";
 			uniqueId: "DIG";
@@ -71,8 +71,8 @@ export type CombatMoveV0096MoveMudBomb = S<
 	CombatMove<
 		"COMBAT_V0096_MOVE_MUD_BOMB",
 		{
-			energyDelta: -45;
-			power: 65;
+			energyDelta: -50;
+			power: 75;
 			type: "POKEMON_TYPE_GROUND";
 			uniqueId: "MUD_BOMB";
 			vfxName: "mud_bomb";
@@ -186,7 +186,7 @@ export type CombatMoveV0396MoveSandsearStorm = S<
 				targetAttackStatStageChange: -1;
 			};
 			energyDelta: -45;
-			power: 60;
+			power: 70;
 			type: "POKEMON_TYPE_GROUND";
 			uniqueId: "SANDSEAR_STORM";
 			vfxName: "sandsear_storm";

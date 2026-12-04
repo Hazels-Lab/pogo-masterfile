@@ -52,8 +52,8 @@ export type CombatMoveV0064MoveRockSlide = S<
 	CombatMove<
 		"COMBAT_V0064_MOVE_ROCK_SLIDE",
 		{
-			energyDelta: -45;
-			power: 75;
+			energyDelta: -40;
+			power: 70;
 			type: "POKEMON_TYPE_ROCK";
 			uniqueId: "ROCK_SLIDE";
 			vfxName: "rock_slide";
@@ -77,7 +77,7 @@ export type CombatMoveV0227MoveRockThrowFast = S<
 		"COMBAT_V0227_MOVE_ROCK_THROW_FAST",
 		{
 			durationTurns: 1;
-			energyDelta: 5;
+			energyDelta: 4;
 			power: 8;
 			type: "POKEMON_TYPE_ROCK";
 			uniqueId: "ROCK_THROW_FAST";

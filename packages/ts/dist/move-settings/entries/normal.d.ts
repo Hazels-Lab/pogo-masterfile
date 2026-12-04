@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "normal", 49 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "normal", 50 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -730,6 +730,23 @@ export type MoveSettingsV0595MoveGulpMissileGorging = S<
 		}
 	>
 >;
+export type MoveSettingsV0597MoveMultiAttackNormal = S<
+	MoveSettings<
+		"V0597_MOVE_MULTI_ATTACK_NORMAL",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 2000;
+			energyDelta: -100;
+			movementId: 597;
+			pokemonType: "POKEMON_TYPE_NORMAL";
+			power: 120;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsVnBm004 = S<
 	MoveSettings<
 		"VN_BM_004",
@@ -985,6 +1002,7 @@ export type MoveSettingsNormalMasterfileEntry =
 	| MoveSettingsV0485MoveCrushGrip
 	| MoveSettingsV0594MoveGulpMissileGulping
 	| MoveSettingsV0595MoveGulpMissileGorging
+	| MoveSettingsV0597MoveMultiAttackNormal
 	| MoveSettingsVnBm004
 	| MoveSettingsVnBm022
 	| MoveSettingsVnBm027
