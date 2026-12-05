@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "pokemonSettings", 2496 entries (structural types).
+// Generated from Pokémon GO masterfile — group "pokemonSettings", 2504 entries (structural types).
 
 import type { W } from "../_utils";
 import type { TypeEffectiveTemplateID } from "../type-effective/entries";
@@ -143,7 +143,7 @@ export interface PokemonSettingsData {
 		evolutionItemRequirementCost?: number;
 		evolutionLikelihoodWeight?: number;
 		evolutionMoveRequirement?: "DRAGON_ASCENT";
-		form?: string;
+		form?: number | string;
 		genderRequirement?: "FEMALE" | "MALE";
 		kmBuddyDistanceRequirement?: number;
 		lureItemRequirement?: "ITEM_TROY_DISK_GLACIAL" | "ITEM_TROY_DISK_MAGNETIC" | "ITEM_TROY_DISK_MOSSY" | "ITEM_TROY_DISK_RAINY";
@@ -176,6 +176,7 @@ export interface PokemonSettingsData {
 					| "PANCHAM_EVOLUTION_QUEST"
 					| "PAWMOT_EVOLUTION_QUEST"
 					| "RUNERIGUS_EVOLUTION_QUEST"
+					| "SILVALLY_EVOLUTION_QUEST"
 					| "SIRFETCHD_EVOLUTION_QUEST"
 					| "SLOWBRO_G_EVOLUTION_QUEST"
 					| "SLOWKING_G_EVOLUTION_QUEST"
@@ -200,7 +201,7 @@ export interface PokemonSettingsData {
 		item: "ITEM_BEANS" | "ITEM_MOVE_REROLL_OTHER_SPECIAL_ATTACK_A";
 	};
 	familyId: string;
-	form?: string;
+	form?: number | string;
 	formChange?: Array<{
 		availableForm: Array<
 			| "FURFROU_DANDY"
@@ -408,6 +409,7 @@ export interface PokemonSettingsData {
 			| "TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL"
 			| "TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE"
 			| "TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL"
+			| "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO"
 			| "TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE"
 			| "TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE"
 			| "TEMP_EVOLUTION_MEGA_V0227_POKEMON_SKARMORY"

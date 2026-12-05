@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "ice", 19 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "ice", 20 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -346,6 +346,23 @@ export type MoveSettingsV0467MoveIceBurn = S<
 		}
 	>
 >;
+export type MoveSettingsV0611MoveMultiAttackIce = S<
+	MoveSettings<
+		"V0611_MOVE_MULTI_ATTACK_ICE",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: 611;
+			pokemonType: "POKEMON_TYPE_ICE";
+			power: 125;
+			vfxName: "techno_blast_chill";
+		}
+	>
+>;
 export type MoveSettingsVnBm007 = S<
 	MoveSettings<
 		"VN_BM_007",
@@ -401,5 +418,6 @@ export type MoveSettingsIceMasterfileEntry =
 	| MoveSettingsV0391MoveTripleAxel
 	| MoveSettingsV0466MoveFreezeShock
 	| MoveSettingsV0467MoveIceBurn
+	| MoveSettingsV0611MoveMultiAttackIce
 	| MoveSettingsVnBm007
 	| MoveSettingsVnBm026;

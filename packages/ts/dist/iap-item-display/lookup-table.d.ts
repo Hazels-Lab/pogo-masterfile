@@ -84,6 +84,7 @@ import type {
 	IapItemDisplayBundleGeneralTemplate5,
 	IapItemDisplayBundleGeneralTemplate6,
 	IapItemDisplayBundleGmaxday1,
+	IapItemDisplayBundleGmaxinteleon202612041,
 	IapItemDisplayBundleGofest20231,
 	IapItemDisplayBundleGofest20232,
 	IapItemDisplayBundleGofest20233,
@@ -231,6 +232,8 @@ import type {
 	IapItemDisplayBundleSteelMettle20221,
 	IapItemDisplayBundleSteelMettle20222,
 	IapItemDisplayBundleSteelMettle20223,
+	IapItemDisplayBundleSummerSplash1,
+	IapItemDisplayBundleSummerSplash2,
 	IapItemDisplayBundleTakeover20221,
 	IapItemDisplayBundleTakeover20222,
 	IapItemDisplayBundleTakeover20223,
@@ -255,6 +258,9 @@ import type {
 	IapItemDisplayBundleXmasLarge1,
 	IapItemDisplayBundleZoruamakegood2022,
 	IapItemDisplayBundleZzraid1,
+	IapItemDisplayDecember12026DeluxeEventPassTrackUnlock,
+	IapItemDisplayDecember12026DeluxeEventPassTrackUnlockPlusPoints,
+	IapItemDisplayDecember12026DeluxeEventPassTrackUnlockRedirect,
 	IapItemDisplayDiademuertos,
 	IapItemDisplayEventPassMonth1SeasonStoreRedirect,
 	IapItemDisplayEventPassSeptember1EventStoreRedirect,
@@ -262,6 +268,7 @@ import type {
 	IapItemDisplayFlairFreeBundle0,
 	IapItemDisplayGeneral1Ticket5,
 	IapItemDisplayGeneral2Ticket3,
+	IapItemDisplayGeneral2Ticket9,
 	IapItemDisplayGeneral2Ticket11,
 	IapItemDisplayGeneral4Medium1,
 	IapItemDisplayGeneral6Small1,
@@ -285,18 +292,15 @@ import type {
 	IapItemDisplayMaxpotion10,
 	IapItemDisplayMaxrevive3,
 	IapItemDisplayMaxrevive6,
-	IapItemDisplayMonth1DeluxeEventPassTrackUnlock,
-	IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints,
-	IapItemDisplayMonth3DeluxeEventPassTrackRedirect,
-	IapItemDisplayMonth3DeluxeEventPassTrackUnlock,
-	IapItemDisplayMonth3DeluxeEventPassTrackUnlockPlusPoints,
+	IapItemDisplayMonth1DeluxeEventPassTrackRedirect,
+	IapItemDisplayMonth1DeluxeEventPassTrackUnlock0,
+	IapItemDisplayMonth1DeluxeEventPassTrackUnlock1,
+	IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints0,
+	IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints1,
 	IapItemDisplayMpReplenish1,
 	IapItemDisplayMpReplenish3,
 	IapItemDisplayMpReplenishRrp1,
 	IapItemDisplayMpReplenishRrp3,
-	IapItemDisplayNovember12026DeluxeEventPassTrackUnlock,
-	IapItemDisplayNovember12026DeluxeEventPassTrackUnlockPlusPoints,
-	IapItemDisplayNovember12026DeluxeEventPassTrackUnlockRedirect,
 	IapItemDisplayOctober12026DeluxeEventPassTrackUnlock,
 	IapItemDisplayOctober12026DeluxeEventPassTrackUnlockPlusPoints,
 	IapItemDisplayOctober12026DeluxeEventPassTrackUnlockRedirect,
@@ -1186,6 +1190,7 @@ export interface IapItemDisplayLookup {
 	"bundle.general5.small.5": IapItemDisplayBundleGeneral5Small5;
 	"bundle.general6.small.1": IapItemDisplayBundleGeneral6Small1;
 	"bundle.gmaxday.1": IapItemDisplayBundleGmaxday1;
+	"bundle.gmaxinteleon.20261204.1": IapItemDisplayBundleGmaxinteleon202612041;
 	"bundle.gofest2023.1": IapItemDisplayBundleGofest20231;
 	"bundle.gofest2023.2": IapItemDisplayBundleGofest20232;
 	"bundle.gofest2023.3": IapItemDisplayBundleGofest20233;
@@ -1333,6 +1338,8 @@ export interface IapItemDisplayLookup {
 	"bundle.steel_mettle2022.1": IapItemDisplayBundleSteelMettle20221;
 	"bundle.steel_mettle2022.2": IapItemDisplayBundleSteelMettle20222;
 	"bundle.steel_mettle2022.3": IapItemDisplayBundleSteelMettle20223;
+	"bundle.summer_splash.1": IapItemDisplayBundleSummerSplash1;
+	"bundle.summer_splash.2": IapItemDisplayBundleSummerSplash2;
 	"bundle.takeover2022.1": IapItemDisplayBundleTakeover20221;
 	"bundle.takeover2022.2": IapItemDisplayBundleTakeover20222;
 	"bundle.takeover2022.3": IapItemDisplayBundleTakeover20223;
@@ -1357,6 +1364,9 @@ export interface IapItemDisplayLookup {
 	"bundle.xmas.large.1": IapItemDisplayBundleXmasLarge1;
 	"bundle.zoruamakegood2022": IapItemDisplayBundleZoruamakegood2022;
 	"bundle.zzraid.1": IapItemDisplayBundleZzraid1;
+	december1_2026_deluxe_event_pass_track_unlock: IapItemDisplayDecember12026DeluxeEventPassTrackUnlock;
+	december1_2026_deluxe_event_pass_track_unlock_plus_points: IapItemDisplayDecember12026DeluxeEventPassTrackUnlockPlusPoints;
+	december1_2026_deluxe_event_pass_track_unlock_redirect: IapItemDisplayDecember12026DeluxeEventPassTrackUnlockRedirect;
 	diademuertos: IapItemDisplayDiademuertos;
 	EVENT_PASS_MONTH1_SEASON_STORE_REDIRECT: IapItemDisplayEventPassMonth1SeasonStoreRedirect;
 	EVENT_PASS_SEPTEMBER1_EVENT_STORE_REDIRECT: IapItemDisplayEventPassSeptember1EventStoreRedirect;
@@ -1364,6 +1374,7 @@ export interface IapItemDisplayLookup {
 	FLAIR_FREE_BUNDLE_0: IapItemDisplayFlairFreeBundle0;
 	"general1.ticket.5": IapItemDisplayGeneral1Ticket5;
 	"general2.ticket.3": IapItemDisplayGeneral2Ticket3;
+	"general2.ticket.9": IapItemDisplayGeneral2Ticket9;
 	"general2.ticket.11": IapItemDisplayGeneral2Ticket11;
 	"general4.medium.1": IapItemDisplayGeneral4Medium1;
 	"general6.small.1": IapItemDisplayGeneral6Small1;
@@ -1387,18 +1398,15 @@ export interface IapItemDisplayLookup {
 	"maxpotion.10": IapItemDisplayMaxpotion10;
 	"maxrevive.3": IapItemDisplayMaxrevive3;
 	"maxrevive.6": IapItemDisplayMaxrevive6;
-	MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK: IapItemDisplayMonth1DeluxeEventPassTrackUnlock;
-	MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS: IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints;
-	month3_deluxe_event_pass_track_redirect: IapItemDisplayMonth3DeluxeEventPassTrackRedirect;
-	month3_deluxe_event_pass_track_unlock: IapItemDisplayMonth3DeluxeEventPassTrackUnlock;
-	month3_deluxe_event_pass_track_unlock_plus_points: IapItemDisplayMonth3DeluxeEventPassTrackUnlockPlusPoints;
+	month1_deluxe_event_pass_track_redirect: IapItemDisplayMonth1DeluxeEventPassTrackRedirect;
+	month1_deluxe_event_pass_track_unlock: IapItemDisplayMonth1DeluxeEventPassTrackUnlock0;
+	MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK: IapItemDisplayMonth1DeluxeEventPassTrackUnlock1;
+	month1_deluxe_event_pass_track_unlock_plus_points: IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints0;
+	MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS: IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints1;
 	"mp_replenish_rrp.1": IapItemDisplayMpReplenishRrp1;
 	"mp_replenish_rrp.3": IapItemDisplayMpReplenishRrp3;
 	"mp_replenish.1": IapItemDisplayMpReplenish1;
 	"mp_replenish.3": IapItemDisplayMpReplenish3;
-	november1_2026_deluxe_event_pass_track_unlock: IapItemDisplayNovember12026DeluxeEventPassTrackUnlock;
-	november1_2026_deluxe_event_pass_track_unlock_plus_points: IapItemDisplayNovember12026DeluxeEventPassTrackUnlockPlusPoints;
-	november1_2026_deluxe_event_pass_track_unlock_redirect: IapItemDisplayNovember12026DeluxeEventPassTrackUnlockRedirect;
 	OCTOBER1_2026_DELUXE_EVENT_PASS_TRACK_UNLOCK: IapItemDisplayOctober12026DeluxeEventPassTrackUnlock;
 	OCTOBER1_2026_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS: IapItemDisplayOctober12026DeluxeEventPassTrackUnlockPlusPoints;
 	OCTOBER1_2026_DELUXE_EVENT_PASS_TRACK_UNLOCK_REDIRECT: IapItemDisplayOctober12026DeluxeEventPassTrackUnlockRedirect;

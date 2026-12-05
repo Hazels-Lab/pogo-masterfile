@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "rock", 14 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "rock", 15 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -249,6 +249,23 @@ export type MoveSettingsV0372MoveMeteorBeam = S<
 		}
 	>
 >;
+export type MoveSettingsV0602MoveMultiAttackRock = S<
+	MoveSettings<
+		"V0602_MOVE_MULTI_ATTACK_ROCK",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: 602;
+			pokemonType: "POKEMON_TYPE_ROCK";
+			power: 125;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsVnBm014 = S<
 	MoveSettings<
 		"VN_BM_014",
@@ -299,5 +316,6 @@ export type MoveSettingsRockMasterfileEntry =
 	| MoveSettingsV0334MoveRockWrecker
 	| MoveSettingsV0368MoveRolloutFast
 	| MoveSettingsV0372MoveMeteorBeam
+	| MoveSettingsV0602MoveMultiAttackRock
 	| MoveSettingsVnBm014
 	| MoveSettingsVnBm034;

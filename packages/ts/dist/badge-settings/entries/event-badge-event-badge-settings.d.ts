@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "badgeSettings", split "event-badge-event-badge-settings", 168 entries.
+// Generated from Pokémon GO masterfile — group "badgeSettings", split "event-badge-event-badge-settings", 170 entries.
 
 import type { S } from "../../_utils";
 import type { BadgeSettings } from "../types";
@@ -1459,6 +1459,20 @@ export type BadgeSettingsEvent0263 = S<
 		}
 	>
 >;
+export type BadgeSettingsEvent0264 = S<
+	BadgeSettings<
+		"BADGE_EVENT_0264",
+		{
+			badgeRank: 2;
+			badgeType: "BADGE_EVENT_0264";
+			eventBadge: true;
+			eventBadgeSettings: {
+				obEventBadgeSettingsNumber6: 1;
+			};
+			targets: [100];
+		}
+	>
+>;
 export type BadgeSettingsEvent0271 = S<
 	BadgeSettings<
 		"BADGE_EVENT_0271",
@@ -1661,6 +1675,20 @@ export type BadgeSettingsEvent0290 = S<
 		{
 			badgeRank: 2;
 			badgeType: "BADGE_EVENT_0290";
+			eventBadge: true;
+			eventBadgeSettings: {
+				obEventBadgeSettingsNumber6: 1;
+			};
+			targets: [100];
+		}
+	>
+>;
+export type BadgeSettingsEvent0291 = S<
+	BadgeSettings<
+		"BADGE_EVENT_0291",
+		{
+			badgeRank: 2;
+			badgeType: "BADGE_EVENT_0291";
 			eventBadge: true;
 			eventBadgeSettings: {
 				obEventBadgeSettingsNumber6: 1;
@@ -2461,6 +2489,7 @@ export type BadgeSettingsEventBadgeEventBadgeSettingsMasterfileEntry =
 	| BadgeSettingsEvent0260
 	| BadgeSettingsEvent0262
 	| BadgeSettingsEvent0263
+	| BadgeSettingsEvent0264
 	| BadgeSettingsEvent0271
 	| BadgeSettingsEvent0272
 	| BadgeSettingsEvent0273
@@ -2476,6 +2505,7 @@ export type BadgeSettingsEventBadgeEventBadgeSettingsMasterfileEntry =
 	| BadgeSettingsEvent0288
 	| BadgeSettingsEvent0289
 	| BadgeSettingsEvent0290
+	| BadgeSettingsEvent0291
 	| BadgeSettingsEvent0295
 	| BadgeSettingsGoTour2026DeluxePass
 	| BadgeSettingsGoTour2026GlobalSecret01

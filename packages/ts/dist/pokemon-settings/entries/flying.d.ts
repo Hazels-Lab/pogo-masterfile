@@ -1499,7 +1499,7 @@ export type PokemonSettingsV0973PokemonFlamigo = S<
 				cylinderHeightM: 1.6;
 				cylinderRadiusM: 0.4;
 			};
-			cinematicMoves: ["AERIAL_ACE", "BRAVE_BIRD", "UPPER_HAND"];
+			cinematicMoves: ["AERIAL_ACE", "BRAVE_BIRD", "UPPER_HAND", "TRIPLE_AXEL"];
 			encounter: {
 				attackProbability: 0.1;
 				cameraDistance: 4.8;
@@ -1551,7 +1551,7 @@ export type PokemonSettingsV0973PokemonFlamigoNormal = S<
 				cylinderHeightM: 1.6;
 				cylinderRadiusM: 0.4;
 			};
-			cinematicMoves: ["AERIAL_ACE", "BRAVE_BIRD", "UPPER_HAND"];
+			cinematicMoves: ["AERIAL_ACE", "BRAVE_BIRD", "UPPER_HAND", "TRIPLE_AXEL"];
 			encounter: {
 				attackProbability: 0.1;
 				cameraDistance: 4.8;

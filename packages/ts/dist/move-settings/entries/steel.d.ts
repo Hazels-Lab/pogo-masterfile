@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "steel", 23 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "steel", 24 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -371,6 +371,23 @@ export type MoveSettingsV0494MoveGigatonHammer = S<
 		}
 	>
 >;
+export type MoveSettingsV0605MoveMultiAttackSteel = S<
+	MoveSettings<
+		"V0605_MOVE_MULTI_ATTACK_STEEL",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: 605;
+			pokemonType: "POKEMON_TYPE_STEEL";
+			power: 125;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsVnBm018 = S<
 	MoveSettings<
 		"VN_BM_018",
@@ -481,6 +498,7 @@ export type MoveSettingsSteelMasterfileEntry =
 	| MoveSettingsV0469MoveBehemothBlade
 	| MoveSettingsV0470MoveBehemothBash
 	| MoveSettingsV0494MoveGigatonHammer
+	| MoveSettingsV0605MoveMultiAttackSteel
 	| MoveSettingsVnBm018
 	| MoveSettingsVnBm030
 	| MoveSettingsVnBm043

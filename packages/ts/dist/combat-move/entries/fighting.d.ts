@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "fighting", 24 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "fighting", 25 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -8,7 +8,7 @@ export type CombatMoveV0028MoveCrossChop = S<
 		"COMBAT_V0028_MOVE_CROSS_CHOP",
 		{
 			energyDelta: -35;
-			power: 55;
+			power: 60;
 			type: "POKEMON_TYPE_FIGHTING";
 			uniqueId: "CROSS_CHOP";
 			vfxName: "cross_chop";
@@ -303,6 +303,18 @@ export type CombatMoveV0489MoveSecretSword = S<
 		}
 	>
 >;
+export type CombatMoveV0598MoveMultiAttackFighting = S<
+	CombatMove<
+		"COMBAT_V0598_MOVE_MULTI_ATTACK_FIGHTING",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_FIGHTING";
+			uniqueId: 598;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type CombatMoveVmMoveTempEvolutionMegaV0870PokemonFalinks = S<
 	CombatMove<
 		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0870_POKEMON_FALINKS",
@@ -355,5 +367,6 @@ export type CombatMoveFightingMasterfileEntry =
 	| CombatMoveV0462MoveForcePalmFast
 	| CombatMoveV0471MoveUpperHand
 	| CombatMoveV0489MoveSecretSword
+	| CombatMoveV0598MoveMultiAttackFighting
 	| CombatMoveVmMoveTempEvolutionMegaV0870PokemonFalinks
 	| CombatMoveVmMoveTempEvolutionMegaXV0150PokemonMewtwo;

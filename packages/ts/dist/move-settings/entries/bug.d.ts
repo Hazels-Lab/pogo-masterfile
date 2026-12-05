@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "bug", 15 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "bug", 16 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -246,6 +246,23 @@ export type MoveSettingsV0313MoveLeechLife = S<
 		}
 	>
 >;
+export type MoveSettingsV0603MoveMultiAttackBug = S<
+	MoveSettings<
+		"V0603_MOVE_MULTI_ATTACK_BUG",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: 603;
+			pokemonType: "POKEMON_TYPE_BUG";
+			power: 125;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsVmMoveTempEvolutionMegaV0015PokemonBeedrill = S<
 	MoveSettings<
 		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL",
@@ -317,6 +334,7 @@ export type MoveSettingsBugMasterfileEntry =
 	| MoveSettingsV0306MoveLunge
 	| MoveSettingsV0311MoveFellStinger
 	| MoveSettingsV0313MoveLeechLife
+	| MoveSettingsV0603MoveMultiAttackBug
 	| MoveSettingsVmMoveTempEvolutionMegaV0015PokemonBeedrill
 	| MoveSettingsVnBm002
 	| MoveSettingsVnBm020;

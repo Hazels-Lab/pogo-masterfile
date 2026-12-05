@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "fairy", 13 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "fairy", 14 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -189,6 +189,23 @@ export type MoveSettingsV0390MoveNaturesMadness = S<
 		}
 	>
 >;
+export type MoveSettingsV0614MoveMultiAttackFairy = S<
+	MoveSettings<
+		"V0614_MOVE_MULTI_ATTACK_FAIRY",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: 614;
+			pokemonType: "POKEMON_TYPE_FAIRY";
+			power: 125;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsVmMoveTempEvolutionMegaV0036PokemonClefable = S<
 	MoveSettings<
 		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
@@ -203,7 +220,7 @@ export type MoveSettingsVmMoveTempEvolutionMegaV0036PokemonClefable = S<
 			isLocked: true;
 			movementId: "TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE";
 			pokemonType: "POKEMON_TYPE_FAIRY";
-			power: 160;
+			power: 192;
 			staminaLossScalar: 0.095;
 			trainerLevelMax: 100;
 			trainerLevelMin: 1;
@@ -276,6 +293,7 @@ export type MoveSettingsFairyMasterfileEntry =
 	| MoveSettingsV0350MoveFairyWindFast
 	| MoveSettingsV0387MoveGeomancyFast
 	| MoveSettingsV0390MoveNaturesMadness
+	| MoveSettingsV0614MoveMultiAttackFairy
 	| MoveSettingsVmMoveTempEvolutionMegaV0036PokemonClefable
 	| MoveSettingsVnBm011
 	| MoveSettingsVnBm040

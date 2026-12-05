@@ -1,21 +1,21 @@
-// Generated from Pokémon GO masterfile — group "eventPassTierSettings", split "free/november2026", 200 entries.
+// Generated from Pokémon GO masterfile — group "eventPassTierSettings", split "free/december2026", 200 entries.
 
 import type { S } from "../../../_utils";
 import type { EventPassTierSettings } from "../../types";
 
-export type EventPassTierSettingsNovember2026Season1Free = S<
+export type EventPassTierSettingsDecember2026Season1Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_1_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_1_FREE",
 		{
 			activeBonusDisplaySettings: {
 				bonusBoxes: [
 					{
-						iconType: "TRADE";
-						text: "trade_extra_candy";
+						iconType: "FRIENDSHIP";
+						text: "bonus_friendship_levelup_1.5x";
 					},
 					{
-						iconType: "TRADE";
-						text: "trade_guaranteed_candyxl";
+						iconType: "RAID";
+						text: "bonus_friendship_raid_double";
 					},
 				];
 				eventName: "go_pass_cumulative_bonuses_header";
@@ -23,12 +23,12 @@ export type EventPassTierSettingsNovember2026Season1Free = S<
 			bonusSettings: {
 				bonusBoxes: [
 					{
-						iconType: "TRADE";
-						text: "trade_extra_candy";
+						iconType: "FRIENDSHIP";
+						text: "bonus_friendship_levelup_1.5x";
 					},
 					{
-						iconType: "TRADE";
-						text: "trade_guaranteed_candyxl";
+						iconType: "RAID";
+						text: "bonus_friendship_raid_double";
 					},
 				];
 				eventName: "season_pass_milestone_bonus_title_01";
@@ -39,14 +39,14 @@ export type EventPassTierSettingsNovember2026Season1Free = S<
 				{
 					playerAttribute: {
 						durationMins: 131487;
-						key: "november2026_season_pass_rank_01";
+						key: "december2026_season_pass_entitlement";
 					};
 					type: "PLAYER_ATTRIBUTE";
 				},
 				{
 					playerAttribute: {
 						durationMins: 131487;
-						key: "november2026_season_pass_entitlement";
+						key: "december2026_season_pass_rank_01";
 					};
 					type: "PLAYER_ATTRIBUTE";
 				},
@@ -55,9 +55,9 @@ export type EventPassTierSettingsNovember2026Season1Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season2Free = S<
+export type EventPassTierSettingsDecember2026Season2Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_2_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_2_FREE",
 		{
 			minPointsRequired: 100;
 			rank: 2;
@@ -71,9 +71,9 @@ export type EventPassTierSettingsNovember2026Season2Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season3Free = S<
+export type EventPassTierSettingsDecember2026Season3Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_3_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_3_FREE",
 		{
 			minPointsRequired: 200;
 			rank: 3;
@@ -83,9 +83,9 @@ export type EventPassTierSettingsNovember2026Season3Free = S<
 						isFeaturedPokemon: true;
 						pokemonDisplay: {
 							breadModeEnum: "BREAD_MODE";
-							form: "ROOKIDEE_NORMAL";
+							form: "PIKACHU_NORMAL";
 						};
-						pokemonId: "ROOKIDEE";
+						pokemonId: "PIKACHU";
 					};
 					type: "POKEMON_ENCOUNTER";
 				},
@@ -94,9 +94,9 @@ export type EventPassTierSettingsNovember2026Season3Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season4Free = S<
+export type EventPassTierSettingsDecember2026Season4Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_4_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_4_FREE",
 		{
 			minPointsRequired: 300;
 			rank: 4;
@@ -104,7 +104,7 @@ export type EventPassTierSettingsNovember2026Season4Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "ROOKIDEE";
+						pokemonId: "PIKACHU";
 					};
 					type: "CANDY";
 				},
@@ -113,9 +113,9 @@ export type EventPassTierSettingsNovember2026Season4Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season5Free = S<
+export type EventPassTierSettingsDecember2026Season5Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_5_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_5_FREE",
 		{
 			minPointsRequired: 400;
 			rank: 5;
@@ -129,9 +129,9 @@ export type EventPassTierSettingsNovember2026Season5Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season6Free = S<
+export type EventPassTierSettingsDecember2026Season6Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_6_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_6_FREE",
 		{
 			minPointsRequired: 500;
 			rank: 6;
@@ -145,9 +145,9 @@ export type EventPassTierSettingsNovember2026Season6Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season7Free = S<
+export type EventPassTierSettingsDecember2026Season7Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_7_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_7_FREE",
 		{
 			minPointsRequired: 600;
 			rank: 7;
@@ -156,9 +156,9 @@ export type EventPassTierSettingsNovember2026Season7Free = S<
 					pokemonEncounter: {
 						isFeaturedPokemon: true;
 						pokemonDisplay: {
-							form: "SANDYGAST_NORMAL";
+							form: "STARYU_NORMAL";
 						};
-						pokemonId: "SANDYGAST";
+						pokemonId: "STARYU";
 					};
 					type: "POKEMON_ENCOUNTER";
 				},
@@ -167,9 +167,9 @@ export type EventPassTierSettingsNovember2026Season7Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season8Free = S<
+export type EventPassTierSettingsDecember2026Season8Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_8_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_8_FREE",
 		{
 			minPointsRequired: 700;
 			rank: 8;
@@ -177,7 +177,7 @@ export type EventPassTierSettingsNovember2026Season8Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "SANDYGAST";
+						pokemonId: "STARYU";
 					};
 					type: "CANDY";
 				},
@@ -186,9 +186,9 @@ export type EventPassTierSettingsNovember2026Season8Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season9Free = S<
+export type EventPassTierSettingsDecember2026Season9Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_9_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_9_FREE",
 		{
 			minPointsRequired: 800;
 			rank: 9;
@@ -196,7 +196,7 @@ export type EventPassTierSettingsNovember2026Season9Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "IMPIDIMP";
+						pokemonId: "SNORUNT";
 					};
 					type: "CANDY";
 				},
@@ -205,25 +205,28 @@ export type EventPassTierSettingsNovember2026Season9Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season10Free = S<
+export type EventPassTierSettingsDecember2026Season10Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_10_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_10_FREE",
 		{
 			minPointsRequired: 900;
 			rank: 10;
 			rewards: [
 				{
-					pokecoin: 10;
-					type: "POKECOIN";
+					item: {
+						amount: 1;
+						item: "ITEM_INCENSE_ORDINARY";
+					};
+					type: "ITEM";
 				},
 			];
 			track: "FREE";
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season11Free = S<
+export type EventPassTierSettingsDecember2026Season11Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_11_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_11_FREE",
 		{
 			minPointsRequired: 1000;
 			rank: 11;
@@ -240,9 +243,9 @@ export type EventPassTierSettingsNovember2026Season11Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season12Free = S<
+export type EventPassTierSettingsDecember2026Season12Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_12_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_12_FREE",
 		{
 			minPointsRequired: 1100;
 			rank: 12;
@@ -251,9 +254,9 @@ export type EventPassTierSettingsNovember2026Season12Free = S<
 					pokemonEncounter: {
 						isFeaturedPokemon: true;
 						pokemonDisplay: {
-							form: "KLINK_NORMAL";
+							form: "VOLTORB_NORMAL";
 						};
-						pokemonId: "KLINK";
+						pokemonId: "VOLTORB";
 					};
 					type: "POKEMON_ENCOUNTER";
 				},
@@ -262,9 +265,9 @@ export type EventPassTierSettingsNovember2026Season12Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season13Free = S<
+export type EventPassTierSettingsDecember2026Season13Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_13_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_13_FREE",
 		{
 			minPointsRequired: 1200;
 			rank: 13;
@@ -272,7 +275,7 @@ export type EventPassTierSettingsNovember2026Season13Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "KLINK";
+						pokemonId: "VOLTORB";
 					};
 					type: "CANDY";
 				},
@@ -281,9 +284,9 @@ export type EventPassTierSettingsNovember2026Season13Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season14Free = S<
+export type EventPassTierSettingsDecember2026Season14Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_14_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_14_FREE",
 		{
 			minPointsRequired: 1300;
 			rank: 14;
@@ -300,9 +303,9 @@ export type EventPassTierSettingsNovember2026Season14Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season15Free = S<
+export type EventPassTierSettingsDecember2026Season15Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_15_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_15_FREE",
 		{
 			minPointsRequired: 1400;
 			rank: 15;
@@ -316,9 +319,9 @@ export type EventPassTierSettingsNovember2026Season15Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season16Free = S<
+export type EventPassTierSettingsDecember2026Season16Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_16_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_16_FREE",
 		{
 			minPointsRequired: 1500;
 			rank: 16;
@@ -332,9 +335,9 @@ export type EventPassTierSettingsNovember2026Season16Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season17Free = S<
+export type EventPassTierSettingsDecember2026Season17Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_17_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_17_FREE",
 		{
 			minPointsRequired: 1600;
 			rank: 17;
@@ -342,7 +345,7 @@ export type EventPassTierSettingsNovember2026Season17Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "NICKIT";
+						pokemonId: "TADBULB";
 					};
 					type: "CANDY";
 				},
@@ -351,9 +354,9 @@ export type EventPassTierSettingsNovember2026Season17Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season18Free = S<
+export type EventPassTierSettingsDecember2026Season18Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_18_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_18_FREE",
 		{
 			minPointsRequired: 1700;
 			rank: 18;
@@ -361,7 +364,7 @@ export type EventPassTierSettingsNovember2026Season18Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "NICKIT";
+						pokemonId: "TADBULB";
 					};
 					type: "CANDY";
 				},
@@ -370,9 +373,9 @@ export type EventPassTierSettingsNovember2026Season18Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season19Free = S<
+export type EventPassTierSettingsDecember2026Season19Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_19_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_19_FREE",
 		{
 			minPointsRequired: 1800;
 			rank: 19;
@@ -389,25 +392,28 @@ export type EventPassTierSettingsNovember2026Season19Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season20Free = S<
+export type EventPassTierSettingsDecember2026Season20Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_20_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_20_FREE",
 		{
 			minPointsRequired: 1900;
 			rank: 20;
 			rewards: [
 				{
-					pokecoin: 20;
-					type: "POKECOIN";
+					item: {
+						amount: 2;
+						item: "ITEM_MOVE_REROLL_FAST_ATTACK";
+					};
+					type: "ITEM";
 				},
 			];
 			track: "FREE";
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season21Free = S<
+export type EventPassTierSettingsDecember2026Season21Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_21_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_21_FREE",
 		{
 			minPointsRequired: 2000;
 			rank: 21;
@@ -424,9 +430,9 @@ export type EventPassTierSettingsNovember2026Season21Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season22Free = S<
+export type EventPassTierSettingsDecember2026Season22Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_22_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_22_FREE",
 		{
 			minPointsRequired: 2100;
 			rank: 22;
@@ -435,9 +441,9 @@ export type EventPassTierSettingsNovember2026Season22Free = S<
 					pokemonEncounter: {
 						isFeaturedPokemon: true;
 						pokemonDisplay: {
-							form: "PHANPY_NORMAL";
+							form: "CUBCHOO_NORMAL";
 						};
-						pokemonId: "PHANPY";
+						pokemonId: "CUBCHOO";
 					};
 					type: "POKEMON_ENCOUNTER";
 				},
@@ -446,9 +452,9 @@ export type EventPassTierSettingsNovember2026Season22Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season23Free = S<
+export type EventPassTierSettingsDecember2026Season23Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_23_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_23_FREE",
 		{
 			minPointsRequired: 2200;
 			rank: 23;
@@ -456,7 +462,7 @@ export type EventPassTierSettingsNovember2026Season23Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "PHANPY";
+						pokemonId: "CUBCHOO";
 					};
 					type: "CANDY";
 				},
@@ -465,9 +471,9 @@ export type EventPassTierSettingsNovember2026Season23Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season24Free = S<
+export type EventPassTierSettingsDecember2026Season24Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_24_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_24_FREE",
 		{
 			minPointsRequired: 2300;
 			rank: 24;
@@ -475,7 +481,7 @@ export type EventPassTierSettingsNovember2026Season24Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "ABSOL";
+						pokemonId: "VOLTORB";
 					};
 					type: "CANDY";
 				},
@@ -484,19 +490,19 @@ export type EventPassTierSettingsNovember2026Season24Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season25Free = S<
+export type EventPassTierSettingsDecember2026Season25Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_25_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_25_FREE",
 		{
 			activeBonusDisplaySettings: {
 				bonusBoxes: [
 					{
-						iconType: "TRADE";
-						text: "trade_extra_candy";
+						iconType: "FRIENDSHIP";
+						text: "bonus_friendship_levelup_1.5x";
 					},
 					{
-						iconType: "TRADE";
-						text: "trade_guaranteed_candyxl";
+						iconType: "RAID";
+						text: "bonus_friendship_raid_double";
 					},
 					{
 						iconType: "GIFT";
@@ -537,7 +543,7 @@ export type EventPassTierSettingsNovember2026Season25Free = S<
 				{
 					playerAttribute: {
 						durationMins: 131487;
-						key: "november2026_season_pass_rank_02";
+						key: "december2026_season_pass_rank_02";
 					};
 					type: "PLAYER_ATTRIBUTE";
 				},
@@ -546,9 +552,9 @@ export type EventPassTierSettingsNovember2026Season25Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season26Free = S<
+export type EventPassTierSettingsDecember2026Season26Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_26_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_26_FREE",
 		{
 			minPointsRequired: 2500;
 			rank: 26;
@@ -565,9 +571,9 @@ export type EventPassTierSettingsNovember2026Season26Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season27Free = S<
+export type EventPassTierSettingsDecember2026Season27Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_27_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_27_FREE",
 		{
 			minPointsRequired: 2600;
 			rank: 27;
@@ -575,7 +581,7 @@ export type EventPassTierSettingsNovember2026Season27Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "FALINKS";
+						pokemonId: "ELECTABUZZ";
 					};
 					type: "CANDY";
 				},
@@ -584,9 +590,9 @@ export type EventPassTierSettingsNovember2026Season27Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season28Free = S<
+export type EventPassTierSettingsDecember2026Season28Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_28_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_28_FREE",
 		{
 			minPointsRequired: 2700;
 			rank: 28;
@@ -594,7 +600,7 @@ export type EventPassTierSettingsNovember2026Season28Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "FALINKS";
+						pokemonId: "ELECTABUZZ";
 					};
 					type: "CANDY";
 				},
@@ -603,9 +609,9 @@ export type EventPassTierSettingsNovember2026Season28Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season29Free = S<
+export type EventPassTierSettingsDecember2026Season29Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_29_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_29_FREE",
 		{
 			minPointsRequired: 2800;
 			rank: 29;
@@ -622,25 +628,28 @@ export type EventPassTierSettingsNovember2026Season29Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season30Free = S<
+export type EventPassTierSettingsDecember2026Season30Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_30_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_30_FREE",
 		{
 			minPointsRequired: 2900;
 			rank: 30;
 			rewards: [
 				{
-					pokecoin: 30;
-					type: "POKECOIN";
+					item: {
+						amount: 2;
+						item: "ITEM_MOVE_REROLL_SPECIAL_ATTACK";
+					};
+					type: "ITEM";
 				},
 			];
 			track: "FREE";
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season31Free = S<
+export type EventPassTierSettingsDecember2026Season31Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_31_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_31_FREE",
 		{
 			minPointsRequired: 3000;
 			rank: 31;
@@ -657,9 +666,9 @@ export type EventPassTierSettingsNovember2026Season31Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season32Free = S<
+export type EventPassTierSettingsDecember2026Season32Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_32_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_32_FREE",
 		{
 			minPointsRequired: 3100;
 			rank: 32;
@@ -668,9 +677,9 @@ export type EventPassTierSettingsNovember2026Season32Free = S<
 					pokemonEncounter: {
 						isFeaturedPokemon: true;
 						pokemonDisplay: {
-							form: "TINKATINK_NORMAL";
+							form: "FIDOUGH_NORMAL";
 						};
-						pokemonId: "TINKATINK";
+						pokemonId: "FIDOUGH";
 					};
 					type: "POKEMON_ENCOUNTER";
 				},
@@ -679,9 +688,9 @@ export type EventPassTierSettingsNovember2026Season32Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season33Free = S<
+export type EventPassTierSettingsDecember2026Season33Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_33_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_33_FREE",
 		{
 			minPointsRequired: 3200;
 			rank: 33;
@@ -689,7 +698,7 @@ export type EventPassTierSettingsNovember2026Season33Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "TINKATINK";
+						pokemonId: "FIDOUGH";
 					};
 					type: "CANDY";
 				},
@@ -698,9 +707,9 @@ export type EventPassTierSettingsNovember2026Season33Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season34Free = S<
+export type EventPassTierSettingsDecember2026Season34Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_34_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_34_FREE",
 		{
 			minPointsRequired: 3300;
 			rank: 34;
@@ -714,9 +723,9 @@ export type EventPassTierSettingsNovember2026Season34Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season35Free = S<
+export type EventPassTierSettingsDecember2026Season35Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_35_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_35_FREE",
 		{
 			minPointsRequired: 3400;
 			rank: 35;
@@ -733,9 +742,9 @@ export type EventPassTierSettingsNovember2026Season35Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season36Free = S<
+export type EventPassTierSettingsDecember2026Season36Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_36_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_36_FREE",
 		{
 			minPointsRequired: 3500;
 			rank: 36;
@@ -749,9 +758,9 @@ export type EventPassTierSettingsNovember2026Season36Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season37Free = S<
+export type EventPassTierSettingsDecember2026Season37Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_37_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_37_FREE",
 		{
 			minPointsRequired: 3600;
 			rank: 37;
@@ -760,9 +769,9 @@ export type EventPassTierSettingsNovember2026Season37Free = S<
 					pokemonEncounter: {
 						isFeaturedPokemon: true;
 						pokemonDisplay: {
-							form: "MILTANK_NORMAL";
+							form: "SANDYGAST_NORMAL";
 						};
-						pokemonId: "MILTANK";
+						pokemonId: "SANDYGAST";
 					};
 					type: "POKEMON_ENCOUNTER";
 				},
@@ -771,9 +780,9 @@ export type EventPassTierSettingsNovember2026Season37Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season38Free = S<
+export type EventPassTierSettingsDecember2026Season38Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_38_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_38_FREE",
 		{
 			minPointsRequired: 3700;
 			rank: 38;
@@ -781,7 +790,7 @@ export type EventPassTierSettingsNovember2026Season38Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "MILTANK";
+						pokemonId: "SANDYGAST";
 					};
 					type: "CANDY";
 				},
@@ -790,9 +799,9 @@ export type EventPassTierSettingsNovember2026Season38Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season39Free = S<
+export type EventPassTierSettingsDecember2026Season39Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_39_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_39_FREE",
 		{
 			minPointsRequired: 3800;
 			rank: 39;
@@ -800,7 +809,7 @@ export type EventPassTierSettingsNovember2026Season39Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "DHELMISE";
+						pokemonId: "SKIDDO";
 					};
 					type: "CANDY";
 				},
@@ -809,25 +818,28 @@ export type EventPassTierSettingsNovember2026Season39Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season40Free = S<
+export type EventPassTierSettingsDecember2026Season40Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_40_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_40_FREE",
 		{
 			minPointsRequired: 3900;
 			rank: 40;
 			rewards: [
 				{
-					pokecoin: 40;
-					type: "POKECOIN";
+					item: {
+						amount: 1;
+						item: "ITEM_RARE_CANDY";
+					};
+					type: "ITEM";
 				},
 			];
 			track: "FREE";
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season41Free = S<
+export type EventPassTierSettingsDecember2026Season41Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_41_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_41_FREE",
 		{
 			minPointsRequired: 4000;
 			rank: 41;
@@ -844,104 +856,12 @@ export type EventPassTierSettingsNovember2026Season41Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season42Free = S<
+export type EventPassTierSettingsDecember2026Season42Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_42_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_42_FREE",
 		{
 			minPointsRequired: 4100;
 			rank: 42;
-			rewards: [
-				{
-					pokemonEncounter: {
-						isFeaturedPokemon: true;
-						pokemonDisplay: {
-							form: "TADBULB_NORMAL";
-						};
-						pokemonId: "TADBULB";
-					};
-					type: "POKEMON_ENCOUNTER";
-				},
-			];
-			track: "FREE";
-		}
-	>
->;
-export type EventPassTierSettingsNovember2026Season43Free = S<
-	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_43_FREE",
-		{
-			minPointsRequired: 4200;
-			rank: 43;
-			rewards: [
-				{
-					candy: {
-						amount: 5;
-						pokemonId: "TADBULB";
-					};
-					type: "CANDY";
-				},
-			];
-			track: "FREE";
-		}
-	>
->;
-export type EventPassTierSettingsNovember2026Season44Free = S<
-	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_44_FREE",
-		{
-			minPointsRequired: 4300;
-			rank: 44;
-			rewards: [
-				{
-					exp: 1500;
-					type: "EXPERIENCE";
-				},
-			];
-			track: "FREE";
-		}
-	>
->;
-export type EventPassTierSettingsNovember2026Season45Free = S<
-	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_45_FREE",
-		{
-			minPointsRequired: 4400;
-			rank: 45;
-			rewards: [
-				{
-					item: {
-						amount: 10;
-						item: "ITEM_GREAT_BALL";
-					};
-					type: "ITEM";
-				},
-			];
-			track: "FREE";
-		}
-	>
->;
-export type EventPassTierSettingsNovember2026Season46Free = S<
-	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_46_FREE",
-		{
-			minPointsRequired: 4500;
-			rank: 46;
-			rewards: [
-				{
-					stardust: 1500;
-					type: "STARDUST";
-				},
-			];
-			track: "FREE";
-		}
-	>
->;
-export type EventPassTierSettingsNovember2026Season47Free = S<
-	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_47_FREE",
-		{
-			minPointsRequired: 4600;
-			rank: 47;
 			rewards: [
 				{
 					pokemonEncounter: {
@@ -958,12 +878,12 @@ export type EventPassTierSettingsNovember2026Season47Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season48Free = S<
+export type EventPassTierSettingsDecember2026Season43Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_48_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_43_FREE",
 		{
-			minPointsRequired: 4700;
-			rank: 48;
+			minPointsRequired: 4200;
+			rank: 43;
 			rewards: [
 				{
 					candy: {
@@ -977,9 +897,101 @@ export type EventPassTierSettingsNovember2026Season48Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season49Free = S<
+export type EventPassTierSettingsDecember2026Season44Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_49_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_44_FREE",
+		{
+			minPointsRequired: 4300;
+			rank: 44;
+			rewards: [
+				{
+					exp: 1500;
+					type: "EXPERIENCE";
+				},
+			];
+			track: "FREE";
+		}
+	>
+>;
+export type EventPassTierSettingsDecember2026Season45Free = S<
+	EventPassTierSettings<
+		"EVENT_PASS_DECEMBER2026_SEASON_45_FREE",
+		{
+			minPointsRequired: 4400;
+			rank: 45;
+			rewards: [
+				{
+					item: {
+						amount: 10;
+						item: "ITEM_GREAT_BALL";
+					};
+					type: "ITEM";
+				},
+			];
+			track: "FREE";
+		}
+	>
+>;
+export type EventPassTierSettingsDecember2026Season46Free = S<
+	EventPassTierSettings<
+		"EVENT_PASS_DECEMBER2026_SEASON_46_FREE",
+		{
+			minPointsRequired: 4500;
+			rank: 46;
+			rewards: [
+				{
+					stardust: 1500;
+					type: "STARDUST";
+				},
+			];
+			track: "FREE";
+		}
+	>
+>;
+export type EventPassTierSettingsDecember2026Season47Free = S<
+	EventPassTierSettings<
+		"EVENT_PASS_DECEMBER2026_SEASON_47_FREE",
+		{
+			minPointsRequired: 4600;
+			rank: 47;
+			rewards: [
+				{
+					pokemonEncounter: {
+						isFeaturedPokemon: true;
+						pokemonDisplay: {
+							form: "STARAVIA_NORMAL";
+						};
+						pokemonId: "STARAVIA";
+					};
+					type: "POKEMON_ENCOUNTER";
+				},
+			];
+			track: "FREE";
+		}
+	>
+>;
+export type EventPassTierSettingsDecember2026Season48Free = S<
+	EventPassTierSettings<
+		"EVENT_PASS_DECEMBER2026_SEASON_48_FREE",
+		{
+			minPointsRequired: 4700;
+			rank: 48;
+			rewards: [
+				{
+					candy: {
+						amount: 5;
+						pokemonId: "STARLY";
+					};
+					type: "CANDY";
+				},
+			];
+			track: "FREE";
+		}
+	>
+>;
+export type EventPassTierSettingsDecember2026Season49Free = S<
+	EventPassTierSettings<
+		"EVENT_PASS_DECEMBER2026_SEASON_49_FREE",
 		{
 			minPointsRequired: 4800;
 			rank: 49;
@@ -996,19 +1008,19 @@ export type EventPassTierSettingsNovember2026Season49Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season50Free = S<
+export type EventPassTierSettingsDecember2026Season50Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_50_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_50_FREE",
 		{
 			activeBonusDisplaySettings: {
 				bonusBoxes: [
 					{
-						iconType: "TRADE";
-						text: "trade_extra_candy";
+						iconType: "FRIENDSHIP";
+						text: "bonus_friendship_levelup_1.5x";
 					},
 					{
-						iconType: "TRADE";
-						text: "trade_guaranteed_candyxl";
+						iconType: "RAID";
+						text: "bonus_friendship_raid_double";
 					},
 					{
 						iconType: "GIFT";
@@ -1045,7 +1057,7 @@ export type EventPassTierSettingsNovember2026Season50Free = S<
 				{
 					playerAttribute: {
 						durationMins: 131487;
-						key: "november2026_season_pass_rank_03";
+						key: "december2026_season_pass_rank_03";
 					};
 					type: "PLAYER_ATTRIBUTE";
 				},
@@ -1054,9 +1066,9 @@ export type EventPassTierSettingsNovember2026Season50Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season51Free = S<
+export type EventPassTierSettingsDecember2026Season51Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_51_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_51_FREE",
 		{
 			minPointsRequired: 5000;
 			rank: 51;
@@ -1073,9 +1085,9 @@ export type EventPassTierSettingsNovember2026Season51Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season52Free = S<
+export type EventPassTierSettingsDecember2026Season52Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_52_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_52_FREE",
 		{
 			minPointsRequired: 5100;
 			rank: 52;
@@ -1083,10 +1095,7 @@ export type EventPassTierSettingsNovember2026Season52Free = S<
 				{
 					pokemonEncounter: {
 						isFeaturedPokemon: true;
-						pokemonDisplay: {
-							form: "SWABLU_NORMAL";
-						};
-						pokemonId: "SWABLU";
+						pokemonId: "LAPRAS";
 					};
 					type: "POKEMON_ENCOUNTER";
 				},
@@ -1095,9 +1104,9 @@ export type EventPassTierSettingsNovember2026Season52Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season53Free = S<
+export type EventPassTierSettingsDecember2026Season53Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_53_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_53_FREE",
 		{
 			minPointsRequired: 5200;
 			rank: 53;
@@ -1105,7 +1114,7 @@ export type EventPassTierSettingsNovember2026Season53Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "SWABLU";
+						pokemonId: "LAPRAS";
 					};
 					type: "CANDY";
 				},
@@ -1114,9 +1123,9 @@ export type EventPassTierSettingsNovember2026Season53Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season54Free = S<
+export type EventPassTierSettingsDecember2026Season54Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_54_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_54_FREE",
 		{
 			minPointsRequired: 5300;
 			rank: 54;
@@ -1124,7 +1133,7 @@ export type EventPassTierSettingsNovember2026Season54Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "DURALUDON";
+						pokemonId: "GREAVARD";
 					};
 					type: "CANDY";
 				},
@@ -1133,9 +1142,9 @@ export type EventPassTierSettingsNovember2026Season54Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season55Free = S<
+export type EventPassTierSettingsDecember2026Season55Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_55_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_55_FREE",
 		{
 			minPointsRequired: 5400;
 			rank: 55;
@@ -1152,9 +1161,9 @@ export type EventPassTierSettingsNovember2026Season55Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season56Free = S<
+export type EventPassTierSettingsDecember2026Season56Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_56_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_56_FREE",
 		{
 			minPointsRequired: 5500;
 			rank: 56;
@@ -1171,9 +1180,9 @@ export type EventPassTierSettingsNovember2026Season56Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season57Free = S<
+export type EventPassTierSettingsDecember2026Season57Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_57_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_57_FREE",
 		{
 			minPointsRequired: 5600;
 			rank: 57;
@@ -1182,9 +1191,9 @@ export type EventPassTierSettingsNovember2026Season57Free = S<
 					pokemonEncounter: {
 						isFeaturedPokemon: true;
 						pokemonDisplay: {
-							form: "VIGOROTH_NORMAL";
+							form: "QUILLADIN_NORMAL";
 						};
-						pokemonId: "VIGOROTH";
+						pokemonId: "QUILLADIN";
 					};
 					type: "POKEMON_ENCOUNTER";
 				},
@@ -1193,9 +1202,9 @@ export type EventPassTierSettingsNovember2026Season57Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season58Free = S<
+export type EventPassTierSettingsDecember2026Season58Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_58_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_58_FREE",
 		{
 			minPointsRequired: 5700;
 			rank: 58;
@@ -1203,7 +1212,7 @@ export type EventPassTierSettingsNovember2026Season58Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "SLAKOTH";
+						pokemonId: "CHESPIN";
 					};
 					type: "CANDY";
 				},
@@ -1212,9 +1221,9 @@ export type EventPassTierSettingsNovember2026Season58Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season59Free = S<
+export type EventPassTierSettingsDecember2026Season59Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_59_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_59_FREE",
 		{
 			minPointsRequired: 5800;
 			rank: 59;
@@ -1231,25 +1240,28 @@ export type EventPassTierSettingsNovember2026Season59Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season60Free = S<
+export type EventPassTierSettingsDecember2026Season60Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_60_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_60_FREE",
 		{
 			minPointsRequired: 5900;
 			rank: 60;
 			rewards: [
 				{
-					pokecoin: 60;
-					type: "POKECOIN";
+					item: {
+						amount: 1;
+						item: "ITEM_STAR_PIECE";
+					};
+					type: "ITEM";
 				},
 			];
 			track: "FREE";
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season61Free = S<
+export type EventPassTierSettingsDecember2026Season61Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_61_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_61_FREE",
 		{
 			minPointsRequired: 6000;
 			rank: 61;
@@ -1266,9 +1278,9 @@ export type EventPassTierSettingsNovember2026Season61Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season62Free = S<
+export type EventPassTierSettingsDecember2026Season62Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_62_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_62_FREE",
 		{
 			minPointsRequired: 6100;
 			rank: 62;
@@ -1276,7 +1288,7 @@ export type EventPassTierSettingsNovember2026Season62Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "SLUGMA";
+						pokemonId: "SINISTEA";
 					};
 					type: "CANDY";
 				},
@@ -1285,9 +1297,9 @@ export type EventPassTierSettingsNovember2026Season62Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season63Free = S<
+export type EventPassTierSettingsDecember2026Season63Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_63_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_63_FREE",
 		{
 			minPointsRequired: 6200;
 			rank: 63;
@@ -1295,7 +1307,7 @@ export type EventPassTierSettingsNovember2026Season63Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "SLUGMA";
+						pokemonId: "SINISTEA";
 					};
 					type: "CANDY";
 				},
@@ -1304,9 +1316,9 @@ export type EventPassTierSettingsNovember2026Season63Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season64Free = S<
+export type EventPassTierSettingsDecember2026Season64Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_64_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_64_FREE",
 		{
 			minPointsRequired: 6300;
 			rank: 64;
@@ -1320,9 +1332,9 @@ export type EventPassTierSettingsNovember2026Season64Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season65Free = S<
+export type EventPassTierSettingsDecember2026Season65Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_65_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_65_FREE",
 		{
 			minPointsRequired: 6400;
 			rank: 65;
@@ -1339,9 +1351,9 @@ export type EventPassTierSettingsNovember2026Season65Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season66Free = S<
+export type EventPassTierSettingsDecember2026Season66Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_66_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_66_FREE",
 		{
 			minPointsRequired: 6500;
 			rank: 66;
@@ -1355,9 +1367,9 @@ export type EventPassTierSettingsNovember2026Season66Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season67Free = S<
+export type EventPassTierSettingsDecember2026Season67Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_67_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_67_FREE",
 		{
 			minPointsRequired: 6600;
 			rank: 67;
@@ -1366,9 +1378,9 @@ export type EventPassTierSettingsNovember2026Season67Free = S<
 					pokemonEncounter: {
 						isFeaturedPokemon: true;
 						pokemonDisplay: {
-							form: "DRAGONAIR_NORMAL";
+							form: "VANILLISH_NORMAL";
 						};
-						pokemonId: "DRAGONAIR";
+						pokemonId: "VANILLISH";
 					};
 					type: "POKEMON_ENCOUNTER";
 				},
@@ -1377,12 +1389,31 @@ export type EventPassTierSettingsNovember2026Season67Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season68Free = S<
+export type EventPassTierSettingsDecember2026Season68Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_68_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_68_FREE",
 		{
 			minPointsRequired: 6700;
 			rank: 68;
+			rewards: [
+				{
+					candy: {
+						amount: 5;
+						pokemonId: "VANILLITE";
+					};
+					type: "CANDY";
+				},
+			];
+			track: "FREE";
+		}
+	>
+>;
+export type EventPassTierSettingsDecember2026Season69Free = S<
+	EventPassTierSettings<
+		"EVENT_PASS_DECEMBER2026_SEASON_69_FREE",
+		{
+			minPointsRequired: 6800;
+			rank: 69;
 			rewards: [
 				{
 					candy: {
@@ -1396,44 +1427,28 @@ export type EventPassTierSettingsNovember2026Season68Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season69Free = S<
+export type EventPassTierSettingsDecember2026Season70Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_69_FREE",
-		{
-			minPointsRequired: 6800;
-			rank: 69;
-			rewards: [
-				{
-					candy: {
-						amount: 5;
-						pokemonId: "POLTCHAGEIST";
-					};
-					type: "CANDY";
-				},
-			];
-			track: "FREE";
-		}
-	>
->;
-export type EventPassTierSettingsNovember2026Season70Free = S<
-	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_70_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_70_FREE",
 		{
 			minPointsRequired: 6900;
 			rank: 70;
 			rewards: [
 				{
-					pokecoin: 70;
-					type: "POKECOIN";
+					item: {
+						amount: 1;
+						item: "ITEM_TROY_DISK";
+					};
+					type: "ITEM";
 				},
 			];
 			track: "FREE";
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season71Free = S<
+export type EventPassTierSettingsDecember2026Season71Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_71_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_71_FREE",
 		{
 			minPointsRequired: 7000;
 			rank: 71;
@@ -1450,9 +1465,9 @@ export type EventPassTierSettingsNovember2026Season71Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season72Free = S<
+export type EventPassTierSettingsDecember2026Season72Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_72_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_72_FREE",
 		{
 			minPointsRequired: 7100;
 			rank: 72;
@@ -1461,9 +1476,9 @@ export type EventPassTierSettingsNovember2026Season72Free = S<
 					pokemonEncounter: {
 						isFeaturedPokemon: true;
 						pokemonDisplay: {
-							form: "SANDSHREW_ALOLA";
+							form: "BEEDRILL_NORMAL";
 						};
-						pokemonId: "SANDSHREW";
+						pokemonId: "BEEDRILL";
 					};
 					type: "POKEMON_ENCOUNTER";
 				},
@@ -1472,9 +1487,9 @@ export type EventPassTierSettingsNovember2026Season72Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season73Free = S<
+export type EventPassTierSettingsDecember2026Season73Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_73_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_73_FREE",
 		{
 			minPointsRequired: 7200;
 			rank: 73;
@@ -1482,7 +1497,7 @@ export type EventPassTierSettingsNovember2026Season73Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "SANDSHREW";
+						pokemonId: "WEEDLE";
 					};
 					type: "CANDY";
 				},
@@ -1491,9 +1506,9 @@ export type EventPassTierSettingsNovember2026Season73Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season74Free = S<
+export type EventPassTierSettingsDecember2026Season74Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_74_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_74_FREE",
 		{
 			minPointsRequired: 7300;
 			rank: 74;
@@ -1510,19 +1525,19 @@ export type EventPassTierSettingsNovember2026Season74Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season75Free = S<
+export type EventPassTierSettingsDecember2026Season75Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_75_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_75_FREE",
 		{
 			activeBonusDisplaySettings: {
 				bonusBoxes: [
 					{
-						iconType: "TRADE";
-						text: "trade_extra_candy";
+						iconType: "FRIENDSHIP";
+						text: "bonus_friendship_levelup_1.5x";
 					},
 					{
-						iconType: "TRADE";
-						text: "trade_guaranteed_candyxl";
+						iconType: "RAID";
+						text: "bonus_friendship_raid_double";
 					},
 					{
 						iconType: "GIFT";
@@ -1563,7 +1578,7 @@ export type EventPassTierSettingsNovember2026Season75Free = S<
 				{
 					playerAttribute: {
 						durationMins: 131487;
-						key: "november2026_season_pass_rank_04";
+						key: "december2026_season_pass_rank_04";
 					};
 					type: "PLAYER_ATTRIBUTE";
 				},
@@ -1572,9 +1587,9 @@ export type EventPassTierSettingsNovember2026Season75Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season76Free = S<
+export type EventPassTierSettingsDecember2026Season76Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_76_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_76_FREE",
 		{
 			minPointsRequired: 7500;
 			rank: 76;
@@ -1591,9 +1606,9 @@ export type EventPassTierSettingsNovember2026Season76Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season77Free = S<
+export type EventPassTierSettingsDecember2026Season77Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_77_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_77_FREE",
 		{
 			minPointsRequired: 7600;
 			rank: 77;
@@ -1603,9 +1618,9 @@ export type EventPassTierSettingsNovember2026Season77Free = S<
 						isFeaturedPokemon: true;
 						pokemonDisplay: {
 							breadModeEnum: "BREAD_MODE";
-							form: "COMBEE_NORMAL";
+							form: "MAGMAR_NORMAL";
 						};
-						pokemonId: "COMBEE";
+						pokemonId: "MAGMAR";
 					};
 					type: "POKEMON_ENCOUNTER";
 				},
@@ -1614,9 +1629,9 @@ export type EventPassTierSettingsNovember2026Season77Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season78Free = S<
+export type EventPassTierSettingsDecember2026Season78Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_78_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_78_FREE",
 		{
 			minPointsRequired: 7700;
 			rank: 78;
@@ -1624,7 +1639,7 @@ export type EventPassTierSettingsNovember2026Season78Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "COMBEE";
+						pokemonId: "MAGMAR";
 					};
 					type: "CANDY";
 				},
@@ -1633,9 +1648,9 @@ export type EventPassTierSettingsNovember2026Season78Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season79Free = S<
+export type EventPassTierSettingsDecember2026Season79Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_79_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_79_FREE",
 		{
 			minPointsRequired: 7800;
 			rank: 79;
@@ -1649,25 +1664,28 @@ export type EventPassTierSettingsNovember2026Season79Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season80Free = S<
+export type EventPassTierSettingsDecember2026Season80Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_80_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_80_FREE",
 		{
 			minPointsRequired: 7900;
 			rank: 80;
 			rewards: [
 				{
-					pokecoin: 80;
-					type: "POKECOIN";
+					item: {
+						amount: 1;
+						item: "ITEM_LUCKY_EGG";
+					};
+					type: "ITEM";
 				},
 			];
 			track: "FREE";
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season81Free = S<
+export type EventPassTierSettingsDecember2026Season81Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_81_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_81_FREE",
 		{
 			minPointsRequired: 8000;
 			rank: 81;
@@ -1681,9 +1699,9 @@ export type EventPassTierSettingsNovember2026Season81Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season82Free = S<
+export type EventPassTierSettingsDecember2026Season82Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_82_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_82_FREE",
 		{
 			minPointsRequired: 8100;
 			rank: 82;
@@ -1691,7 +1709,7 @@ export type EventPassTierSettingsNovember2026Season82Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "FIDOUGH";
+						pokemonId: "MASCHIFF";
 					};
 					type: "CANDY";
 				},
@@ -1700,9 +1718,9 @@ export type EventPassTierSettingsNovember2026Season82Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season83Free = S<
+export type EventPassTierSettingsDecember2026Season83Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_83_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_83_FREE",
 		{
 			minPointsRequired: 8200;
 			rank: 83;
@@ -1710,7 +1728,7 @@ export type EventPassTierSettingsNovember2026Season83Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "FIDOUGH";
+						pokemonId: "MASCHIFF";
 					};
 					type: "CANDY";
 				},
@@ -1719,9 +1737,9 @@ export type EventPassTierSettingsNovember2026Season83Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season84Free = S<
+export type EventPassTierSettingsDecember2026Season84Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_84_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_84_FREE",
 		{
 			minPointsRequired: 8300;
 			rank: 84;
@@ -1729,7 +1747,7 @@ export type EventPassTierSettingsNovember2026Season84Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "FLITTLE";
+						pokemonId: "BERGMITE";
 					};
 					type: "CANDY";
 				},
@@ -1738,9 +1756,9 @@ export type EventPassTierSettingsNovember2026Season84Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season85Free = S<
+export type EventPassTierSettingsDecember2026Season85Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_85_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_85_FREE",
 		{
 			minPointsRequired: 8400;
 			rank: 85;
@@ -1757,9 +1775,9 @@ export type EventPassTierSettingsNovember2026Season85Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season86Free = S<
+export type EventPassTierSettingsDecember2026Season86Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_86_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_86_FREE",
 		{
 			minPointsRequired: 8500;
 			rank: 86;
@@ -1776,9 +1794,9 @@ export type EventPassTierSettingsNovember2026Season86Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season87Free = S<
+export type EventPassTierSettingsDecember2026Season87Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_87_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_87_FREE",
 		{
 			minPointsRequired: 8600;
 			rank: 87;
@@ -1787,9 +1805,9 @@ export type EventPassTierSettingsNovember2026Season87Free = S<
 					pokemonEncounter: {
 						isFeaturedPokemon: true;
 						pokemonDisplay: {
-							form: "DUGTRIO_ALOLA";
+							form: "GLALIE_NORMAL";
 						};
-						pokemonId: "DUGTRIO";
+						pokemonId: "GLALIE";
 					};
 					type: "POKEMON_ENCOUNTER";
 				},
@@ -1798,9 +1816,9 @@ export type EventPassTierSettingsNovember2026Season87Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season88Free = S<
+export type EventPassTierSettingsDecember2026Season88Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_88_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_88_FREE",
 		{
 			minPointsRequired: 8700;
 			rank: 88;
@@ -1808,7 +1826,7 @@ export type EventPassTierSettingsNovember2026Season88Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "DIGLETT";
+						pokemonId: "SNORUNT";
 					};
 					type: "CANDY";
 				},
@@ -1817,9 +1835,9 @@ export type EventPassTierSettingsNovember2026Season88Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season89Free = S<
+export type EventPassTierSettingsDecember2026Season89Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_89_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_89_FREE",
 		{
 			minPointsRequired: 8800;
 			rank: 89;
@@ -1836,25 +1854,28 @@ export type EventPassTierSettingsNovember2026Season89Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season90Free = S<
+export type EventPassTierSettingsDecember2026Season90Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_90_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_90_FREE",
 		{
 			minPointsRequired: 8900;
 			rank: 90;
 			rewards: [
 				{
-					pokecoin: 90;
-					type: "POKECOIN";
+					item: {
+						amount: 1;
+						item: "ITEM_PAID_RAID_TICKET";
+					};
+					type: "ITEM";
 				},
 			];
 			track: "FREE";
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season91Free = S<
+export type EventPassTierSettingsDecember2026Season91Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_91_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_91_FREE",
 		{
 			minPointsRequired: 9000;
 			rank: 91;
@@ -1871,9 +1892,9 @@ export type EventPassTierSettingsNovember2026Season91Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season92Free = S<
+export type EventPassTierSettingsDecember2026Season92Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_92_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_92_FREE",
 		{
 			minPointsRequired: 9100;
 			rank: 92;
@@ -1882,9 +1903,9 @@ export type EventPassTierSettingsNovember2026Season92Free = S<
 					pokemonEncounter: {
 						isFeaturedPokemon: true;
 						pokemonDisplay: {
-							form: "GIBLE_NORMAL";
+							form: "GOOMY_NORMAL";
 						};
-						pokemonId: "GIBLE";
+						pokemonId: "GOOMY";
 					};
 					type: "POKEMON_ENCOUNTER";
 				},
@@ -1893,9 +1914,9 @@ export type EventPassTierSettingsNovember2026Season92Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season93Free = S<
+export type EventPassTierSettingsDecember2026Season93Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_93_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_93_FREE",
 		{
 			minPointsRequired: 9200;
 			rank: 93;
@@ -1903,7 +1924,7 @@ export type EventPassTierSettingsNovember2026Season93Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "GIBLE";
+						pokemonId: "GOOMY";
 					};
 					type: "CANDY";
 				},
@@ -1912,9 +1933,9 @@ export type EventPassTierSettingsNovember2026Season93Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season94Free = S<
+export type EventPassTierSettingsDecember2026Season94Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_94_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_94_FREE",
 		{
 			minPointsRequired: 9300;
 			rank: 94;
@@ -1922,7 +1943,7 @@ export type EventPassTierSettingsNovember2026Season94Free = S<
 				{
 					candy: {
 						amount: 5;
-						pokemonId: "TURTONATOR";
+						pokemonId: "CHARCADET";
 					};
 					type: "CANDY";
 				},
@@ -1931,9 +1952,9 @@ export type EventPassTierSettingsNovember2026Season94Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season95Free = S<
+export type EventPassTierSettingsDecember2026Season95Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_95_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_95_FREE",
 		{
 			minPointsRequired: 9400;
 			rank: 95;
@@ -1950,9 +1971,9 @@ export type EventPassTierSettingsNovember2026Season95Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season96Free = S<
+export type EventPassTierSettingsDecember2026Season96Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_96_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_96_FREE",
 		{
 			minPointsRequired: 9500;
 			rank: 96;
@@ -1969,9 +1990,9 @@ export type EventPassTierSettingsNovember2026Season96Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season97Free = S<
+export type EventPassTierSettingsDecember2026Season97Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_97_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_97_FREE",
 		{
 			minPointsRequired: 9600;
 			rank: 97;
@@ -1979,7 +2000,7 @@ export type EventPassTierSettingsNovember2026Season97Free = S<
 				{
 					candy: {
 						amount: 3;
-						pokemonId: "GROUDON";
+						pokemonId: "KYUREM";
 					};
 					type: "CANDY";
 				},
@@ -1988,9 +2009,9 @@ export type EventPassTierSettingsNovember2026Season97Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season98Free = S<
+export type EventPassTierSettingsDecember2026Season98Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_98_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_98_FREE",
 		{
 			minPointsRequired: 9700;
 			rank: 98;
@@ -2004,9 +2025,9 @@ export type EventPassTierSettingsNovember2026Season98Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season99Free = S<
+export type EventPassTierSettingsDecember2026Season99Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_99_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_99_FREE",
 		{
 			minPointsRequired: 9800;
 			rank: 99;
@@ -2020,10 +2041,11 @@ export type EventPassTierSettingsNovember2026Season99Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season100Free = S<
+export type EventPassTierSettingsDecember2026Season100Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_100_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_100_FREE",
 		{
+			isMilestoneRank: true;
 			minPointsRequired: 9900;
 			rank: 100;
 			rewards: [
@@ -2031,9 +2053,9 @@ export type EventPassTierSettingsNovember2026Season100Free = S<
 					pokemonEncounter: {
 						isFeaturedPokemon: true;
 						pokemonDisplay: {
-							form: "GROUDON_NORMAL";
+							form: "KYUREM_NORMAL";
 						};
-						pokemonId: "GROUDON";
+						pokemonId: "KYUREM";
 						statsLimitsOverride: {
 							maxPokemonLevel: 20;
 							minPokemonLevel: 20;
@@ -2046,9 +2068,9 @@ export type EventPassTierSettingsNovember2026Season100Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season101Free = S<
+export type EventPassTierSettingsDecember2026Season101Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_101_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_101_FREE",
 		{
 			minPointsRequired: 10000;
 			rank: 101;
@@ -2062,9 +2084,9 @@ export type EventPassTierSettingsNovember2026Season101Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season102Free = S<
+export type EventPassTierSettingsDecember2026Season102Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_102_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_102_FREE",
 		{
 			minPointsRequired: 10100;
 			rank: 102;
@@ -2078,9 +2100,9 @@ export type EventPassTierSettingsNovember2026Season102Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season103Free = S<
+export type EventPassTierSettingsDecember2026Season103Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_103_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_103_FREE",
 		{
 			minPointsRequired: 10200;
 			rank: 103;
@@ -2094,9 +2116,9 @@ export type EventPassTierSettingsNovember2026Season103Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season104Free = S<
+export type EventPassTierSettingsDecember2026Season104Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_104_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_104_FREE",
 		{
 			minPointsRequired: 10300;
 			rank: 104;
@@ -2110,9 +2132,9 @@ export type EventPassTierSettingsNovember2026Season104Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season105Free = S<
+export type EventPassTierSettingsDecember2026Season105Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_105_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_105_FREE",
 		{
 			minPointsRequired: 10400;
 			rank: 105;
@@ -2126,9 +2148,9 @@ export type EventPassTierSettingsNovember2026Season105Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season106Free = S<
+export type EventPassTierSettingsDecember2026Season106Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_106_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_106_FREE",
 		{
 			minPointsRequired: 10500;
 			rank: 106;
@@ -2142,9 +2164,9 @@ export type EventPassTierSettingsNovember2026Season106Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season107Free = S<
+export type EventPassTierSettingsDecember2026Season107Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_107_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_107_FREE",
 		{
 			minPointsRequired: 10600;
 			rank: 107;
@@ -2158,9 +2180,9 @@ export type EventPassTierSettingsNovember2026Season107Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season108Free = S<
+export type EventPassTierSettingsDecember2026Season108Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_108_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_108_FREE",
 		{
 			minPointsRequired: 10700;
 			rank: 108;
@@ -2174,9 +2196,9 @@ export type EventPassTierSettingsNovember2026Season108Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season109Free = S<
+export type EventPassTierSettingsDecember2026Season109Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_109_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_109_FREE",
 		{
 			minPointsRequired: 10800;
 			rank: 109;
@@ -2190,9 +2212,9 @@ export type EventPassTierSettingsNovember2026Season109Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season110Free = S<
+export type EventPassTierSettingsDecember2026Season110Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_110_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_110_FREE",
 		{
 			minPointsRequired: 10900;
 			rank: 110;
@@ -2206,9 +2228,9 @@ export type EventPassTierSettingsNovember2026Season110Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season111Free = S<
+export type EventPassTierSettingsDecember2026Season111Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_111_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_111_FREE",
 		{
 			minPointsRequired: 11000;
 			rank: 111;
@@ -2222,9 +2244,9 @@ export type EventPassTierSettingsNovember2026Season111Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season112Free = S<
+export type EventPassTierSettingsDecember2026Season112Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_112_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_112_FREE",
 		{
 			minPointsRequired: 11100;
 			rank: 112;
@@ -2238,9 +2260,9 @@ export type EventPassTierSettingsNovember2026Season112Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season113Free = S<
+export type EventPassTierSettingsDecember2026Season113Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_113_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_113_FREE",
 		{
 			minPointsRequired: 11200;
 			rank: 113;
@@ -2254,9 +2276,9 @@ export type EventPassTierSettingsNovember2026Season113Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season114Free = S<
+export type EventPassTierSettingsDecember2026Season114Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_114_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_114_FREE",
 		{
 			minPointsRequired: 11300;
 			rank: 114;
@@ -2270,9 +2292,9 @@ export type EventPassTierSettingsNovember2026Season114Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season115Free = S<
+export type EventPassTierSettingsDecember2026Season115Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_115_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_115_FREE",
 		{
 			minPointsRequired: 11400;
 			rank: 115;
@@ -2286,9 +2308,9 @@ export type EventPassTierSettingsNovember2026Season115Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season116Free = S<
+export type EventPassTierSettingsDecember2026Season116Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_116_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_116_FREE",
 		{
 			minPointsRequired: 11500;
 			rank: 116;
@@ -2302,9 +2324,9 @@ export type EventPassTierSettingsNovember2026Season116Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season117Free = S<
+export type EventPassTierSettingsDecember2026Season117Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_117_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_117_FREE",
 		{
 			minPointsRequired: 11600;
 			rank: 117;
@@ -2318,9 +2340,9 @@ export type EventPassTierSettingsNovember2026Season117Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season118Free = S<
+export type EventPassTierSettingsDecember2026Season118Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_118_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_118_FREE",
 		{
 			minPointsRequired: 11700;
 			rank: 118;
@@ -2334,9 +2356,9 @@ export type EventPassTierSettingsNovember2026Season118Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season119Free = S<
+export type EventPassTierSettingsDecember2026Season119Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_119_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_119_FREE",
 		{
 			minPointsRequired: 11800;
 			rank: 119;
@@ -2350,9 +2372,9 @@ export type EventPassTierSettingsNovember2026Season119Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season120Free = S<
+export type EventPassTierSettingsDecember2026Season120Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_120_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_120_FREE",
 		{
 			minPointsRequired: 11900;
 			rank: 120;
@@ -2366,9 +2388,9 @@ export type EventPassTierSettingsNovember2026Season120Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season121Free = S<
+export type EventPassTierSettingsDecember2026Season121Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_121_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_121_FREE",
 		{
 			minPointsRequired: 12000;
 			rank: 121;
@@ -2382,9 +2404,9 @@ export type EventPassTierSettingsNovember2026Season121Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season122Free = S<
+export type EventPassTierSettingsDecember2026Season122Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_122_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_122_FREE",
 		{
 			minPointsRequired: 12100;
 			rank: 122;
@@ -2398,9 +2420,9 @@ export type EventPassTierSettingsNovember2026Season122Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season123Free = S<
+export type EventPassTierSettingsDecember2026Season123Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_123_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_123_FREE",
 		{
 			minPointsRequired: 12200;
 			rank: 123;
@@ -2414,9 +2436,9 @@ export type EventPassTierSettingsNovember2026Season123Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season124Free = S<
+export type EventPassTierSettingsDecember2026Season124Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_124_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_124_FREE",
 		{
 			minPointsRequired: 12300;
 			rank: 124;
@@ -2430,9 +2452,9 @@ export type EventPassTierSettingsNovember2026Season124Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season125Free = S<
+export type EventPassTierSettingsDecember2026Season125Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_125_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_125_FREE",
 		{
 			minPointsRequired: 12400;
 			rank: 125;
@@ -2446,9 +2468,9 @@ export type EventPassTierSettingsNovember2026Season125Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season126Free = S<
+export type EventPassTierSettingsDecember2026Season126Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_126_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_126_FREE",
 		{
 			minPointsRequired: 12500;
 			rank: 126;
@@ -2462,9 +2484,9 @@ export type EventPassTierSettingsNovember2026Season126Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season127Free = S<
+export type EventPassTierSettingsDecember2026Season127Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_127_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_127_FREE",
 		{
 			minPointsRequired: 12600;
 			rank: 127;
@@ -2478,9 +2500,9 @@ export type EventPassTierSettingsNovember2026Season127Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season128Free = S<
+export type EventPassTierSettingsDecember2026Season128Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_128_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_128_FREE",
 		{
 			minPointsRequired: 12700;
 			rank: 128;
@@ -2494,9 +2516,9 @@ export type EventPassTierSettingsNovember2026Season128Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season129Free = S<
+export type EventPassTierSettingsDecember2026Season129Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_129_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_129_FREE",
 		{
 			minPointsRequired: 12800;
 			rank: 129;
@@ -2510,9 +2532,9 @@ export type EventPassTierSettingsNovember2026Season129Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season130Free = S<
+export type EventPassTierSettingsDecember2026Season130Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_130_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_130_FREE",
 		{
 			minPointsRequired: 12900;
 			rank: 130;
@@ -2526,9 +2548,9 @@ export type EventPassTierSettingsNovember2026Season130Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season131Free = S<
+export type EventPassTierSettingsDecember2026Season131Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_131_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_131_FREE",
 		{
 			minPointsRequired: 13000;
 			rank: 131;
@@ -2542,9 +2564,9 @@ export type EventPassTierSettingsNovember2026Season131Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season132Free = S<
+export type EventPassTierSettingsDecember2026Season132Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_132_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_132_FREE",
 		{
 			minPointsRequired: 13100;
 			rank: 132;
@@ -2558,9 +2580,9 @@ export type EventPassTierSettingsNovember2026Season132Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season133Free = S<
+export type EventPassTierSettingsDecember2026Season133Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_133_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_133_FREE",
 		{
 			minPointsRequired: 13200;
 			rank: 133;
@@ -2574,9 +2596,9 @@ export type EventPassTierSettingsNovember2026Season133Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season134Free = S<
+export type EventPassTierSettingsDecember2026Season134Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_134_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_134_FREE",
 		{
 			minPointsRequired: 13300;
 			rank: 134;
@@ -2590,9 +2612,9 @@ export type EventPassTierSettingsNovember2026Season134Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season135Free = S<
+export type EventPassTierSettingsDecember2026Season135Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_135_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_135_FREE",
 		{
 			minPointsRequired: 13400;
 			rank: 135;
@@ -2606,9 +2628,9 @@ export type EventPassTierSettingsNovember2026Season135Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season136Free = S<
+export type EventPassTierSettingsDecember2026Season136Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_136_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_136_FREE",
 		{
 			minPointsRequired: 13500;
 			rank: 136;
@@ -2622,9 +2644,9 @@ export type EventPassTierSettingsNovember2026Season136Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season137Free = S<
+export type EventPassTierSettingsDecember2026Season137Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_137_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_137_FREE",
 		{
 			minPointsRequired: 13600;
 			rank: 137;
@@ -2638,9 +2660,9 @@ export type EventPassTierSettingsNovember2026Season137Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season138Free = S<
+export type EventPassTierSettingsDecember2026Season138Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_138_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_138_FREE",
 		{
 			minPointsRequired: 13700;
 			rank: 138;
@@ -2654,9 +2676,9 @@ export type EventPassTierSettingsNovember2026Season138Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season139Free = S<
+export type EventPassTierSettingsDecember2026Season139Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_139_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_139_FREE",
 		{
 			minPointsRequired: 13800;
 			rank: 139;
@@ -2670,9 +2692,9 @@ export type EventPassTierSettingsNovember2026Season139Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season140Free = S<
+export type EventPassTierSettingsDecember2026Season140Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_140_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_140_FREE",
 		{
 			minPointsRequired: 13900;
 			rank: 140;
@@ -2686,9 +2708,9 @@ export type EventPassTierSettingsNovember2026Season140Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season141Free = S<
+export type EventPassTierSettingsDecember2026Season141Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_141_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_141_FREE",
 		{
 			minPointsRequired: 14000;
 			rank: 141;
@@ -2702,9 +2724,9 @@ export type EventPassTierSettingsNovember2026Season141Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season142Free = S<
+export type EventPassTierSettingsDecember2026Season142Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_142_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_142_FREE",
 		{
 			minPointsRequired: 14100;
 			rank: 142;
@@ -2718,9 +2740,9 @@ export type EventPassTierSettingsNovember2026Season142Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season143Free = S<
+export type EventPassTierSettingsDecember2026Season143Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_143_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_143_FREE",
 		{
 			minPointsRequired: 14200;
 			rank: 143;
@@ -2734,9 +2756,9 @@ export type EventPassTierSettingsNovember2026Season143Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season144Free = S<
+export type EventPassTierSettingsDecember2026Season144Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_144_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_144_FREE",
 		{
 			minPointsRequired: 14300;
 			rank: 144;
@@ -2750,9 +2772,9 @@ export type EventPassTierSettingsNovember2026Season144Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season145Free = S<
+export type EventPassTierSettingsDecember2026Season145Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_145_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_145_FREE",
 		{
 			minPointsRequired: 14400;
 			rank: 145;
@@ -2766,9 +2788,9 @@ export type EventPassTierSettingsNovember2026Season145Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season146Free = S<
+export type EventPassTierSettingsDecember2026Season146Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_146_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_146_FREE",
 		{
 			minPointsRequired: 14500;
 			rank: 146;
@@ -2782,9 +2804,9 @@ export type EventPassTierSettingsNovember2026Season146Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season147Free = S<
+export type EventPassTierSettingsDecember2026Season147Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_147_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_147_FREE",
 		{
 			minPointsRequired: 14600;
 			rank: 147;
@@ -2798,9 +2820,9 @@ export type EventPassTierSettingsNovember2026Season147Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season148Free = S<
+export type EventPassTierSettingsDecember2026Season148Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_148_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_148_FREE",
 		{
 			minPointsRequired: 14700;
 			rank: 148;
@@ -2814,9 +2836,9 @@ export type EventPassTierSettingsNovember2026Season148Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season149Free = S<
+export type EventPassTierSettingsDecember2026Season149Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_149_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_149_FREE",
 		{
 			minPointsRequired: 14800;
 			rank: 149;
@@ -2830,9 +2852,9 @@ export type EventPassTierSettingsNovember2026Season149Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season150Free = S<
+export type EventPassTierSettingsDecember2026Season150Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_150_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_150_FREE",
 		{
 			minPointsRequired: 14900;
 			rank: 150;
@@ -2846,9 +2868,9 @@ export type EventPassTierSettingsNovember2026Season150Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season151Free = S<
+export type EventPassTierSettingsDecember2026Season151Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_151_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_151_FREE",
 		{
 			minPointsRequired: 15000;
 			rank: 151;
@@ -2862,9 +2884,9 @@ export type EventPassTierSettingsNovember2026Season151Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season152Free = S<
+export type EventPassTierSettingsDecember2026Season152Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_152_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_152_FREE",
 		{
 			minPointsRequired: 15100;
 			rank: 152;
@@ -2878,9 +2900,9 @@ export type EventPassTierSettingsNovember2026Season152Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season153Free = S<
+export type EventPassTierSettingsDecember2026Season153Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_153_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_153_FREE",
 		{
 			minPointsRequired: 15200;
 			rank: 153;
@@ -2894,9 +2916,9 @@ export type EventPassTierSettingsNovember2026Season153Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season154Free = S<
+export type EventPassTierSettingsDecember2026Season154Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_154_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_154_FREE",
 		{
 			minPointsRequired: 15300;
 			rank: 154;
@@ -2910,9 +2932,9 @@ export type EventPassTierSettingsNovember2026Season154Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season155Free = S<
+export type EventPassTierSettingsDecember2026Season155Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_155_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_155_FREE",
 		{
 			minPointsRequired: 15400;
 			rank: 155;
@@ -2926,9 +2948,9 @@ export type EventPassTierSettingsNovember2026Season155Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season156Free = S<
+export type EventPassTierSettingsDecember2026Season156Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_156_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_156_FREE",
 		{
 			minPointsRequired: 15500;
 			rank: 156;
@@ -2942,9 +2964,9 @@ export type EventPassTierSettingsNovember2026Season156Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season157Free = S<
+export type EventPassTierSettingsDecember2026Season157Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_157_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_157_FREE",
 		{
 			minPointsRequired: 15600;
 			rank: 157;
@@ -2958,9 +2980,9 @@ export type EventPassTierSettingsNovember2026Season157Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season158Free = S<
+export type EventPassTierSettingsDecember2026Season158Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_158_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_158_FREE",
 		{
 			minPointsRequired: 15700;
 			rank: 158;
@@ -2974,9 +2996,9 @@ export type EventPassTierSettingsNovember2026Season158Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season159Free = S<
+export type EventPassTierSettingsDecember2026Season159Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_159_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_159_FREE",
 		{
 			minPointsRequired: 15800;
 			rank: 159;
@@ -2990,9 +3012,9 @@ export type EventPassTierSettingsNovember2026Season159Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season160Free = S<
+export type EventPassTierSettingsDecember2026Season160Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_160_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_160_FREE",
 		{
 			minPointsRequired: 15900;
 			rank: 160;
@@ -3006,9 +3028,9 @@ export type EventPassTierSettingsNovember2026Season160Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season161Free = S<
+export type EventPassTierSettingsDecember2026Season161Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_161_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_161_FREE",
 		{
 			minPointsRequired: 16000;
 			rank: 161;
@@ -3022,9 +3044,9 @@ export type EventPassTierSettingsNovember2026Season161Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season162Free = S<
+export type EventPassTierSettingsDecember2026Season162Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_162_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_162_FREE",
 		{
 			minPointsRequired: 16100;
 			rank: 162;
@@ -3038,9 +3060,9 @@ export type EventPassTierSettingsNovember2026Season162Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season163Free = S<
+export type EventPassTierSettingsDecember2026Season163Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_163_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_163_FREE",
 		{
 			minPointsRequired: 16200;
 			rank: 163;
@@ -3054,9 +3076,9 @@ export type EventPassTierSettingsNovember2026Season163Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season164Free = S<
+export type EventPassTierSettingsDecember2026Season164Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_164_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_164_FREE",
 		{
 			minPointsRequired: 16300;
 			rank: 164;
@@ -3070,9 +3092,9 @@ export type EventPassTierSettingsNovember2026Season164Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season165Free = S<
+export type EventPassTierSettingsDecember2026Season165Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_165_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_165_FREE",
 		{
 			minPointsRequired: 16400;
 			rank: 165;
@@ -3086,9 +3108,9 @@ export type EventPassTierSettingsNovember2026Season165Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season166Free = S<
+export type EventPassTierSettingsDecember2026Season166Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_166_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_166_FREE",
 		{
 			minPointsRequired: 16500;
 			rank: 166;
@@ -3102,9 +3124,9 @@ export type EventPassTierSettingsNovember2026Season166Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season167Free = S<
+export type EventPassTierSettingsDecember2026Season167Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_167_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_167_FREE",
 		{
 			minPointsRequired: 16600;
 			rank: 167;
@@ -3118,9 +3140,9 @@ export type EventPassTierSettingsNovember2026Season167Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season168Free = S<
+export type EventPassTierSettingsDecember2026Season168Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_168_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_168_FREE",
 		{
 			minPointsRequired: 16700;
 			rank: 168;
@@ -3134,9 +3156,9 @@ export type EventPassTierSettingsNovember2026Season168Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season169Free = S<
+export type EventPassTierSettingsDecember2026Season169Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_169_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_169_FREE",
 		{
 			minPointsRequired: 16800;
 			rank: 169;
@@ -3150,9 +3172,9 @@ export type EventPassTierSettingsNovember2026Season169Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season170Free = S<
+export type EventPassTierSettingsDecember2026Season170Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_170_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_170_FREE",
 		{
 			minPointsRequired: 16900;
 			rank: 170;
@@ -3166,9 +3188,9 @@ export type EventPassTierSettingsNovember2026Season170Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season171Free = S<
+export type EventPassTierSettingsDecember2026Season171Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_171_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_171_FREE",
 		{
 			minPointsRequired: 17000;
 			rank: 171;
@@ -3182,9 +3204,9 @@ export type EventPassTierSettingsNovember2026Season171Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season172Free = S<
+export type EventPassTierSettingsDecember2026Season172Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_172_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_172_FREE",
 		{
 			minPointsRequired: 17100;
 			rank: 172;
@@ -3198,9 +3220,9 @@ export type EventPassTierSettingsNovember2026Season172Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season173Free = S<
+export type EventPassTierSettingsDecember2026Season173Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_173_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_173_FREE",
 		{
 			minPointsRequired: 17200;
 			rank: 173;
@@ -3214,9 +3236,9 @@ export type EventPassTierSettingsNovember2026Season173Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season174Free = S<
+export type EventPassTierSettingsDecember2026Season174Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_174_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_174_FREE",
 		{
 			minPointsRequired: 17300;
 			rank: 174;
@@ -3230,9 +3252,9 @@ export type EventPassTierSettingsNovember2026Season174Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season175Free = S<
+export type EventPassTierSettingsDecember2026Season175Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_175_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_175_FREE",
 		{
 			minPointsRequired: 17400;
 			rank: 175;
@@ -3246,9 +3268,9 @@ export type EventPassTierSettingsNovember2026Season175Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season176Free = S<
+export type EventPassTierSettingsDecember2026Season176Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_176_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_176_FREE",
 		{
 			minPointsRequired: 17500;
 			rank: 176;
@@ -3262,9 +3284,9 @@ export type EventPassTierSettingsNovember2026Season176Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season177Free = S<
+export type EventPassTierSettingsDecember2026Season177Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_177_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_177_FREE",
 		{
 			minPointsRequired: 17600;
 			rank: 177;
@@ -3278,9 +3300,9 @@ export type EventPassTierSettingsNovember2026Season177Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season178Free = S<
+export type EventPassTierSettingsDecember2026Season178Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_178_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_178_FREE",
 		{
 			minPointsRequired: 17700;
 			rank: 178;
@@ -3294,9 +3316,9 @@ export type EventPassTierSettingsNovember2026Season178Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season179Free = S<
+export type EventPassTierSettingsDecember2026Season179Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_179_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_179_FREE",
 		{
 			minPointsRequired: 17800;
 			rank: 179;
@@ -3310,9 +3332,9 @@ export type EventPassTierSettingsNovember2026Season179Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season180Free = S<
+export type EventPassTierSettingsDecember2026Season180Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_180_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_180_FREE",
 		{
 			minPointsRequired: 17900;
 			rank: 180;
@@ -3326,9 +3348,9 @@ export type EventPassTierSettingsNovember2026Season180Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season181Free = S<
+export type EventPassTierSettingsDecember2026Season181Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_181_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_181_FREE",
 		{
 			minPointsRequired: 18000;
 			rank: 181;
@@ -3342,9 +3364,9 @@ export type EventPassTierSettingsNovember2026Season181Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season182Free = S<
+export type EventPassTierSettingsDecember2026Season182Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_182_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_182_FREE",
 		{
 			minPointsRequired: 18100;
 			rank: 182;
@@ -3358,9 +3380,9 @@ export type EventPassTierSettingsNovember2026Season182Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season183Free = S<
+export type EventPassTierSettingsDecember2026Season183Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_183_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_183_FREE",
 		{
 			minPointsRequired: 18200;
 			rank: 183;
@@ -3374,9 +3396,9 @@ export type EventPassTierSettingsNovember2026Season183Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season184Free = S<
+export type EventPassTierSettingsDecember2026Season184Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_184_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_184_FREE",
 		{
 			minPointsRequired: 18300;
 			rank: 184;
@@ -3390,9 +3412,9 @@ export type EventPassTierSettingsNovember2026Season184Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season185Free = S<
+export type EventPassTierSettingsDecember2026Season185Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_185_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_185_FREE",
 		{
 			minPointsRequired: 18400;
 			rank: 185;
@@ -3406,9 +3428,9 @@ export type EventPassTierSettingsNovember2026Season185Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season186Free = S<
+export type EventPassTierSettingsDecember2026Season186Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_186_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_186_FREE",
 		{
 			minPointsRequired: 18500;
 			rank: 186;
@@ -3422,9 +3444,9 @@ export type EventPassTierSettingsNovember2026Season186Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season187Free = S<
+export type EventPassTierSettingsDecember2026Season187Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_187_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_187_FREE",
 		{
 			minPointsRequired: 18600;
 			rank: 187;
@@ -3438,9 +3460,9 @@ export type EventPassTierSettingsNovember2026Season187Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season188Free = S<
+export type EventPassTierSettingsDecember2026Season188Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_188_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_188_FREE",
 		{
 			minPointsRequired: 18700;
 			rank: 188;
@@ -3454,9 +3476,9 @@ export type EventPassTierSettingsNovember2026Season188Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season189Free = S<
+export type EventPassTierSettingsDecember2026Season189Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_189_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_189_FREE",
 		{
 			minPointsRequired: 18800;
 			rank: 189;
@@ -3470,9 +3492,9 @@ export type EventPassTierSettingsNovember2026Season189Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season190Free = S<
+export type EventPassTierSettingsDecember2026Season190Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_190_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_190_FREE",
 		{
 			minPointsRequired: 18900;
 			rank: 190;
@@ -3486,9 +3508,9 @@ export type EventPassTierSettingsNovember2026Season190Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season191Free = S<
+export type EventPassTierSettingsDecember2026Season191Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_191_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_191_FREE",
 		{
 			minPointsRequired: 19000;
 			rank: 191;
@@ -3502,9 +3524,9 @@ export type EventPassTierSettingsNovember2026Season191Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season192Free = S<
+export type EventPassTierSettingsDecember2026Season192Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_192_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_192_FREE",
 		{
 			minPointsRequired: 19100;
 			rank: 192;
@@ -3518,9 +3540,9 @@ export type EventPassTierSettingsNovember2026Season192Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season193Free = S<
+export type EventPassTierSettingsDecember2026Season193Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_193_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_193_FREE",
 		{
 			minPointsRequired: 19200;
 			rank: 193;
@@ -3534,9 +3556,9 @@ export type EventPassTierSettingsNovember2026Season193Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season194Free = S<
+export type EventPassTierSettingsDecember2026Season194Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_194_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_194_FREE",
 		{
 			minPointsRequired: 19300;
 			rank: 194;
@@ -3550,9 +3572,9 @@ export type EventPassTierSettingsNovember2026Season194Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season195Free = S<
+export type EventPassTierSettingsDecember2026Season195Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_195_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_195_FREE",
 		{
 			minPointsRequired: 19400;
 			rank: 195;
@@ -3566,9 +3588,9 @@ export type EventPassTierSettingsNovember2026Season195Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season196Free = S<
+export type EventPassTierSettingsDecember2026Season196Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_196_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_196_FREE",
 		{
 			minPointsRequired: 19500;
 			rank: 196;
@@ -3582,9 +3604,9 @@ export type EventPassTierSettingsNovember2026Season196Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season197Free = S<
+export type EventPassTierSettingsDecember2026Season197Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_197_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_197_FREE",
 		{
 			minPointsRequired: 19600;
 			rank: 197;
@@ -3598,9 +3620,9 @@ export type EventPassTierSettingsNovember2026Season197Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season198Free = S<
+export type EventPassTierSettingsDecember2026Season198Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_198_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_198_FREE",
 		{
 			minPointsRequired: 19700;
 			rank: 198;
@@ -3614,9 +3636,9 @@ export type EventPassTierSettingsNovember2026Season198Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season199Free = S<
+export type EventPassTierSettingsDecember2026Season199Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_199_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_199_FREE",
 		{
 			minPointsRequired: 19800;
 			rank: 199;
@@ -3630,9 +3652,9 @@ export type EventPassTierSettingsNovember2026Season199Free = S<
 		}
 	>
 >;
-export type EventPassTierSettingsNovember2026Season200Free = S<
+export type EventPassTierSettingsDecember2026Season200Free = S<
 	EventPassTierSettings<
-		"EVENT_PASS_NOVEMBER2026_SEASON_200_FREE",
+		"EVENT_PASS_DECEMBER2026_SEASON_200_FREE",
 		{
 			minPointsRequired: 19900;
 			rank: 200;
@@ -3647,204 +3669,204 @@ export type EventPassTierSettingsNovember2026Season200Free = S<
 	>
 >;
 
-export type EventPassTierSettingsFreeNovember2026MasterfileEntry =
-	| EventPassTierSettingsNovember2026Season1Free
-	| EventPassTierSettingsNovember2026Season2Free
-	| EventPassTierSettingsNovember2026Season3Free
-	| EventPassTierSettingsNovember2026Season4Free
-	| EventPassTierSettingsNovember2026Season5Free
-	| EventPassTierSettingsNovember2026Season6Free
-	| EventPassTierSettingsNovember2026Season7Free
-	| EventPassTierSettingsNovember2026Season8Free
-	| EventPassTierSettingsNovember2026Season9Free
-	| EventPassTierSettingsNovember2026Season10Free
-	| EventPassTierSettingsNovember2026Season11Free
-	| EventPassTierSettingsNovember2026Season12Free
-	| EventPassTierSettingsNovember2026Season13Free
-	| EventPassTierSettingsNovember2026Season14Free
-	| EventPassTierSettingsNovember2026Season15Free
-	| EventPassTierSettingsNovember2026Season16Free
-	| EventPassTierSettingsNovember2026Season17Free
-	| EventPassTierSettingsNovember2026Season18Free
-	| EventPassTierSettingsNovember2026Season19Free
-	| EventPassTierSettingsNovember2026Season20Free
-	| EventPassTierSettingsNovember2026Season21Free
-	| EventPassTierSettingsNovember2026Season22Free
-	| EventPassTierSettingsNovember2026Season23Free
-	| EventPassTierSettingsNovember2026Season24Free
-	| EventPassTierSettingsNovember2026Season25Free
-	| EventPassTierSettingsNovember2026Season26Free
-	| EventPassTierSettingsNovember2026Season27Free
-	| EventPassTierSettingsNovember2026Season28Free
-	| EventPassTierSettingsNovember2026Season29Free
-	| EventPassTierSettingsNovember2026Season30Free
-	| EventPassTierSettingsNovember2026Season31Free
-	| EventPassTierSettingsNovember2026Season32Free
-	| EventPassTierSettingsNovember2026Season33Free
-	| EventPassTierSettingsNovember2026Season34Free
-	| EventPassTierSettingsNovember2026Season35Free
-	| EventPassTierSettingsNovember2026Season36Free
-	| EventPassTierSettingsNovember2026Season37Free
-	| EventPassTierSettingsNovember2026Season38Free
-	| EventPassTierSettingsNovember2026Season39Free
-	| EventPassTierSettingsNovember2026Season40Free
-	| EventPassTierSettingsNovember2026Season41Free
-	| EventPassTierSettingsNovember2026Season42Free
-	| EventPassTierSettingsNovember2026Season43Free
-	| EventPassTierSettingsNovember2026Season44Free
-	| EventPassTierSettingsNovember2026Season45Free
-	| EventPassTierSettingsNovember2026Season46Free
-	| EventPassTierSettingsNovember2026Season47Free
-	| EventPassTierSettingsNovember2026Season48Free
-	| EventPassTierSettingsNovember2026Season49Free
-	| EventPassTierSettingsNovember2026Season50Free
-	| EventPassTierSettingsNovember2026Season51Free
-	| EventPassTierSettingsNovember2026Season52Free
-	| EventPassTierSettingsNovember2026Season53Free
-	| EventPassTierSettingsNovember2026Season54Free
-	| EventPassTierSettingsNovember2026Season55Free
-	| EventPassTierSettingsNovember2026Season56Free
-	| EventPassTierSettingsNovember2026Season57Free
-	| EventPassTierSettingsNovember2026Season58Free
-	| EventPassTierSettingsNovember2026Season59Free
-	| EventPassTierSettingsNovember2026Season60Free
-	| EventPassTierSettingsNovember2026Season61Free
-	| EventPassTierSettingsNovember2026Season62Free
-	| EventPassTierSettingsNovember2026Season63Free
-	| EventPassTierSettingsNovember2026Season64Free
-	| EventPassTierSettingsNovember2026Season65Free
-	| EventPassTierSettingsNovember2026Season66Free
-	| EventPassTierSettingsNovember2026Season67Free
-	| EventPassTierSettingsNovember2026Season68Free
-	| EventPassTierSettingsNovember2026Season69Free
-	| EventPassTierSettingsNovember2026Season70Free
-	| EventPassTierSettingsNovember2026Season71Free
-	| EventPassTierSettingsNovember2026Season72Free
-	| EventPassTierSettingsNovember2026Season73Free
-	| EventPassTierSettingsNovember2026Season74Free
-	| EventPassTierSettingsNovember2026Season75Free
-	| EventPassTierSettingsNovember2026Season76Free
-	| EventPassTierSettingsNovember2026Season77Free
-	| EventPassTierSettingsNovember2026Season78Free
-	| EventPassTierSettingsNovember2026Season79Free
-	| EventPassTierSettingsNovember2026Season80Free
-	| EventPassTierSettingsNovember2026Season81Free
-	| EventPassTierSettingsNovember2026Season82Free
-	| EventPassTierSettingsNovember2026Season83Free
-	| EventPassTierSettingsNovember2026Season84Free
-	| EventPassTierSettingsNovember2026Season85Free
-	| EventPassTierSettingsNovember2026Season86Free
-	| EventPassTierSettingsNovember2026Season87Free
-	| EventPassTierSettingsNovember2026Season88Free
-	| EventPassTierSettingsNovember2026Season89Free
-	| EventPassTierSettingsNovember2026Season90Free
-	| EventPassTierSettingsNovember2026Season91Free
-	| EventPassTierSettingsNovember2026Season92Free
-	| EventPassTierSettingsNovember2026Season93Free
-	| EventPassTierSettingsNovember2026Season94Free
-	| EventPassTierSettingsNovember2026Season95Free
-	| EventPassTierSettingsNovember2026Season96Free
-	| EventPassTierSettingsNovember2026Season97Free
-	| EventPassTierSettingsNovember2026Season98Free
-	| EventPassTierSettingsNovember2026Season99Free
-	| EventPassTierSettingsNovember2026Season100Free
-	| EventPassTierSettingsNovember2026Season101Free
-	| EventPassTierSettingsNovember2026Season102Free
-	| EventPassTierSettingsNovember2026Season103Free
-	| EventPassTierSettingsNovember2026Season104Free
-	| EventPassTierSettingsNovember2026Season105Free
-	| EventPassTierSettingsNovember2026Season106Free
-	| EventPassTierSettingsNovember2026Season107Free
-	| EventPassTierSettingsNovember2026Season108Free
-	| EventPassTierSettingsNovember2026Season109Free
-	| EventPassTierSettingsNovember2026Season110Free
-	| EventPassTierSettingsNovember2026Season111Free
-	| EventPassTierSettingsNovember2026Season112Free
-	| EventPassTierSettingsNovember2026Season113Free
-	| EventPassTierSettingsNovember2026Season114Free
-	| EventPassTierSettingsNovember2026Season115Free
-	| EventPassTierSettingsNovember2026Season116Free
-	| EventPassTierSettingsNovember2026Season117Free
-	| EventPassTierSettingsNovember2026Season118Free
-	| EventPassTierSettingsNovember2026Season119Free
-	| EventPassTierSettingsNovember2026Season120Free
-	| EventPassTierSettingsNovember2026Season121Free
-	| EventPassTierSettingsNovember2026Season122Free
-	| EventPassTierSettingsNovember2026Season123Free
-	| EventPassTierSettingsNovember2026Season124Free
-	| EventPassTierSettingsNovember2026Season125Free
-	| EventPassTierSettingsNovember2026Season126Free
-	| EventPassTierSettingsNovember2026Season127Free
-	| EventPassTierSettingsNovember2026Season128Free
-	| EventPassTierSettingsNovember2026Season129Free
-	| EventPassTierSettingsNovember2026Season130Free
-	| EventPassTierSettingsNovember2026Season131Free
-	| EventPassTierSettingsNovember2026Season132Free
-	| EventPassTierSettingsNovember2026Season133Free
-	| EventPassTierSettingsNovember2026Season134Free
-	| EventPassTierSettingsNovember2026Season135Free
-	| EventPassTierSettingsNovember2026Season136Free
-	| EventPassTierSettingsNovember2026Season137Free
-	| EventPassTierSettingsNovember2026Season138Free
-	| EventPassTierSettingsNovember2026Season139Free
-	| EventPassTierSettingsNovember2026Season140Free
-	| EventPassTierSettingsNovember2026Season141Free
-	| EventPassTierSettingsNovember2026Season142Free
-	| EventPassTierSettingsNovember2026Season143Free
-	| EventPassTierSettingsNovember2026Season144Free
-	| EventPassTierSettingsNovember2026Season145Free
-	| EventPassTierSettingsNovember2026Season146Free
-	| EventPassTierSettingsNovember2026Season147Free
-	| EventPassTierSettingsNovember2026Season148Free
-	| EventPassTierSettingsNovember2026Season149Free
-	| EventPassTierSettingsNovember2026Season150Free
-	| EventPassTierSettingsNovember2026Season151Free
-	| EventPassTierSettingsNovember2026Season152Free
-	| EventPassTierSettingsNovember2026Season153Free
-	| EventPassTierSettingsNovember2026Season154Free
-	| EventPassTierSettingsNovember2026Season155Free
-	| EventPassTierSettingsNovember2026Season156Free
-	| EventPassTierSettingsNovember2026Season157Free
-	| EventPassTierSettingsNovember2026Season158Free
-	| EventPassTierSettingsNovember2026Season159Free
-	| EventPassTierSettingsNovember2026Season160Free
-	| EventPassTierSettingsNovember2026Season161Free
-	| EventPassTierSettingsNovember2026Season162Free
-	| EventPassTierSettingsNovember2026Season163Free
-	| EventPassTierSettingsNovember2026Season164Free
-	| EventPassTierSettingsNovember2026Season165Free
-	| EventPassTierSettingsNovember2026Season166Free
-	| EventPassTierSettingsNovember2026Season167Free
-	| EventPassTierSettingsNovember2026Season168Free
-	| EventPassTierSettingsNovember2026Season169Free
-	| EventPassTierSettingsNovember2026Season170Free
-	| EventPassTierSettingsNovember2026Season171Free
-	| EventPassTierSettingsNovember2026Season172Free
-	| EventPassTierSettingsNovember2026Season173Free
-	| EventPassTierSettingsNovember2026Season174Free
-	| EventPassTierSettingsNovember2026Season175Free
-	| EventPassTierSettingsNovember2026Season176Free
-	| EventPassTierSettingsNovember2026Season177Free
-	| EventPassTierSettingsNovember2026Season178Free
-	| EventPassTierSettingsNovember2026Season179Free
-	| EventPassTierSettingsNovember2026Season180Free
-	| EventPassTierSettingsNovember2026Season181Free
-	| EventPassTierSettingsNovember2026Season182Free
-	| EventPassTierSettingsNovember2026Season183Free
-	| EventPassTierSettingsNovember2026Season184Free
-	| EventPassTierSettingsNovember2026Season185Free
-	| EventPassTierSettingsNovember2026Season186Free
-	| EventPassTierSettingsNovember2026Season187Free
-	| EventPassTierSettingsNovember2026Season188Free
-	| EventPassTierSettingsNovember2026Season189Free
-	| EventPassTierSettingsNovember2026Season190Free
-	| EventPassTierSettingsNovember2026Season191Free
-	| EventPassTierSettingsNovember2026Season192Free
-	| EventPassTierSettingsNovember2026Season193Free
-	| EventPassTierSettingsNovember2026Season194Free
-	| EventPassTierSettingsNovember2026Season195Free
-	| EventPassTierSettingsNovember2026Season196Free
-	| EventPassTierSettingsNovember2026Season197Free
-	| EventPassTierSettingsNovember2026Season198Free
-	| EventPassTierSettingsNovember2026Season199Free
-	| EventPassTierSettingsNovember2026Season200Free;
+export type EventPassTierSettingsFreeDecember2026MasterfileEntry =
+	| EventPassTierSettingsDecember2026Season1Free
+	| EventPassTierSettingsDecember2026Season2Free
+	| EventPassTierSettingsDecember2026Season3Free
+	| EventPassTierSettingsDecember2026Season4Free
+	| EventPassTierSettingsDecember2026Season5Free
+	| EventPassTierSettingsDecember2026Season6Free
+	| EventPassTierSettingsDecember2026Season7Free
+	| EventPassTierSettingsDecember2026Season8Free
+	| EventPassTierSettingsDecember2026Season9Free
+	| EventPassTierSettingsDecember2026Season10Free
+	| EventPassTierSettingsDecember2026Season11Free
+	| EventPassTierSettingsDecember2026Season12Free
+	| EventPassTierSettingsDecember2026Season13Free
+	| EventPassTierSettingsDecember2026Season14Free
+	| EventPassTierSettingsDecember2026Season15Free
+	| EventPassTierSettingsDecember2026Season16Free
+	| EventPassTierSettingsDecember2026Season17Free
+	| EventPassTierSettingsDecember2026Season18Free
+	| EventPassTierSettingsDecember2026Season19Free
+	| EventPassTierSettingsDecember2026Season20Free
+	| EventPassTierSettingsDecember2026Season21Free
+	| EventPassTierSettingsDecember2026Season22Free
+	| EventPassTierSettingsDecember2026Season23Free
+	| EventPassTierSettingsDecember2026Season24Free
+	| EventPassTierSettingsDecember2026Season25Free
+	| EventPassTierSettingsDecember2026Season26Free
+	| EventPassTierSettingsDecember2026Season27Free
+	| EventPassTierSettingsDecember2026Season28Free
+	| EventPassTierSettingsDecember2026Season29Free
+	| EventPassTierSettingsDecember2026Season30Free
+	| EventPassTierSettingsDecember2026Season31Free
+	| EventPassTierSettingsDecember2026Season32Free
+	| EventPassTierSettingsDecember2026Season33Free
+	| EventPassTierSettingsDecember2026Season34Free
+	| EventPassTierSettingsDecember2026Season35Free
+	| EventPassTierSettingsDecember2026Season36Free
+	| EventPassTierSettingsDecember2026Season37Free
+	| EventPassTierSettingsDecember2026Season38Free
+	| EventPassTierSettingsDecember2026Season39Free
+	| EventPassTierSettingsDecember2026Season40Free
+	| EventPassTierSettingsDecember2026Season41Free
+	| EventPassTierSettingsDecember2026Season42Free
+	| EventPassTierSettingsDecember2026Season43Free
+	| EventPassTierSettingsDecember2026Season44Free
+	| EventPassTierSettingsDecember2026Season45Free
+	| EventPassTierSettingsDecember2026Season46Free
+	| EventPassTierSettingsDecember2026Season47Free
+	| EventPassTierSettingsDecember2026Season48Free
+	| EventPassTierSettingsDecember2026Season49Free
+	| EventPassTierSettingsDecember2026Season50Free
+	| EventPassTierSettingsDecember2026Season51Free
+	| EventPassTierSettingsDecember2026Season52Free
+	| EventPassTierSettingsDecember2026Season53Free
+	| EventPassTierSettingsDecember2026Season54Free
+	| EventPassTierSettingsDecember2026Season55Free
+	| EventPassTierSettingsDecember2026Season56Free
+	| EventPassTierSettingsDecember2026Season57Free
+	| EventPassTierSettingsDecember2026Season58Free
+	| EventPassTierSettingsDecember2026Season59Free
+	| EventPassTierSettingsDecember2026Season60Free
+	| EventPassTierSettingsDecember2026Season61Free
+	| EventPassTierSettingsDecember2026Season62Free
+	| EventPassTierSettingsDecember2026Season63Free
+	| EventPassTierSettingsDecember2026Season64Free
+	| EventPassTierSettingsDecember2026Season65Free
+	| EventPassTierSettingsDecember2026Season66Free
+	| EventPassTierSettingsDecember2026Season67Free
+	| EventPassTierSettingsDecember2026Season68Free
+	| EventPassTierSettingsDecember2026Season69Free
+	| EventPassTierSettingsDecember2026Season70Free
+	| EventPassTierSettingsDecember2026Season71Free
+	| EventPassTierSettingsDecember2026Season72Free
+	| EventPassTierSettingsDecember2026Season73Free
+	| EventPassTierSettingsDecember2026Season74Free
+	| EventPassTierSettingsDecember2026Season75Free
+	| EventPassTierSettingsDecember2026Season76Free
+	| EventPassTierSettingsDecember2026Season77Free
+	| EventPassTierSettingsDecember2026Season78Free
+	| EventPassTierSettingsDecember2026Season79Free
+	| EventPassTierSettingsDecember2026Season80Free
+	| EventPassTierSettingsDecember2026Season81Free
+	| EventPassTierSettingsDecember2026Season82Free
+	| EventPassTierSettingsDecember2026Season83Free
+	| EventPassTierSettingsDecember2026Season84Free
+	| EventPassTierSettingsDecember2026Season85Free
+	| EventPassTierSettingsDecember2026Season86Free
+	| EventPassTierSettingsDecember2026Season87Free
+	| EventPassTierSettingsDecember2026Season88Free
+	| EventPassTierSettingsDecember2026Season89Free
+	| EventPassTierSettingsDecember2026Season90Free
+	| EventPassTierSettingsDecember2026Season91Free
+	| EventPassTierSettingsDecember2026Season92Free
+	| EventPassTierSettingsDecember2026Season93Free
+	| EventPassTierSettingsDecember2026Season94Free
+	| EventPassTierSettingsDecember2026Season95Free
+	| EventPassTierSettingsDecember2026Season96Free
+	| EventPassTierSettingsDecember2026Season97Free
+	| EventPassTierSettingsDecember2026Season98Free
+	| EventPassTierSettingsDecember2026Season99Free
+	| EventPassTierSettingsDecember2026Season100Free
+	| EventPassTierSettingsDecember2026Season101Free
+	| EventPassTierSettingsDecember2026Season102Free
+	| EventPassTierSettingsDecember2026Season103Free
+	| EventPassTierSettingsDecember2026Season104Free
+	| EventPassTierSettingsDecember2026Season105Free
+	| EventPassTierSettingsDecember2026Season106Free
+	| EventPassTierSettingsDecember2026Season107Free
+	| EventPassTierSettingsDecember2026Season108Free
+	| EventPassTierSettingsDecember2026Season109Free
+	| EventPassTierSettingsDecember2026Season110Free
+	| EventPassTierSettingsDecember2026Season111Free
+	| EventPassTierSettingsDecember2026Season112Free
+	| EventPassTierSettingsDecember2026Season113Free
+	| EventPassTierSettingsDecember2026Season114Free
+	| EventPassTierSettingsDecember2026Season115Free
+	| EventPassTierSettingsDecember2026Season116Free
+	| EventPassTierSettingsDecember2026Season117Free
+	| EventPassTierSettingsDecember2026Season118Free
+	| EventPassTierSettingsDecember2026Season119Free
+	| EventPassTierSettingsDecember2026Season120Free
+	| EventPassTierSettingsDecember2026Season121Free
+	| EventPassTierSettingsDecember2026Season122Free
+	| EventPassTierSettingsDecember2026Season123Free
+	| EventPassTierSettingsDecember2026Season124Free
+	| EventPassTierSettingsDecember2026Season125Free
+	| EventPassTierSettingsDecember2026Season126Free
+	| EventPassTierSettingsDecember2026Season127Free
+	| EventPassTierSettingsDecember2026Season128Free
+	| EventPassTierSettingsDecember2026Season129Free
+	| EventPassTierSettingsDecember2026Season130Free
+	| EventPassTierSettingsDecember2026Season131Free
+	| EventPassTierSettingsDecember2026Season132Free
+	| EventPassTierSettingsDecember2026Season133Free
+	| EventPassTierSettingsDecember2026Season134Free
+	| EventPassTierSettingsDecember2026Season135Free
+	| EventPassTierSettingsDecember2026Season136Free
+	| EventPassTierSettingsDecember2026Season137Free
+	| EventPassTierSettingsDecember2026Season138Free
+	| EventPassTierSettingsDecember2026Season139Free
+	| EventPassTierSettingsDecember2026Season140Free
+	| EventPassTierSettingsDecember2026Season141Free
+	| EventPassTierSettingsDecember2026Season142Free
+	| EventPassTierSettingsDecember2026Season143Free
+	| EventPassTierSettingsDecember2026Season144Free
+	| EventPassTierSettingsDecember2026Season145Free
+	| EventPassTierSettingsDecember2026Season146Free
+	| EventPassTierSettingsDecember2026Season147Free
+	| EventPassTierSettingsDecember2026Season148Free
+	| EventPassTierSettingsDecember2026Season149Free
+	| EventPassTierSettingsDecember2026Season150Free
+	| EventPassTierSettingsDecember2026Season151Free
+	| EventPassTierSettingsDecember2026Season152Free
+	| EventPassTierSettingsDecember2026Season153Free
+	| EventPassTierSettingsDecember2026Season154Free
+	| EventPassTierSettingsDecember2026Season155Free
+	| EventPassTierSettingsDecember2026Season156Free
+	| EventPassTierSettingsDecember2026Season157Free
+	| EventPassTierSettingsDecember2026Season158Free
+	| EventPassTierSettingsDecember2026Season159Free
+	| EventPassTierSettingsDecember2026Season160Free
+	| EventPassTierSettingsDecember2026Season161Free
+	| EventPassTierSettingsDecember2026Season162Free
+	| EventPassTierSettingsDecember2026Season163Free
+	| EventPassTierSettingsDecember2026Season164Free
+	| EventPassTierSettingsDecember2026Season165Free
+	| EventPassTierSettingsDecember2026Season166Free
+	| EventPassTierSettingsDecember2026Season167Free
+	| EventPassTierSettingsDecember2026Season168Free
+	| EventPassTierSettingsDecember2026Season169Free
+	| EventPassTierSettingsDecember2026Season170Free
+	| EventPassTierSettingsDecember2026Season171Free
+	| EventPassTierSettingsDecember2026Season172Free
+	| EventPassTierSettingsDecember2026Season173Free
+	| EventPassTierSettingsDecember2026Season174Free
+	| EventPassTierSettingsDecember2026Season175Free
+	| EventPassTierSettingsDecember2026Season176Free
+	| EventPassTierSettingsDecember2026Season177Free
+	| EventPassTierSettingsDecember2026Season178Free
+	| EventPassTierSettingsDecember2026Season179Free
+	| EventPassTierSettingsDecember2026Season180Free
+	| EventPassTierSettingsDecember2026Season181Free
+	| EventPassTierSettingsDecember2026Season182Free
+	| EventPassTierSettingsDecember2026Season183Free
+	| EventPassTierSettingsDecember2026Season184Free
+	| EventPassTierSettingsDecember2026Season185Free
+	| EventPassTierSettingsDecember2026Season186Free
+	| EventPassTierSettingsDecember2026Season187Free
+	| EventPassTierSettingsDecember2026Season188Free
+	| EventPassTierSettingsDecember2026Season189Free
+	| EventPassTierSettingsDecember2026Season190Free
+	| EventPassTierSettingsDecember2026Season191Free
+	| EventPassTierSettingsDecember2026Season192Free
+	| EventPassTierSettingsDecember2026Season193Free
+	| EventPassTierSettingsDecember2026Season194Free
+	| EventPassTierSettingsDecember2026Season195Free
+	| EventPassTierSettingsDecember2026Season196Free
+	| EventPassTierSettingsDecember2026Season197Free
+	| EventPassTierSettingsDecember2026Season198Free
+	| EventPassTierSettingsDecember2026Season199Free
+	| EventPassTierSettingsDecember2026Season200Free;

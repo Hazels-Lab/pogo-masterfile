@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "electric", 22 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "electric", 23 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -197,7 +197,7 @@ export type CombatMoveV0397MoveWildboltStorm = S<
 				targetAttackStatStageChange: -1;
 			};
 			energyDelta: -45;
-			power: 60;
+			power: 70;
 			type: "POKEMON_TYPE_ELECTRIC";
 			uniqueId: "WILDBOLT_STORM";
 			vfxName: "wildbolt_storm";
@@ -261,6 +261,18 @@ export type CombatMoveV0497MovePlasmaFists = S<
 			type: "POKEMON_TYPE_ELECTRIC";
 			uniqueId: "PLASMA_FISTS";
 			vfxName: "plasma_fists";
+		}
+	>
+>;
+export type CombatMoveV0609MoveMultiAttackElectric = S<
+	CombatMove<
+		"COMBAT_V0609_MOVE_MULTI_ATTACK_ELECTRIC",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_ELECTRIC";
+			uniqueId: 609;
+			vfxName: "techno_blast_shock";
 		}
 	>
 >;
@@ -329,6 +341,7 @@ export type CombatMoveElectricMasterfileEntry =
 	| CombatMoveV0406MoveAuraWheelElectric
 	| CombatMoveV0472MoveThunderCage
 	| CombatMoveV0497MovePlasmaFists
+	| CombatMoveV0609MoveMultiAttackElectric
 	| CombatMoveVmMoveTempEvolutionMegaV0310PokemonManectric
 	| CombatMoveVmMoveTempEvolutionMegaXV0026PokemonRaichu
 	| CombatMoveVmMoveTempEvolutionMegaYV0026PokemonRaichu;

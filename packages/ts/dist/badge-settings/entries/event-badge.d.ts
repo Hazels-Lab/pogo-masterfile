@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "badgeSettings", split "event-badge", 875 entries.
+// Generated from Pokémon GO masterfile — group "badgeSettings", split "event-badge", 878 entries.
 
 import type { S } from "../../_utils";
 import type { BadgeSettings } from "../types";
@@ -1714,6 +1714,39 @@ export type BadgeSettingsGoTour2027Global = S<
 		{
 			badgeRank: 2;
 			badgeType: 6446;
+			eventBadge: true;
+			targets: [100];
+		}
+	>
+>;
+export type BadgeSettingsGoTour2027GlobalMoonVersion = S<
+	BadgeSettings<
+		"BADGE_GO_TOUR_2027_GLOBAL_MOON_VERSION",
+		{
+			badgeRank: 2;
+			badgeType: 6445;
+			eventBadge: true;
+			targets: [100];
+		}
+	>
+>;
+export type BadgeSettingsGoTour2027GlobalSunVersion = S<
+	BadgeSettings<
+		"BADGE_GO_TOUR_2027_GLOBAL_SUN_VERSION",
+		{
+			badgeRank: 2;
+			badgeType: 6444;
+			eventBadge: true;
+			targets: [100];
+		}
+	>
+>;
+export type BadgeSettingsGoTour2027IslandChallengeChampion = S<
+	BadgeSettings<
+		"BADGE_GO_TOUR_2027_ISLAND_CHALLENGE_CHAMPION",
+		{
+			badgeRank: 2;
+			badgeType: 6447;
 			eventBadge: true;
 			targets: [100];
 		}
@@ -9786,6 +9819,9 @@ export type BadgeSettingsEventBadgeMasterfileEntry =
 	| BadgeSettingsGoTour2026TainanTestPark
 	| BadgeSettingsGoTour2026TainanVip
 	| BadgeSettingsGoTour2027Global
+	| BadgeSettingsGoTour2027GlobalMoonVersion
+	| BadgeSettingsGoTour2027GlobalSunVersion
+	| BadgeSettingsGoTour2027IslandChallengeChampion
 	| BadgeSettingsGofest2019AmericasDay00NorthEarlyaccess
 	| BadgeSettingsGofest2019AmericasDay00NorthGeneral
 	| BadgeSettingsGofest2019AmericasDay00SouthEarlyaccess
