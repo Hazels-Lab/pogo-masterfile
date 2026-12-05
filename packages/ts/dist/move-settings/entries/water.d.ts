@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "water", 39 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "water", 41 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -606,6 +606,23 @@ export type MoveSettingsV0593MoveDive = S<
 		}
 	>
 >;
+export type MoveSettingsV0607MoveMultiAttackWater = S<
+	MoveSettings<
+		"V0607_MOVE_MULTI_ATTACK_WATER",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: 607;
+			pokemonType: "POKEMON_TYPE_WATER";
+			power: 125;
+			vfxName: "techno_blast_water";
+		}
+	>
+>;
 export type MoveSettingsV0616MoveSoakFast = S<
 	MoveSettings<
 		"V0616_MOVE_SOAK_FAST",
@@ -623,6 +640,27 @@ export type MoveSettingsV0616MoveSoakFast = S<
 			trainerLevelMax: 100;
 			trainerLevelMin: 1;
 			vfxName: "soak_fast";
+		}
+	>
+>;
+export type MoveSettingsVmMoveTempEvolutionMegaV0080PokemonSlowbro = S<
+	MoveSettings<
+		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 3100;
+			damageWindowStartMs: 2050;
+			durationMs: 3500;
+			energyDelta: -100;
+			isLocked: true;
+			movementId: "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO";
+			pokemonType: "POKEMON_TYPE_WATER";
+			power: 160;
+			staminaLossScalar: 0.01;
+			trainerLevelMax: 100;
+			trainerLevelMin: 1;
+			vfxName: "chilling_water";
 		}
 	>
 >;
@@ -808,7 +846,9 @@ export type MoveSettingsWaterMasterfileEntry =
 	| MoveSettingsV0488MoveChillingWater
 	| MoveSettingsV0592MoveSnipeShot
 	| MoveSettingsV0593MoveDive
+	| MoveSettingsV0607MoveMultiAttackWater
 	| MoveSettingsV0616MoveSoakFast
+	| MoveSettingsVmMoveTempEvolutionMegaV0080PokemonSlowbro
 	| MoveSettingsVmMoveTempEvolutionMegaV0121PokemonStarmie
 	| MoveSettingsVmMoveTempEvolutionMegaV0658PokemonGreninja
 	| MoveSettingsVnBm009

@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "ground", 18 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "ground", 19 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -330,6 +330,23 @@ export type MoveSettingsV0403MoveSandAttackFast = S<
 		}
 	>
 >;
+export type MoveSettingsV0601MoveMultiAttackGround = S<
+	MoveSettings<
+		"V0601_MOVE_MULTI_ATTACK_GROUND",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: 601;
+			pokemonType: "POKEMON_TYPE_GROUND";
+			power: 125;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsVnBm015 = S<
 	MoveSettings<
 		"VN_BM_015",
@@ -384,5 +401,6 @@ export type MoveSettingsGroundMasterfileEntry =
 	| MoveSettingsV0393MoveScorchingSands
 	| MoveSettingsV0396MoveSandsearStorm
 	| MoveSettingsV0403MoveSandAttackFast
+	| MoveSettingsV0601MoveMultiAttackGround
 	| MoveSettingsVnBm015
 	| MoveSettingsVnBm037;

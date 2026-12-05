@@ -146,7 +146,7 @@ export type ItemSettingsItemEventPassPointLiveOps02 = S<
 		{
 			category: "ITEM_CATEGORY_EVENT_PASS_POINT";
 			eventPassPoint: {
-				eventPassId: "EVENT_PASS_HORIZONS_FALL_2026_EVENT";
+				eventPassId: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT";
 			};
 			hideItemInInventory: true;
 			ignoreInventorySpace: true;
@@ -155,7 +155,7 @@ export type ItemSettingsItemEventPassPointLiveOps02 = S<
 			itemType: "ITEM_TYPE_EVENT_PASS_POINT";
 			timePeriodCounters: {
 				playerActivity: {
-					limit: 300;
+					limit: 500;
 				};
 			};
 		}
@@ -167,7 +167,7 @@ export type ItemSettingsItemEventPassPointLiveOps03 = S<
 		{
 			category: "ITEM_CATEGORY_EVENT_PASS_POINT";
 			eventPassPoint: {
-				eventPassId: "EVENT_PASS_HARVESTFESTIVAL2026_EVENT";
+				eventPassId: "EVENT_PASS_LIVE_OPS_2026_WINTER_HOLIDAYS";
 			};
 			hideItemInInventory: true;
 			ignoreInventorySpace: true;
@@ -238,7 +238,9 @@ export type ItemSettingsItemEventPassPointLiveOps06 = S<
 			itemId: "ITEM_EVENT_PASS_POINT_LIVE_OPS_06";
 			itemType: "ITEM_TYPE_EVENT_PASS_POINT";
 			timePeriodCounters: {
-				playerActivity: object;
+				playerActivity: {
+					limit: 300;
+				};
 			};
 		}
 	>
@@ -346,7 +348,7 @@ export type ItemSettingsItemEventPassPointMonthly01 = S<
 			itemType: "ITEM_TYPE_EVENT_PASS_POINT";
 			timePeriodCounters: {
 				playerActivity: {
-					limit: 300;
+					limit: 250;
 				};
 			};
 		}
@@ -387,7 +389,9 @@ export type ItemSettingsItemEventPassPointMonthly03 = S<
 			itemId: "ITEM_EVENT_PASS_POINT_MONTHLY_03";
 			itemType: "ITEM_TYPE_EVENT_PASS_POINT";
 			timePeriodCounters: {
-				playerActivity: object;
+				playerActivity: {
+					limit: 250;
+				};
 			};
 		}
 	>

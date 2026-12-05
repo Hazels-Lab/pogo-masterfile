@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "poison", 11 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "poison", 12 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -138,6 +138,18 @@ export type CombatMoveV0303MoveAcidSpray = S<
 		}
 	>
 >;
+export type CombatMoveV0600MoveMultiAttackPoison = S<
+	CombatMove<
+		"COMBAT_V0600_MOVE_MULTI_ATTACK_POISON",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_POISON";
+			uniqueId: 600;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type CombatMoveVmMoveTempEvolutionMegaV0071PokemonVictreebel = S<
 	CombatMove<
 		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL",
@@ -166,4 +178,5 @@ export type CombatMovePoisonMasterfileEntry =
 	| CombatMoveV0225MoveAcidFast
 	| CombatMoveV0236MovePoisonStingFast
 	| CombatMoveV0303MoveAcidSpray
+	| CombatMoveV0600MoveMultiAttackPoison
 	| CombatMoveVmMoveTempEvolutionMegaV0071PokemonVictreebel;

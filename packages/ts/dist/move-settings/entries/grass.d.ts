@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "grass", 27 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "grass", 28 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -433,6 +433,23 @@ export type MoveSettingsV0492MoveDrumBeating = S<
 		}
 	>
 >;
+export type MoveSettingsV0608MoveMultiAttackGrass = S<
+	MoveSettings<
+		"V0608_MOVE_MULTI_ATTACK_GRASS",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: 608;
+			pokemonType: "POKEMON_TYPE_GRASS";
+			power: 125;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsVmMoveTempEvolutionMegaV0652PokemonChesnaught = S<
 	MoveSettings<
 		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0652_POKEMON_CHESNAUGHT",
@@ -568,6 +585,7 @@ export type MoveSettingsGrassMasterfileEntry =
 	| MoveSettingsV0392MoveTrailblaze
 	| MoveSettingsV0465MoveFlowerTrick
 	| MoveSettingsV0492MoveDrumBeating
+	| MoveSettingsV0608MoveMultiAttackGrass
 	| MoveSettingsVmMoveTempEvolutionMegaV0652PokemonChesnaught
 	| MoveSettingsVnBm017
 	| MoveSettingsVnBm035

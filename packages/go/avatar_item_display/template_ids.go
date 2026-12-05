@@ -320,6 +320,7 @@ const (
 	AvatarItemDisplayTemplateIDNDisplayNHatCasket0                          AvatarItemDisplayTemplateID = "N_DISPLAY_n_hat_casket_0"
 	AvatarItemDisplayTemplateIDNDisplayNHatCetoddlehat0                     AvatarItemDisplayTemplateID = "N_DISPLAY_n_hat_cetoddlehat_0"
 	AvatarItemDisplayTemplateIDNDisplayNHatClay0                            AvatarItemDisplayTemplateID = "N_DISPLAY_n_hat_clay_0"
+	AvatarItemDisplayTemplateIDNDisplayNHatClodsiresanta                    AvatarItemDisplayTemplateID = "N_DISPLAY_n_hat_clodsiresanta"
 	AvatarItemDisplayTemplateIDNDisplayNHatCofagrigusitems0                 AvatarItemDisplayTemplateID = "N_DISPLAY_n_hat_cofagrigusitems_0"
 	AvatarItemDisplayTemplateIDNDisplayNHatCommunityambassador0             AvatarItemDisplayTemplateID = "N_DISPLAY_n_hat_communityambassador_0"
 	AvatarItemDisplayTemplateIDNDisplayNHatCosmog0                          AvatarItemDisplayTemplateID = "N_DISPLAY_n_hat_cosmog_0"
@@ -1122,6 +1123,7 @@ const (
 	AvatarItemDisplayTemplateIDNDisplayNShirtSsB0                           AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_ss_b_0"
 	AvatarItemDisplayTemplateIDNDisplayNShirtSteven0                        AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_steven_0"
 	AvatarItemDisplayTemplateIDNDisplayNShirtStevenfirst0                   AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_stevenfirst_0"
+	AvatarItemDisplayTemplateIDNDisplayNShirtStunfiskcardigan               AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_stunfiskcardigan"
 	AvatarItemDisplayTemplateIDNDisplayNShirtSukajanblastoise0              AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_sukajanblastoise_0"
 	AvatarItemDisplayTemplateIDNDisplayNShirtSukajancharizard0              AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_sukajancharizard_0"
 	AvatarItemDisplayTemplateIDNDisplayNShirtSukajanhouou0                  AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_sukajanhouou_0"
@@ -1216,6 +1218,7 @@ const (
 	AvatarItemDisplayTemplateIDNDisplayNShirtTurtleneck303                  AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_turtleneck-30_3"
 	AvatarItemDisplayTemplateIDNDisplayNShirtTurtwigonesie0                 AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_turtwigonesie_0"
 	AvatarItemDisplayTemplateIDNDisplayNShirtUglysweatersudowoodo0          AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_uglysweatersudowoodo_0"
+	AvatarItemDisplayTemplateIDNDisplayNShirtUglysweatertangrowth           AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_uglysweatertangrowth"
 	AvatarItemDisplayTemplateIDNDisplayNShirtUltraA0                        AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_ultra_a_0"
 	AvatarItemDisplayTemplateIDNDisplayNShirtUltraB0                        AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_ultra_b_0"
 	AvatarItemDisplayTemplateIDNDisplayNShirtUltrareconsquad0               AvatarItemDisplayTemplateID = "N_DISPLAY_n_shirt_ultrareconsquad_0"
@@ -2040,6 +2043,7 @@ var AvatarItemDisplayTemplateIDValues = [...]AvatarItemDisplayTemplateID{
 	AvatarItemDisplayTemplateIDNDisplayNHatCasket0,
 	AvatarItemDisplayTemplateIDNDisplayNHatCetoddlehat0,
 	AvatarItemDisplayTemplateIDNDisplayNHatClay0,
+	AvatarItemDisplayTemplateIDNDisplayNHatClodsiresanta,
 	AvatarItemDisplayTemplateIDNDisplayNHatCofagrigusitems0,
 	AvatarItemDisplayTemplateIDNDisplayNHatCommunityambassador0,
 	AvatarItemDisplayTemplateIDNDisplayNHatCosmog0,
@@ -2842,6 +2846,7 @@ var AvatarItemDisplayTemplateIDValues = [...]AvatarItemDisplayTemplateID{
 	AvatarItemDisplayTemplateIDNDisplayNShirtSsB0,
 	AvatarItemDisplayTemplateIDNDisplayNShirtSteven0,
 	AvatarItemDisplayTemplateIDNDisplayNShirtStevenfirst0,
+	AvatarItemDisplayTemplateIDNDisplayNShirtStunfiskcardigan,
 	AvatarItemDisplayTemplateIDNDisplayNShirtSukajanblastoise0,
 	AvatarItemDisplayTemplateIDNDisplayNShirtSukajancharizard0,
 	AvatarItemDisplayTemplateIDNDisplayNShirtSukajanhouou0,
@@ -2936,6 +2941,7 @@ var AvatarItemDisplayTemplateIDValues = [...]AvatarItemDisplayTemplateID{
 	AvatarItemDisplayTemplateIDNDisplayNShirtTurtleneck303,
 	AvatarItemDisplayTemplateIDNDisplayNShirtTurtwigonesie0,
 	AvatarItemDisplayTemplateIDNDisplayNShirtUglysweatersudowoodo0,
+	AvatarItemDisplayTemplateIDNDisplayNShirtUglysweatertangrowth,
 	AvatarItemDisplayTemplateIDNDisplayNShirtUltraA0,
 	AvatarItemDisplayTemplateIDNDisplayNShirtUltraB0,
 	AvatarItemDisplayTemplateIDNDisplayNShirtUltrareconsquad0,

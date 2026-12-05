@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "featureGate", split "sub-feature-gate-list", 17 entries.
+// Generated from Pokémon GO masterfile — group "featureGate", split "sub-feature-gate-list", 19 entries.
 
 import type { S } from "../../_utils";
 import type { FeatureGate } from "../types";
@@ -56,6 +56,26 @@ export type FeatureGateEventTicketDatetimeRange = S<
 			subFeatureGateList: [
 				{
 					name: "ALWAYS_USE_EXPANDED_TIME_RANGE";
+					rolloutPercentage: 100;
+					status: 1;
+				},
+			];
+		}
+	>
+>;
+export type FeatureGateGarbageCollectIncremental = S<
+	FeatureGate<
+		"GARBAGE_COLLECT_INCREMENTAL_FEATURE_GATE",
+		{
+			status: 1;
+			subFeatureGateList: [
+				{
+					name: "GARBAGE_COLLECT_INCREMENTAL_TODAY_VIEW";
+					rolloutPercentage: 100;
+					status: 1;
+				},
+				{
+					name: "GARBAGE_COLLECT_INCREMENTAL_ENCOUNTER";
 					rolloutPercentage: 100;
 					status: 1;
 				},
@@ -243,6 +263,41 @@ export type FeatureGateRaidLobbyFullEarlyStartCatchup = S<
 		}
 	>
 >;
+export type FeatureGateSpatialDiscovery = S<
+	FeatureGate<
+		"SPATIAL_DISCOVERY_FEATURE_GATE",
+		{
+			status: 1;
+			subFeatureGateList: [
+				{
+					name: "FORT_DETAILS_SUB_FEATURE_GATE";
+					rolloutPercentage: 100;
+					status: 1;
+				},
+				{
+					name: "GET_STATION_INFO_SUB_FEATURE_GATE";
+					rolloutPercentage: 100;
+					status: 1;
+				},
+				{
+					name: "GET_ROUTES_SUB_FEATURE_GATE";
+					rolloutPercentage: 100;
+					status: 1;
+				},
+				{
+					name: "GET_MAP_OBJECTS_SUB_FEATURE_GATE";
+					rolloutPercentage: 100;
+					status: 1;
+				},
+				{
+					name: "GET_MAP_FORTS_SUB_FEATURE_GATE";
+					rolloutPercentage: 100;
+					status: 1;
+				},
+			];
+		}
+	>
+>;
 export type FeatureGateTodayViewV3DeferredTabLoad = S<
 	FeatureGate<
 		"TODAY_VIEW_V3_DEFERRED_TAB_LOAD_FEATURE_GATE",
@@ -403,12 +458,14 @@ export type FeatureGateSubFeatureGateListMasterfileEntry =
 	| FeatureGateAppraisal
 	| FeatureGateDetailRendererDuplicateModels
 	| FeatureGateEventTicketDatetimeRange
+	| FeatureGateGarbageCollectIncremental
 	| FeatureGateGymDefaultRaidLevel
 	| FeatureGateLocationCardBackgrounds
 	| FeatureGateLocationCardBackgroundsRenderer
 	| FeatureGatePoolTrimmer
 	| FeatureGatePrivateMaxLobbies
 	| FeatureGateRaidLobbyFullEarlyStartCatchup
+	| FeatureGateSpatialDiscovery
 	| FeatureGateTodayViewV3DeferredTabLoad
 	| FeatureGateTodayViewV3IncrementalCleanup
 	| FeatureGateTodayViewV3LoadPresentation
