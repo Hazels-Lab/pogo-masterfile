@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "rock", 12 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "rock", 13 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -52,8 +52,8 @@ export type CombatMoveV0064MoveRockSlide = S<
 	CombatMove<
 		"COMBAT_V0064_MOVE_ROCK_SLIDE",
 		{
-			energyDelta: -45;
-			power: 75;
+			energyDelta: -40;
+			power: 70;
 			type: "POKEMON_TYPE_ROCK";
 			uniqueId: "ROCK_SLIDE";
 			vfxName: "rock_slide";
@@ -77,7 +77,7 @@ export type CombatMoveV0227MoveRockThrowFast = S<
 		"COMBAT_V0227_MOVE_ROCK_THROW_FAST",
 		{
 			durationTurns: 1;
-			energyDelta: 5;
+			energyDelta: 4;
 			power: 8;
 			type: "POKEMON_TYPE_ROCK";
 			uniqueId: "ROCK_THROW_FAST";
@@ -163,6 +163,18 @@ export type CombatMoveV0372MoveMeteorBeam = S<
 		}
 	>
 >;
+export type CombatMoveV0602MoveMultiAttackRock = S<
+	CombatMove<
+		"COMBAT_V0602_MOVE_MULTI_ATTACK_ROCK",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_ROCK";
+			uniqueId: 602;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 
 export type CombatMoveRockMasterfileEntry =
 	| CombatMoveV0032MoveStoneEdge
@@ -176,4 +188,5 @@ export type CombatMoveRockMasterfileEntry =
 	| CombatMoveV0297MoveSmackDownFast
 	| CombatMoveV0334MoveRockWrecker
 	| CombatMoveV0368MoveRolloutFast
-	| CombatMoveV0372MoveMeteorBeam;
+	| CombatMoveV0372MoveMeteorBeam
+	| CombatMoveV0602MoveMultiAttackRock;

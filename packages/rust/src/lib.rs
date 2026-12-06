@@ -195,8 +195,8 @@ pub enum MasterfileEntry {
     MoveSequenceSettings(move_sequence_settings::MoveSequenceSettingsEntry),
     LocationCardSettings(location_card_settings::LocationCardSettingsEntry),
     SettingsOverrideRule(settings_override_rule::SettingsOverrideRuleEntry),
-    ItemSettings(item_settings::ItemSettingsEntry),
     FeatureGate(feature_gate::FeatureGateEntry),
+    ItemSettings(item_settings::ItemSettingsEntry),
     MegaEvoLevelSettings(mega_evo_level_settings::MegaEvoLevelSettingsEntry),
     CombatLeague(combat_league::CombatLeagueEntry),
     InvasionNpcDisplaySettings(invasion_npc_display_settings::InvasionNpcDisplaySettingsEntry),
@@ -450,8 +450,8 @@ impl<'de> Deserialize<'de> for MasterfileEntry {
                 "settingsOverrideRule" => {
                     serde_json::from_value(value).map(Self::SettingsOverrideRule)
                 }
-                "itemSettings" => serde_json::from_value(value).map(Self::ItemSettings),
                 "featureGate" => serde_json::from_value(value).map(Self::FeatureGate),
+                "itemSettings" => serde_json::from_value(value).map(Self::ItemSettings),
                 "megaEvoLevelSettings" => {
                     serde_json::from_value(value).map(Self::MegaEvoLevelSettings)
                 }

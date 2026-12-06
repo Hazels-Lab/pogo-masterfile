@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "water", 33 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "water", 35 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -407,6 +407,18 @@ export type CombatMoveV0593MoveDive = S<
 		}
 	>
 >;
+export type CombatMoveV0607MoveMultiAttackWater = S<
+	CombatMove<
+		"COMBAT_V0607_MOVE_MULTI_ATTACK_WATER",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_WATER";
+			uniqueId: 607;
+			vfxName: "techno_blast_water";
+		}
+	>
+>;
 export type CombatMoveV0616MoveSoakFast = S<
 	CombatMove<
 		"COMBAT_V0616_MOVE_SOAK_FAST",
@@ -417,6 +429,22 @@ export type CombatMoveV0616MoveSoakFast = S<
 			type: "POKEMON_TYPE_WATER";
 			uniqueId: "SOAK_FAST";
 			vfxName: "soak_fast";
+		}
+	>
+>;
+export type CombatMoveVmMoveTempEvolutionMegaV0080PokemonSlowbro = S<
+	CombatMove<
+		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO",
+		{
+			buffs: {
+				buffActivationChance: 1;
+				targetAttackStatStageChange: -1;
+			};
+			energyDelta: -40;
+			power: 45;
+			type: "POKEMON_TYPE_WATER";
+			uniqueId: "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO";
+			vfxName: "chilling_water";
 		}
 	>
 >;
@@ -480,6 +508,8 @@ export type CombatMoveWaterMasterfileEntry =
 	| CombatMoveV0488MoveChillingWater
 	| CombatMoveV0592MoveSnipeShot
 	| CombatMoveV0593MoveDive
+	| CombatMoveV0607MoveMultiAttackWater
 	| CombatMoveV0616MoveSoakFast
+	| CombatMoveVmMoveTempEvolutionMegaV0080PokemonSlowbro
 	| CombatMoveVmMoveTempEvolutionMegaV0121PokemonStarmie
 	| CombatMoveVmMoveTempEvolutionMegaV0658PokemonGreninja;

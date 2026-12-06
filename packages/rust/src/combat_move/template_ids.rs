@@ -655,6 +655,42 @@ pub enum CombatMoveTemplateId {
     CombatV0594MoveGulpMissileGulping,
     #[serde(rename = "COMBAT_V0595_MOVE_GULP_MISSILE_GORGING")]
     CombatV0595MoveGulpMissileGorging,
+    #[serde(rename = "COMBAT_V0597_MOVE_MULTI_ATTACK_NORMAL")]
+    CombatV0597MoveMultiAttackNormal,
+    #[serde(rename = "COMBAT_V0598_MOVE_MULTI_ATTACK_FIGHTING")]
+    CombatV0598MoveMultiAttackFighting,
+    #[serde(rename = "COMBAT_V0599_MOVE_MULTI_ATTACK_FLYING")]
+    CombatV0599MoveMultiAttackFlying,
+    #[serde(rename = "COMBAT_V0600_MOVE_MULTI_ATTACK_POISON")]
+    CombatV0600MoveMultiAttackPoison,
+    #[serde(rename = "COMBAT_V0601_MOVE_MULTI_ATTACK_GROUND")]
+    CombatV0601MoveMultiAttackGround,
+    #[serde(rename = "COMBAT_V0602_MOVE_MULTI_ATTACK_ROCK")]
+    CombatV0602MoveMultiAttackRock,
+    #[serde(rename = "COMBAT_V0603_MOVE_MULTI_ATTACK_BUG")]
+    CombatV0603MoveMultiAttackBug,
+    #[serde(rename = "COMBAT_V0604_MOVE_MULTI_ATTACK_GHOST")]
+    CombatV0604MoveMultiAttackGhost,
+    #[serde(rename = "COMBAT_V0605_MOVE_MULTI_ATTACK_STEEL")]
+    CombatV0605MoveMultiAttackSteel,
+    #[serde(rename = "COMBAT_V0606_MOVE_MULTI_ATTACK_FIRE")]
+    CombatV0606MoveMultiAttackFire,
+    #[serde(rename = "COMBAT_V0607_MOVE_MULTI_ATTACK_WATER")]
+    CombatV0607MoveMultiAttackWater,
+    #[serde(rename = "COMBAT_V0608_MOVE_MULTI_ATTACK_GRASS")]
+    CombatV0608MoveMultiAttackGrass,
+    #[serde(rename = "COMBAT_V0609_MOVE_MULTI_ATTACK_ELECTRIC")]
+    CombatV0609MoveMultiAttackElectric,
+    #[serde(rename = "COMBAT_V0610_MOVE_MULTI_ATTACK_PSYCHIC")]
+    CombatV0610MoveMultiAttackPsychic,
+    #[serde(rename = "COMBAT_V0611_MOVE_MULTI_ATTACK_ICE")]
+    CombatV0611MoveMultiAttackIce,
+    #[serde(rename = "COMBAT_V0612_MOVE_MULTI_ATTACK_DRAGON")]
+    CombatV0612MoveMultiAttackDragon,
+    #[serde(rename = "COMBAT_V0613_MOVE_MULTI_ATTACK_DARK")]
+    CombatV0613MoveMultiAttackDark,
+    #[serde(rename = "COMBAT_V0614_MOVE_MULTI_ATTACK_FAIRY")]
+    CombatV0614MoveMultiAttackFairy,
     #[serde(rename = "COMBAT_V0615_MOVE_KOWTOW_CLEAVE")]
     CombatV0615MoveKowtowCleave,
     #[serde(rename = "COMBAT_V0616_MOVE_SOAK_FAST")]
@@ -665,6 +701,8 @@ pub enum CombatMoveTemplateId {
     CombatVmMoveTempEvolutionMegaV0036PokemonClefable,
     #[serde(rename = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL")]
     CombatVmMoveTempEvolutionMegaV0071PokemonVictreebel,
+    #[serde(rename = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO")]
+    CombatVmMoveTempEvolutionMegaV0080PokemonSlowbro,
     #[serde(rename = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE")]
     CombatVmMoveTempEvolutionMegaV0121PokemonStarmie,
     #[serde(rename = "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE")]

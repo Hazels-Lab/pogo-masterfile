@@ -310,7 +310,7 @@ export type PokemonSettingsV0008PokemonWartortle = S<
 			pokedexHeightM: 1;
 			pokedexWeightKg: 22.5;
 			pokemonId: "WARTORTLE";
-			quickMoves: ["WATER_GUN_FAST", "BITE_FAST"];
+			quickMoves: ["WATER_GUN_FAST", "BITE_FAST", "WATERFALL_FAST"];
 			shadow: {
 				purificationCandyNeeded: 3;
 				purificationStardustNeeded: 3000;
@@ -398,7 +398,7 @@ export type PokemonSettingsV0008PokemonWartortleNormal = S<
 			pokedexHeightM: 1;
 			pokedexWeightKg: 22.5;
 			pokemonId: "WARTORTLE";
-			quickMoves: ["WATER_GUN_FAST", "BITE_FAST"];
+			quickMoves: ["WATER_GUN_FAST", "BITE_FAST", "WATERFALL_FAST"];
 			shadow: {
 				purificationCandyNeeded: 3;
 				purificationStardustNeeded: 3000;
@@ -1960,7 +1960,7 @@ export type PokemonSettingsV0079PokemonSlowpoke = S<
 			buddyOffsetFemale: [9.27, 0, -17.2];
 			buddyOffsetMale: [9.27, 0, -17.2];
 			buddyScale: 19;
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAward: 75;
 			camera: {
 				cylinderHeightM: 1.25;
 				cylinderRadiusM: 0.75;
@@ -2050,7 +2050,7 @@ export type PokemonSettingsV0079PokemonSlowpoke2020 = S<
 			buddyOffsetFemale: [9.27, 0, -17.2];
 			buddyOffsetMale: [9.27, 0, -17.2];
 			buddyScale: 19;
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAward: 75;
 			camera: {
 				cylinderHeightM: 1.25;
 				cylinderRadiusM: 0.75;
@@ -2142,7 +2142,7 @@ export type PokemonSettingsV0079PokemonSlowpokeNormal = S<
 			buddyOffsetFemale: [9.27, 0, -17.2];
 			buddyOffsetMale: [9.27, 0, -17.2];
 			buddyScale: 19;
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAward: 75;
 			camera: {
 				cylinderHeightM: 1.25;
 				cylinderRadiusM: 0.75;
@@ -2234,7 +2234,7 @@ export type PokemonSettingsV0080PokemonSlowbro = S<
 			buddyOffsetMale: [30, 0, 41];
 			buddyScale: 19;
 			buddySize: "BUDDY_BIG";
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAward: 75;
 			camera: {
 				cylinderHeightM: 1.5;
 				cylinderRadiusM: 1;
@@ -2306,6 +2306,7 @@ export type PokemonSettingsV0080PokemonSlowbro = S<
 					camera: {
 						cylinderHeightM: 2;
 					};
+					specialMove: "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO";
 					stats: {
 						baseAttack: 224;
 						baseDefense: 259;
@@ -2337,7 +2338,7 @@ export type PokemonSettingsV0080PokemonSlowbro2021 = S<
 			buddyOffsetMale: [30, 0, 41];
 			buddyScale: 19;
 			buddySize: "BUDDY_BIG";
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAward: 75;
 			camera: {
 				cylinderHeightM: 1.5;
 				cylinderRadiusM: 1;
@@ -2411,6 +2412,7 @@ export type PokemonSettingsV0080PokemonSlowbro2021 = S<
 					camera: {
 						cylinderHeightM: 2;
 					};
+					specialMove: "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO";
 					stats: {
 						baseAttack: 224;
 						baseDefense: 259;
@@ -2442,7 +2444,7 @@ export type PokemonSettingsV0080PokemonSlowbroNormal = S<
 			buddyOffsetMale: [30, 0, 41];
 			buddyScale: 19;
 			buddySize: "BUDDY_BIG";
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAward: 75;
 			camera: {
 				cylinderHeightM: 1.5;
 				cylinderRadiusM: 1;
@@ -2515,6 +2517,7 @@ export type PokemonSettingsV0080PokemonSlowbroNormal = S<
 					camera: {
 						cylinderHeightM: 2;
 					};
+					specialMove: "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO";
 					stats: {
 						baseAttack: 224;
 						baseDefense: 259;
@@ -4313,7 +4316,7 @@ export type PokemonSettingsV0121PokemonStarmie = S<
 				diskRadiusM: 0.7275;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["HYDRO_PUMP", "POWER_GEM", "PSYCHIC", "THUNDER", "ICE_BEAM", "PSYBEAM", "SURF", "AQUA_JET"];
+			cinematicMoves: ["HYDRO_PUMP", "POWER_GEM", "PSYCHIC", "THUNDER", "ICE_BEAM", "PSYBEAM", "SURF", "AQUA_JET", "TRIPLE_AXEL"];
 			eliteQuickMove: ["TACKLE_FAST"];
 			encounter: {
 				attackProbability: 0.1;
@@ -4421,7 +4424,7 @@ export type PokemonSettingsV0121PokemonStarmieNormal = S<
 				diskRadiusM: 0.7275;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["HYDRO_PUMP", "POWER_GEM", "PSYCHIC", "THUNDER", "ICE_BEAM", "PSYBEAM", "SURF", "AQUA_JET"];
+			cinematicMoves: ["HYDRO_PUMP", "POWER_GEM", "PSYCHIC", "THUNDER", "ICE_BEAM", "PSYBEAM", "SURF", "AQUA_JET", "TRIPLE_AXEL"];
 			eliteQuickMove: ["TACKLE_FAST"];
 			encounter: {
 				attackProbability: 0.1;
@@ -6786,7 +6789,7 @@ export type PokemonSettingsV0199PokemonSlowking = S<
 			buddyOffsetMale: [25, 0, 32.61];
 			buddyScale: 19;
 			buddySize: "BUDDY_BIG";
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAward: 75;
 			camera: {
 				cylinderHeightM: 2;
 				cylinderRadiusM: 0.75;
@@ -6864,7 +6867,7 @@ export type PokemonSettingsV0199PokemonSlowking2022 = S<
 			buddyOffsetMale: [25, 0, 32.61];
 			buddyScale: 19;
 			buddySize: "BUDDY_BIG";
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAward: 75;
 			camera: {
 				cylinderHeightM: 2;
 				cylinderRadiusM: 0.75;
@@ -6944,7 +6947,7 @@ export type PokemonSettingsV0199PokemonSlowkingNormal = S<
 			buddyOffsetMale: [25, 0, 32.61];
 			buddyScale: 19;
 			buddySize: "BUDDY_BIG";
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAward: 75;
 			camera: {
 				cylinderHeightM: 2;
 				cylinderRadiusM: 0.75;
@@ -15816,7 +15819,7 @@ export type PokemonSettingsV0565PokemonCarracosta = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["SURF", "ANCIENT_POWER", "BODY_SLAM", "LIQUIDATION"];
+			cinematicMoves: ["SURF", "ANCIENT_POWER", "BODY_SLAM", "LIQUIDATION", "ROCK_SLIDE"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -15854,7 +15857,7 @@ export type PokemonSettingsV0565PokemonCarracosta = S<
 			pokedexHeightM: 1.2;
 			pokedexWeightKg: 81;
 			pokemonId: "CARRACOSTA";
-			quickMoves: ["WATER_GUN_FAST", "ROCK_THROW_FAST"];
+			quickMoves: ["WATER_GUN_FAST", "ROCK_THROW_FAST", "LOW_KICK_FAST"];
 			shadow: {
 				purificationCandyNeeded: 3;
 				purificationStardustNeeded: 3000;
@@ -15893,7 +15896,7 @@ export type PokemonSettingsV0565PokemonCarracostaNormal = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["SURF", "ANCIENT_POWER", "BODY_SLAM", "LIQUIDATION"];
+			cinematicMoves: ["SURF", "ANCIENT_POWER", "BODY_SLAM", "LIQUIDATION", "ROCK_SLIDE"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -15932,7 +15935,7 @@ export type PokemonSettingsV0565PokemonCarracostaNormal = S<
 			pokedexHeightM: 1.2;
 			pokedexWeightKg: 81;
 			pokemonId: "CARRACOSTA";
-			quickMoves: ["WATER_GUN_FAST", "ROCK_THROW_FAST"];
+			quickMoves: ["WATER_GUN_FAST", "ROCK_THROW_FAST", "LOW_KICK_FAST"];
 			shadow: {
 				purificationCandyNeeded: 3;
 				purificationStardustNeeded: 3000;
@@ -18703,7 +18706,7 @@ export type PokemonSettingsV0771PokemonPyukumuku = S<
 			buddyGroupNumber: 2;
 			buddyOffsetFemale: [0, 0, 0];
 			buddyOffsetMale: [0, 0, 0];
-			buddyPortraitOffset: [5, -40, -175];
+			buddyPortraitOffset: [5, -5, -150];
 			buddyScale: 19;
 			camera: {
 				cylinderHeightM: 0.13;
@@ -18736,7 +18739,8 @@ export type PokemonSettingsV0771PokemonPyukumuku = S<
 			pokedexHeightM: 0.3;
 			pokedexWeightKg: 1.2;
 			pokemonId: "PYUKUMUKU";
-			quickMoves: ["COUNTER_FAST"];
+			quickMoves: ["COUNTER_FAST", "SOAK_FAST"];
+			raidBossDistanceOffset: 10;
 			stats: {
 				baseAttack: 97;
 				baseDefense: 224;
@@ -18759,7 +18763,7 @@ export type PokemonSettingsV0771PokemonPyukumukuNormal = S<
 			buddyGroupNumber: 2;
 			buddyOffsetFemale: [0, 0, 0];
 			buddyOffsetMale: [0, 0, 0];
-			buddyPortraitOffset: [5, -40, -175];
+			buddyPortraitOffset: [5, -5, -150];
 			buddyScale: 19;
 			camera: {
 				cylinderHeightM: 0.13;
@@ -18793,7 +18797,8 @@ export type PokemonSettingsV0771PokemonPyukumukuNormal = S<
 			pokedexHeightM: 0.3;
 			pokedexWeightKg: 1.2;
 			pokemonId: "PYUKUMUKU";
-			quickMoves: ["COUNTER_FAST"];
+			quickMoves: ["COUNTER_FAST", "SOAK_FAST"];
+			raidBossDistanceOffset: 10;
 			stats: {
 				baseAttack: 97;
 				baseDefense: 224;
