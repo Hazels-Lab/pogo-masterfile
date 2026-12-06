@@ -467,6 +467,10 @@ pub enum IapItemDisplayTemplateId {
     BundleSteelMettle20222,
     #[serde(rename = "bundle.steel_mettle2022.3")]
     BundleSteelMettle20223,
+    #[serde(rename = "bundle.summer_splash.1")]
+    BundleSummerSplash1,
+    #[serde(rename = "bundle.summer_splash.2")]
+    BundleSummerSplash2,
     #[serde(rename = "bundle.takeover2022.1")]
     BundleTakeover20221,
     #[serde(rename = "bundle.takeover2022.2")]
@@ -515,6 +519,12 @@ pub enum IapItemDisplayTemplateId {
     BundleZoruamakegood2022,
     #[serde(rename = "bundle.zzraid.1")]
     BundleZzraid1,
+    #[serde(rename = "december1_2026_deluxe_event_pass_track_unlock")]
+    December12026DeluxeEventPassTrackUnlock,
+    #[serde(rename = "december1_2026_deluxe_event_pass_track_unlock_plus_points")]
+    December12026DeluxeEventPassTrackUnlockPlusPoints,
+    #[serde(rename = "december1_2026_deluxe_event_pass_track_unlock_redirect")]
+    December12026DeluxeEventPassTrackUnlockRedirect,
     #[serde(rename = "diademuertos")]
     Diademuertos,
     #[serde(rename = "EVENT_PASS_MONTH1_SEASON_STORE_REDIRECT")]
@@ -575,16 +585,16 @@ pub enum IapItemDisplayTemplateId {
     Maxrevive3,
     #[serde(rename = "maxrevive.6")]
     Maxrevive6,
+    #[serde(rename = "month1_deluxe_event_pass_track_redirect")]
+    Month1DeluxeEventPassTrackRedirect,
+    #[serde(rename = "month1_deluxe_event_pass_track_unlock")]
+    Month1DeluxeEventPassTrackUnlock,
     #[serde(rename = "MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK")]
     Month1DeluxeEventPassTrackUnlock,
+    #[serde(rename = "month1_deluxe_event_pass_track_unlock_plus_points")]
+    Month1DeluxeEventPassTrackUnlockPlusPoints,
     #[serde(rename = "MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS")]
     Month1DeluxeEventPassTrackUnlockPlusPoints,
-    #[serde(rename = "month3_deluxe_event_pass_track_redirect")]
-    Month3DeluxeEventPassTrackRedirect,
-    #[serde(rename = "month3_deluxe_event_pass_track_unlock")]
-    Month3DeluxeEventPassTrackUnlock,
-    #[serde(rename = "month3_deluxe_event_pass_track_unlock_plus_points")]
-    Month3DeluxeEventPassTrackUnlockPlusPoints,
     #[serde(rename = "mp_replenish_rrp.1")]
     MpReplenishRrp1,
     #[serde(rename = "mp_replenish_rrp.3")]
@@ -593,12 +603,6 @@ pub enum IapItemDisplayTemplateId {
     MpReplenish1,
     #[serde(rename = "mp_replenish.3")]
     MpReplenish3,
-    #[serde(rename = "november1_2026_deluxe_event_pass_track_unlock")]
-    November12026DeluxeEventPassTrackUnlock,
-    #[serde(rename = "november1_2026_deluxe_event_pass_track_unlock_plus_points")]
-    November12026DeluxeEventPassTrackUnlockPlusPoints,
-    #[serde(rename = "november1_2026_deluxe_event_pass_track_unlock_redirect")]
-    November12026DeluxeEventPassTrackUnlockRedirect,
     #[serde(rename = "OCTOBER1_2026_DELUXE_EVENT_PASS_TRACK_UNLOCK")]
     October12026DeluxeEventPassTrackUnlock,
     #[serde(rename = "OCTOBER1_2026_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS")]
@@ -1429,6 +1433,10 @@ pub enum IapItemDisplayTemplateId {
     StickerNagano063123,
     #[serde(rename = "STICKER_NAGANO_06_312.5")]
     StickerNagano063125,
+    #[serde(rename = "STICKER_NAGANO_08.3")]
+    StickerNagano083,
+    #[serde(rename = "STICKER_NAGANO_08.5")]
+    StickerNagano085,
     #[serde(rename = "STICKER_NAGANO_11.3")]
     StickerNagano113,
     #[serde(rename = "STICKER_NAGANO_11.5")]
@@ -1713,6 +1721,10 @@ pub enum IapItemDisplayTemplateId {
     StickerRowletcd43,
     #[serde(rename = "STICKER_ROWLETCD_4.5")]
     StickerRowletcd45,
+    #[serde(rename = "STICKER_SECRETSOFTHEJUNGLE_5.3")]
+    StickerSecretsofthejungle53,
+    #[serde(rename = "STICKER_SECRETSOFTHEJUNGLE_5.5")]
+    StickerSecretsofthejungle55,
     #[serde(rename = "STICKER_SEWADDLECD_1.3")]
     StickerSewaddlecd13,
     #[serde(rename = "STICKER_SEWADDLECD_1.5")]
@@ -2125,6 +2137,14 @@ pub enum IapItemDisplayTemplateId {
     StickerWinter202463,
     #[serde(rename = "STICKER_WINTER_2024_6.5")]
     StickerWinter202465,
+    #[serde(rename = "STICKER_WINTER_2026_1.3")]
+    StickerWinter202613,
+    #[serde(rename = "STICKER_WINTER_2026_1.5")]
+    StickerWinter202615,
+    #[serde(rename = "STICKER_WINTER_2026_2.3")]
+    StickerWinter202623,
+    #[serde(rename = "STICKER_WINTER_2026_2.5")]
+    StickerWinter202625,
     #[serde(rename = "STICKER_WINTER_AMAURA.3")]
     StickerWinterAmaura3,
     #[serde(rename = "STICKER_WINTER_AMAURA.5")]

@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "pokemonSettings", split "grass", 216 entries.
+// Generated from Pokémon GO masterfile — group "pokemonSettings", split "grass", 218 entries.
 
 import type { S } from "../../_utils";
 import type { PokemonSettings } from "../types";
@@ -2345,6 +2345,89 @@ export type PokemonSettingsV0114PokemonTangelaNormal = S<
 			evolutionPips: 1;
 			familyId: "FAMILY_TANGELA";
 			form: "TANGELA_NORMAL";
+			heightStdDev: 0.125;
+			ibfc: object;
+			isDeployable: true;
+			isTradable: true;
+			isTransferable: true;
+			kmBuddyDistance: 3;
+			modelHeight: 1;
+			modelScale: 1;
+			modelScaleV2: 1;
+			pokedexHeightM: 1;
+			pokedexWeightKg: 35;
+			pokemonId: "TANGELA";
+			quickMoves: ["VINE_WHIP_FAST", "INFESTATION_FAST"];
+			shadow: {
+				purificationCandyNeeded: 3;
+				purificationStardustNeeded: 3000;
+				purifiedChargeMove: "RETURN";
+				shadowChargeMove: "FRUSTRATION";
+			};
+			stats: {
+				baseAttack: 183;
+				baseDefense: 169;
+				baseStamina: 163;
+			};
+			thirdMove: {
+				candyToUnlock: 50;
+				stardustToUnlock: 50000;
+			};
+			type: "POKEMON_TYPE_GRASS";
+			weightStdDev: 4.375;
+		}
+	>
+>;
+export type PokemonSettingsV0114PokemonTangelaWinter202601 = S<
+	PokemonSettings<
+		"V0114_POKEMON_TANGELA_WINTER_2026_01",
+		{
+			animationTime: [2, 0.6667, 1.8333, 1.8333, 0, 2.5, 1.8667, 0];
+			breadTierGroup: "GROUP_2";
+			buddyGroupNumber: 2;
+			buddyOffsetFemale: [7, 0, 20];
+			buddyOffsetMale: [7, 0, 20];
+			buddyScale: 15;
+			camera: {
+				cylinderHeightM: 1;
+				cylinderRadiusM: 0.65;
+				diskRadiusM: 1.095;
+				shoulderModeScale: 0.5;
+			};
+			cinematicMoves: ["GRASS_KNOT", "SLUDGE_BOMB", "SOLAR_BEAM"];
+			disableTransferToPokemonHome: true;
+			eliteCinematicMove: ["POWER_WHIP"];
+			encounter: {
+				attackProbability: 0.1;
+				attackTimerS: 11;
+				cameraDistance: 4.875;
+				collisionHeadRadiusM: 0.365;
+				collisionHeightM: 0.9;
+				collisionRadiusM: 0.5;
+				dodgeDistance: 1;
+				dodgeDurationS: 1;
+				dodgeProbability: 0.15;
+				jumpTimeS: 1.25;
+				maxPokemonActionFrequencyS: 1.6;
+				minPokemonActionFrequencyS: 0.2;
+				movementTimerS: 4;
+				movementType: "MOVEMENT_JUMP";
+				shadowAttackProbability: 0.7;
+				shadowBaseCaptureRate: 0.4;
+				shadowDodgeProbability: 0.2;
+			};
+			evolutionBranch: [
+				{
+					candyCost: 100;
+					candyCostPurified: 90;
+					evolution: "TANGROWTH";
+					evolutionItemRequirement: "ITEM_GEN4_EVOLUTION_STONE";
+					form: "TANGROWTH_WINTER_2026_01";
+				},
+			];
+			evolutionPips: 1;
+			familyId: "FAMILY_TANGELA";
+			form: "TANGELA_WINTER_2026_01";
 			heightStdDev: 0.125;
 			ibfc: object;
 			isDeployable: true;
@@ -7156,7 +7239,7 @@ export type PokemonSettingsV0460PokemonAbomasnow = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["BLIZZARD", "ENERGY_BALL", "OUTRAGE", "WEATHER_BALL_ICE", "ICY_WIND"];
+			cinematicMoves: ["BLIZZARD", "ENERGY_BALL", "OUTRAGE", "WEATHER_BALL_ICE", "ICY_WIND", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.2;
 				attackTimerS: 29;
@@ -7264,7 +7347,7 @@ export type PokemonSettingsV0460PokemonAbomasnowNormal = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["BLIZZARD", "ENERGY_BALL", "OUTRAGE", "WEATHER_BALL_ICE", "ICY_WIND"];
+			cinematicMoves: ["BLIZZARD", "ENERGY_BALL", "OUTRAGE", "WEATHER_BALL_ICE", "ICY_WIND", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.2;
 				attackTimerS: 29;
@@ -7480,6 +7563,87 @@ export type PokemonSettingsV0465PokemonTangrowthNormal = S<
 			evolutionPips: 1;
 			familyId: "FAMILY_TANGELA";
 			form: "TANGROWTH_NORMAL";
+			heightStdDev: 0.25;
+			ibfc: object;
+			isDeployable: true;
+			isTradable: true;
+			isTransferable: true;
+			kmBuddyDistance: 3;
+			modelHeight: 2.05;
+			modelScale: 1.26;
+			modelScaleV2: 0.99;
+			parentPokemonId: "TANGELA";
+			pokedexHeightM: 2;
+			pokedexWeightKg: 128.6;
+			pokemonId: "TANGROWTH";
+			quickMoves: ["VINE_WHIP_FAST", "INFESTATION_FAST"];
+			shadow: {
+				purificationCandyNeeded: 3;
+				purificationStardustNeeded: 3000;
+				purifiedChargeMove: "RETURN";
+				shadowChargeMove: "FRUSTRATION";
+			};
+			stats: {
+				baseAttack: 207;
+				baseDefense: 184;
+				baseStamina: 225;
+			};
+			thirdMove: {
+				candyToUnlock: 50;
+				stardustToUnlock: 50000;
+			};
+			type: "POKEMON_TYPE_GRASS";
+			weightStdDev: 16.075;
+		}
+	>
+>;
+export type PokemonSettingsV0465PokemonTangrowthWinter202601 = S<
+	PokemonSettings<
+		"V0465_POKEMON_TANGROWTH_WINTER_2026_01",
+		{
+			animationTime: [1.9, 0.6667, 1.8, 1.7667, 0, 2.4, 0.8667, 0];
+			breadTierGroup: "GROUP_2";
+			buddyGroupNumber: 3;
+			buddyOffsetFemale: [16.18, 0, 20.17];
+			buddyOffsetMale: [16.18, 0, 20.17];
+			buddyPortraitOffset: [-170, -360, 800];
+			buddyScale: 15;
+			buddySize: "BUDDY_BIG";
+			camera: {
+				cylinderHeightM: 2;
+				cylinderRadiusM: 1;
+				diskRadiusM: 0.378;
+				shoulderModeScale: 0.5;
+			};
+			candyToEvolve: 25;
+			cinematicMoves: ["ANCIENT_POWER", "SLUDGE_BOMB", "SOLAR_BEAM", "POWER_WHIP", "ROCK_SLIDE"];
+			combatDefaultCameraAngle: [3, 3, 2];
+			disableTransferToPokemonHome: true;
+			encounter: {
+				attackProbability: 0.2;
+				attackTimerS: 29;
+				bonusCandyCaptureReward: 2;
+				bonusStardustCaptureReward: 200;
+				bonusXlCandyCaptureReward: 1;
+				cameraDistance: 6;
+				collisionHeadRadiusM: 1;
+				collisionHeightM: 0.252;
+				collisionRadiusM: 1;
+				dodgeDistance: 1;
+				dodgeDurationS: 1;
+				dodgeProbability: 0.3;
+				jumpTimeS: 0.9;
+				maxPokemonActionFrequencyS: 1.6;
+				minPokemonActionFrequencyS: 0.2;
+				movementTimerS: 10;
+				movementType: "MOVEMENT_JUMP";
+				shadowAttackProbability: 0.7;
+				shadowBaseCaptureRate: 0.15;
+				shadowDodgeProbability: 0.2;
+			};
+			evolutionPips: 1;
+			familyId: "FAMILY_TANGELA";
+			form: "TANGROWTH_WINTER_2026_01";
 			heightStdDev: 0.25;
 			ibfc: object;
 			isDeployable: true;
@@ -15801,6 +15965,7 @@ export type PokemonSettingsGrassMasterfileEntry =
 	| PokemonSettingsV0103PokemonExeggutorNormal
 	| PokemonSettingsV0114PokemonTangela
 	| PokemonSettingsV0114PokemonTangelaNormal
+	| PokemonSettingsV0114PokemonTangelaWinter202601
 	| PokemonSettingsV0152PokemonChikorita
 	| PokemonSettingsV0152PokemonChikoritaNormal
 	| PokemonSettingsV0153PokemonBayleef
@@ -15866,6 +16031,7 @@ export type PokemonSettingsGrassMasterfileEntry =
 	| PokemonSettingsV0460PokemonAbomasnowNormal
 	| PokemonSettingsV0465PokemonTangrowth
 	| PokemonSettingsV0465PokemonTangrowthNormal
+	| PokemonSettingsV0465PokemonTangrowthWinter202601
 	| PokemonSettingsV0470PokemonLeafeon
 	| PokemonSettingsV0470PokemonLeafeonNormal
 	| PokemonSettingsV0492PokemonShaymin

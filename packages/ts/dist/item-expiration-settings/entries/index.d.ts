@@ -65,8 +65,8 @@ export type ItemExpirationSettingsEventPassPointLiveOps02 = S<
 	ItemExpirationSettings<
 		"ITEM_EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_02",
 		{
-			emergencyExpirationTime: "2026-09-27T10:00:00";
-			expirationTime: "2026-09-26T20:00:00";
+			emergencyExpirationTime: "2026-12-17T10:00:00";
+			expirationTime: "2026-12-16T20:00:00";
 		}
 	>
 >;
@@ -74,8 +74,8 @@ export type ItemExpirationSettingsEventPassPointLiveOps03 = S<
 	ItemExpirationSettings<
 		"ITEM_EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_03",
 		{
-			emergencyExpirationTime: "2026-10-10T10:00:00";
-			expirationTime: "2026-10-09T20:00:00";
+			emergencyExpirationTime: "2027-01-01T20:00:00";
+			expirationTime: "2026-12-30T20:00:00";
 		}
 	>
 >;

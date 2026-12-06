@@ -295,6 +295,8 @@ pub enum MegaEvoLevelSettingsTemplateId {
     MegaEvolutionLevel4V0036PokemonClefable,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0071_POKEMON_VICTREEBEL")]
     MegaEvolutionLevel4V0071PokemonVictreebel,
+    #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0080_POKEMON_SLOWBRO")]
+    MegaEvolutionLevel4V0080PokemonSlowbro,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0121_POKEMON_STARMIE")]
     MegaEvolutionLevel4V0121PokemonStarmie,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0149_POKEMON_DRAGONITE")]

@@ -1566,7 +1566,6 @@ pub struct MainMenuChanges {
 #[serde(rename_all = "camelCase")]
 pub struct MapDisplaySettings {
     pub show_enhanced_sky: bool,
-    pub sky_effect_name: String,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -1680,10 +1679,7 @@ pub struct NaturalArtDayNightFeatureSettings {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct NearbyPokemonSettings {
-    pub ob_enabled: bool,
-    pub ob_nearby_pokemon_settings_bool1: bool,
-}
+pub struct NearbyPokemonSettings {}
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
@@ -2252,11 +2248,7 @@ pub struct PokemonTagSettings {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct PopupControlSettings {
-    pub hide_aware_of_your_surroundings_popup: bool,
-    pub hide_medal_earned_popup_unit_after_first_pokemon: bool,
-    pub hide_weather_warning_popup: bool,
-}
+pub struct PopupControlSettings {}
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
@@ -2858,11 +2850,7 @@ pub struct TimeBoxedSpawnEventsSettings {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct TodayViewSettings {
-    pub favorite_quest_enabled: bool,
-    pub notification_server_authoritative: bool,
-    pub pin_claimable_quest_enabled: bool,
-}
+pub struct TodayViewSettings {}
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
@@ -3009,7 +2997,7 @@ pub struct VnextBattleConfig {
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub struct VsSeekerClientSettings {
-    pub allowed_vs_seeker_league_template_id: [String; 2],
+    pub allowed_vs_seeker_league_template_id: [String; 3],
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -3030,24 +3018,27 @@ pub struct VsSeekerSchedulesV2 {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
+pub struct VsSeekerSchedulesV3 {
+    pub end_time_ms: String,
+    pub start_time_ms: String,
+    pub vs_seeker_league_tempalte_id: [String; 4],
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct VsSeekerSchedulesV4 {
+    pub end_time_ms: String,
+    pub start_time_ms: String,
+    pub vs_seeker_league_tempalte_id: Vec<String>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
 pub struct SeasonSchedules {
     pub blog_url: String,
     pub description_key: String,
     pub season_title: String,
-    pub vs_seeker_schedules: (
-        VsSeekerSchedules,
-        VsSeekerSchedules,
-        VsSeekerSchedules,
-        VsSeekerSchedulesV2,
-        VsSeekerSchedules,
-        VsSeekerSchedules,
-        VsSeekerSchedules,
-        VsSeekerSchedulesV2,
-        VsSeekerSchedules,
-        VsSeekerSchedules,
-        VsSeekerSchedules,
-        VsSeekerSchedulesV2,
-    ),
+    pub vs_seeker_schedules: Vec<VsSeekerSchedulesV4>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
