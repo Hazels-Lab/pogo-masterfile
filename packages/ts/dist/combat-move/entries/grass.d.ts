@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "grass", 22 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "grass", 23 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -288,6 +288,18 @@ export type CombatMoveV0492MoveDrumBeating = S<
 		}
 	>
 >;
+export type CombatMoveV0608MoveMultiAttackGrass = S<
+	CombatMove<
+		"COMBAT_V0608_MOVE_MULTI_ATTACK_GRASS",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_GRASS";
+			uniqueId: "MULTI_ATTACK_GRASS";
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type CombatMoveVmMoveTempEvolutionMegaV0652PokemonChesnaught = S<
 	CombatMove<
 		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0652_POKEMON_CHESNAUGHT",
@@ -323,4 +335,5 @@ export type CombatMoveGrassMasterfileEntry =
 	| CombatMoveV0392MoveTrailblaze
 	| CombatMoveV0465MoveFlowerTrick
 	| CombatMoveV0492MoveDrumBeating
+	| CombatMoveV0608MoveMultiAttackGrass
 	| CombatMoveVmMoveTempEvolutionMegaV0652PokemonChesnaught;

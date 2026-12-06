@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "dragon", 15 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "dragon", 16 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -188,6 +188,18 @@ export type CombatMoveV0590MoveGlaiveRush = S<
 		}
 	>
 >;
+export type CombatMoveV0612MoveMultiAttackDragon = S<
+	CombatMove<
+		"COMBAT_V0612_MOVE_MULTI_ATTACK_DRAGON",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_DRAGON";
+			uniqueId: "MULTI_ATTACK_DRAGON";
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type CombatMoveVmMoveTempEvolutionMegaV0149PokemonDragonite = S<
 	CombatMove<
 		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE",
@@ -216,4 +228,5 @@ export type CombatMoveDragonMasterfileEntry =
 	| CombatMoveV0484MoveClangingScales
 	| CombatMoveV0486MoveDragonEnergy
 	| CombatMoveV0590MoveGlaiveRush
+	| CombatMoveV0612MoveMultiAttackDragon
 	| CombatMoveVmMoveTempEvolutionMegaV0149PokemonDragonite;

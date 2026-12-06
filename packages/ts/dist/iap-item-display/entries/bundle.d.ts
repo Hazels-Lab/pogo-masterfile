@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "iapItemDisplay", split "bundle", 287 entries.
+// Generated from Pokémon GO masterfile — group "iapItemDisplay", split "bundle", 289 entries.
 
 import type { S } from "../../_utils";
 import type { IapItemDisplay } from "../types";
@@ -1735,17 +1735,11 @@ export type IapItemDisplayBundleHisuiraidday20231 = S<
 		"bundle.hisuiraidday2023.1",
 		{
 			category: "IAP_CATEGORY_BUNDLE";
-			showDiscountTag: true;
-			showStrikethroughPrice: true;
+			hidden: true;
 			sku: "bundle.hisuiraidday2023.1";
-			skuDisableTime: "2026-11-29T17:00:00";
-			skuDisableTimeUtcMs: "1795971600000";
-			skuEnableTime: "2022-10-13T12:00:00";
-			skuEnableTimeUtcMs: "1665662400000";
 			sortOrder: 1;
 			spriteId: "bundle.general.remotebox.medium.1";
 			title: "great_raid_box_title";
-			totalValue: 1035;
 		}
 	>
 >;
@@ -2908,6 +2902,38 @@ export type IapItemDisplayBundleSteelMettle20223 = S<
 			sortOrder: 3;
 			spriteId: "bundle.general4.large.1";
 			title: "bundle.general1.large.1_title";
+		}
+	>
+>;
+export type IapItemDisplayBundleSummerSplash1 = S<
+	IapItemDisplay<
+		"bundle.summer_splash.1",
+		{
+			category: "IAP_CATEGORY_BUNDLE";
+			hidden: true;
+			showDiscountTag: true;
+			showStrikethroughPrice: true;
+			sku: "bundle.summer_splash.1";
+			sortOrder: 1;
+			spriteId: "bundle2.sprite.a";
+			title: "bundle.summer.splash.box.1_title";
+			totalValue: 190;
+		}
+	>
+>;
+export type IapItemDisplayBundleSummerSplash2 = S<
+	IapItemDisplay<
+		"bundle.summer_splash.2",
+		{
+			category: "IAP_CATEGORY_BUNDLE";
+			hidden: true;
+			showDiscountTag: true;
+			showStrikethroughPrice: true;
+			sku: "bundle.summer_splash.2";
+			sortOrder: 1;
+			spriteId: "bundle2.sprite.b";
+			title: "bundle.summer.splash.box.2_title";
+			totalValue: 500;
 		}
 	>
 >;
@@ -4182,6 +4208,8 @@ export type IapItemDisplayBundleMasterfileEntry =
 	| IapItemDisplayBundleSteelMettle20221
 	| IapItemDisplayBundleSteelMettle20222
 	| IapItemDisplayBundleSteelMettle20223
+	| IapItemDisplayBundleSummerSplash1
+	| IapItemDisplayBundleSummerSplash2
 	| IapItemDisplayBundleTakeover20221
 	| IapItemDisplayBundleTakeover20222
 	| IapItemDisplayBundleTakeover20223
