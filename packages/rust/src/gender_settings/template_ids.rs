@@ -221,6 +221,14 @@ pub enum GenderSettingsTemplateId {
     SpawnV0025PokemonPikachuGotour2026C,
     #[serde(rename = "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2026_C_02")]
     SpawnV0025PokemonPikachuGotour2026C02,
+    #[serde(rename = "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_A")]
+    SpawnV0025PokemonPikachuGotour2027A,
+    #[serde(rename = "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_A_02")]
+    SpawnV0025PokemonPikachuGotour2027A02,
+    #[serde(rename = "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_B")]
+    SpawnV0025PokemonPikachuGotour2027B,
+    #[serde(rename = "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_B_02")]
+    SpawnV0025PokemonPikachuGotour2027B02,
     #[serde(rename = "SPAWN_V0025_POKEMON_PIKACHU_HALLOWEEN_2026")]
     SpawnV0025PokemonPikachuHalloween2026,
     #[serde(rename = "SPAWN_V0025_POKEMON_PIKACHU_HORIZONS")]
@@ -697,6 +705,8 @@ pub enum GenderSettingsTemplateId {
     SpawnV0114PokemonTangela,
     #[serde(rename = "SPAWN_V0114_POKEMON_TANGELA_NORMAL")]
     SpawnV0114PokemonTangelaNormal,
+    #[serde(rename = "SPAWN_V0114_POKEMON_TANGELA_WINTER_2026_01")]
+    SpawnV0114PokemonTangelaWinter202601,
     #[serde(rename = "SPAWN_V0115_POKEMON_KANGASKHAN")]
     SpawnV0115PokemonKangaskhan,
     #[serde(rename = "SPAWN_V0115_POKEMON_KANGASKHAN_NORMAL")]
@@ -1055,6 +1065,8 @@ pub enum GenderSettingsTemplateId {
     SpawnV0194PokemonWooperNormal,
     #[serde(rename = "SPAWN_V0194_POKEMON_WOOPER_PALDEA")]
     SpawnV0194PokemonWooperPaldea,
+    #[serde(rename = "SPAWN_V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01")]
+    SpawnV0194PokemonWooperPaldeaWinter202601,
     #[serde(rename = "SPAWN_V0195_POKEMON_QUAGSIRE")]
     SpawnV0195PokemonQuagsire,
     #[serde(rename = "SPAWN_V0195_POKEMON_QUAGSIRE_NORMAL")]
@@ -2295,6 +2307,8 @@ pub enum GenderSettingsTemplateId {
     SpawnV0465PokemonTangrowth,
     #[serde(rename = "SPAWN_V0465_POKEMON_TANGROWTH_NORMAL")]
     SpawnV0465PokemonTangrowthNormal,
+    #[serde(rename = "SPAWN_V0465_POKEMON_TANGROWTH_WINTER_2026_01")]
+    SpawnV0465PokemonTangrowthWinter202601,
     #[serde(rename = "SPAWN_V0466_POKEMON_ELECTIVIRE")]
     SpawnV0466PokemonElectivire,
     #[serde(rename = "SPAWN_V0466_POKEMON_ELECTIVIRE_NORMAL")]
@@ -4817,6 +4831,8 @@ pub enum GenderSettingsTemplateId {
     SpawnV0980PokemonClodsire,
     #[serde(rename = "SPAWN_V0980_POKEMON_CLODSIRE_NORMAL")]
     SpawnV0980PokemonClodsireNormal,
+    #[serde(rename = "SPAWN_V0980_POKEMON_CLODSIRE_WINTER_2026_01")]
+    SpawnV0980PokemonClodsireWinter202601,
     #[serde(rename = "SPAWN_V0981_POKEMON_FARIGIRAF")]
     SpawnV0981PokemonFarigiraf,
     #[serde(rename = "SPAWN_V0981_POKEMON_FARIGIRAF_NORMAL")]

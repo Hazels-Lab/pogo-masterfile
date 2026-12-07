@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "evolutionQuestTemplate", 38 entries (variant aliases).
+// Generated from Pokémon GO masterfile — group "evolutionQuestTemplate", 39 entries (variant aliases).
 
 import type { S } from "../../_utils";
 import type { EvolutionQuestTemplate } from "../types";
@@ -539,6 +539,23 @@ export type EvolutionQuestTemplateRunerigusEvolutionQuest = S<
 		}
 	>
 >;
+export type EvolutionQuestTemplateSilvallyEvolutionQuest = S<
+	EvolutionQuestTemplate<
+		"SILVALLY_EVOLUTION_QUEST",
+		{
+			display: {
+				description: "CHALLENGE_BUDDY_AFFECTION_PLURAL";
+				title: "CHALLENGE_BUDDY_AFFECTION_PLURAL";
+			};
+			goals: [
+				{
+					target: 20;
+				},
+			];
+			questType: "QUEST_BUDDY_EARN_AFFECTION_POINTS";
+		}
+	>
+>;
 export type EvolutionQuestTemplateSirfetchdEvolutionQuest = S<
 	EvolutionQuestTemplate<
 		"SIRFETCHD_EVOLUTION_QUEST",
@@ -827,6 +844,7 @@ export type EvolutionQuestTemplateMasterfileEntry =
 	| EvolutionQuestTemplatePawmotCdEvolutionQuest
 	| EvolutionQuestTemplatePawmotEvolutionQuest
 	| EvolutionQuestTemplateRunerigusEvolutionQuest
+	| EvolutionQuestTemplateSilvallyEvolutionQuest
 	| EvolutionQuestTemplateSirfetchdEvolutionQuest
 	| EvolutionQuestTemplateSlowbroGEvolutionQuest
 	| EvolutionQuestTemplateSlowkingGEvolutionQuest

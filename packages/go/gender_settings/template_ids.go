@@ -112,6 +112,10 @@ const (
 	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2026B02               GenderSettingsTemplateID = "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2026_B_02"
 	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2026C                 GenderSettingsTemplateID = "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2026_C"
 	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2026C02               GenderSettingsTemplateID = "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2026_C_02"
+	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2027A                 GenderSettingsTemplateID = "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_A"
+	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2027A02               GenderSettingsTemplateID = "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_A_02"
+	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2027B                 GenderSettingsTemplateID = "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_B"
+	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2027B02               GenderSettingsTemplateID = "SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_B_02"
 	GenderSettingsTemplateIDSpawnV0025PokemonPikachuHalloween2026               GenderSettingsTemplateID = "SPAWN_V0025_POKEMON_PIKACHU_HALLOWEEN_2026"
 	GenderSettingsTemplateIDSpawnV0025PokemonPikachuHorizons                    GenderSettingsTemplateID = "SPAWN_V0025_POKEMON_PIKACHU_HORIZONS"
 	GenderSettingsTemplateIDSpawnV0025PokemonPikachuJeju                        GenderSettingsTemplateID = "SPAWN_V0025_POKEMON_PIKACHU_JEJU"
@@ -350,6 +354,7 @@ const (
 	GenderSettingsTemplateIDSpawnV0113PokemonChanseyNormal                      GenderSettingsTemplateID = "SPAWN_V0113_POKEMON_CHANSEY_NORMAL"
 	GenderSettingsTemplateIDSpawnV0114PokemonTangela                            GenderSettingsTemplateID = "SPAWN_V0114_POKEMON_TANGELA"
 	GenderSettingsTemplateIDSpawnV0114PokemonTangelaNormal                      GenderSettingsTemplateID = "SPAWN_V0114_POKEMON_TANGELA_NORMAL"
+	GenderSettingsTemplateIDSpawnV0114PokemonTangelaWinter202601                GenderSettingsTemplateID = "SPAWN_V0114_POKEMON_TANGELA_WINTER_2026_01"
 	GenderSettingsTemplateIDSpawnV0115PokemonKangaskhan                         GenderSettingsTemplateID = "SPAWN_V0115_POKEMON_KANGASKHAN"
 	GenderSettingsTemplateIDSpawnV0115PokemonKangaskhanNormal                   GenderSettingsTemplateID = "SPAWN_V0115_POKEMON_KANGASKHAN_NORMAL"
 	GenderSettingsTemplateIDSpawnV0116PokemonHorsea                             GenderSettingsTemplateID = "SPAWN_V0116_POKEMON_HORSEA"
@@ -529,6 +534,7 @@ const (
 	GenderSettingsTemplateIDSpawnV0194PokemonWooper                             GenderSettingsTemplateID = "SPAWN_V0194_POKEMON_WOOPER"
 	GenderSettingsTemplateIDSpawnV0194PokemonWooperNormal                       GenderSettingsTemplateID = "SPAWN_V0194_POKEMON_WOOPER_NORMAL"
 	GenderSettingsTemplateIDSpawnV0194PokemonWooperPaldea                       GenderSettingsTemplateID = "SPAWN_V0194_POKEMON_WOOPER_PALDEA"
+	GenderSettingsTemplateIDSpawnV0194PokemonWooperPaldeaWinter202601           GenderSettingsTemplateID = "SPAWN_V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01"
 	GenderSettingsTemplateIDSpawnV0195PokemonQuagsire                           GenderSettingsTemplateID = "SPAWN_V0195_POKEMON_QUAGSIRE"
 	GenderSettingsTemplateIDSpawnV0195PokemonQuagsireNormal                     GenderSettingsTemplateID = "SPAWN_V0195_POKEMON_QUAGSIRE_NORMAL"
 	GenderSettingsTemplateIDSpawnV0196PokemonEspeon                             GenderSettingsTemplateID = "SPAWN_V0196_POKEMON_ESPEON"
@@ -1149,6 +1155,7 @@ const (
 	GenderSettingsTemplateIDSpawnV0464PokemonRhyperiorNormal                    GenderSettingsTemplateID = "SPAWN_V0464_POKEMON_RHYPERIOR_NORMAL"
 	GenderSettingsTemplateIDSpawnV0465PokemonTangrowth                          GenderSettingsTemplateID = "SPAWN_V0465_POKEMON_TANGROWTH"
 	GenderSettingsTemplateIDSpawnV0465PokemonTangrowthNormal                    GenderSettingsTemplateID = "SPAWN_V0465_POKEMON_TANGROWTH_NORMAL"
+	GenderSettingsTemplateIDSpawnV0465PokemonTangrowthWinter202601              GenderSettingsTemplateID = "SPAWN_V0465_POKEMON_TANGROWTH_WINTER_2026_01"
 	GenderSettingsTemplateIDSpawnV0466PokemonElectivire                         GenderSettingsTemplateID = "SPAWN_V0466_POKEMON_ELECTIVIRE"
 	GenderSettingsTemplateIDSpawnV0466PokemonElectivireNormal                   GenderSettingsTemplateID = "SPAWN_V0466_POKEMON_ELECTIVIRE_NORMAL"
 	GenderSettingsTemplateIDSpawnV0467PokemonMagmortar                          GenderSettingsTemplateID = "SPAWN_V0467_POKEMON_MAGMORTAR"
@@ -2410,6 +2417,7 @@ const (
 	GenderSettingsTemplateIDSpawnV0979PokemonAnnihilapeNormal                   GenderSettingsTemplateID = "SPAWN_V0979_POKEMON_ANNIHILAPE_NORMAL"
 	GenderSettingsTemplateIDSpawnV0980PokemonClodsire                           GenderSettingsTemplateID = "SPAWN_V0980_POKEMON_CLODSIRE"
 	GenderSettingsTemplateIDSpawnV0980PokemonClodsireNormal                     GenderSettingsTemplateID = "SPAWN_V0980_POKEMON_CLODSIRE_NORMAL"
+	GenderSettingsTemplateIDSpawnV0980PokemonClodsireWinter202601               GenderSettingsTemplateID = "SPAWN_V0980_POKEMON_CLODSIRE_WINTER_2026_01"
 	GenderSettingsTemplateIDSpawnV0981PokemonFarigiraf                          GenderSettingsTemplateID = "SPAWN_V0981_POKEMON_FARIGIRAF"
 	GenderSettingsTemplateIDSpawnV0981PokemonFarigirafNormal                    GenderSettingsTemplateID = "SPAWN_V0981_POKEMON_FARIGIRAF_NORMAL"
 	GenderSettingsTemplateIDSpawnV0982PokemonDudunsparce                        GenderSettingsTemplateID = "SPAWN_V0982_POKEMON_DUDUNSPARCE"
@@ -2614,6 +2622,10 @@ var GenderSettingsTemplateIDValues = [...]GenderSettingsTemplateID{
 	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2026B02,
 	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2026C,
 	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2026C02,
+	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2027A,
+	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2027A02,
+	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2027B,
+	GenderSettingsTemplateIDSpawnV0025PokemonPikachuGotour2027B02,
 	GenderSettingsTemplateIDSpawnV0025PokemonPikachuHalloween2026,
 	GenderSettingsTemplateIDSpawnV0025PokemonPikachuHorizons,
 	GenderSettingsTemplateIDSpawnV0025PokemonPikachuJeju,
@@ -2852,6 +2864,7 @@ var GenderSettingsTemplateIDValues = [...]GenderSettingsTemplateID{
 	GenderSettingsTemplateIDSpawnV0113PokemonChanseyNormal,
 	GenderSettingsTemplateIDSpawnV0114PokemonTangela,
 	GenderSettingsTemplateIDSpawnV0114PokemonTangelaNormal,
+	GenderSettingsTemplateIDSpawnV0114PokemonTangelaWinter202601,
 	GenderSettingsTemplateIDSpawnV0115PokemonKangaskhan,
 	GenderSettingsTemplateIDSpawnV0115PokemonKangaskhanNormal,
 	GenderSettingsTemplateIDSpawnV0116PokemonHorsea,
@@ -3031,6 +3044,7 @@ var GenderSettingsTemplateIDValues = [...]GenderSettingsTemplateID{
 	GenderSettingsTemplateIDSpawnV0194PokemonWooper,
 	GenderSettingsTemplateIDSpawnV0194PokemonWooperNormal,
 	GenderSettingsTemplateIDSpawnV0194PokemonWooperPaldea,
+	GenderSettingsTemplateIDSpawnV0194PokemonWooperPaldeaWinter202601,
 	GenderSettingsTemplateIDSpawnV0195PokemonQuagsire,
 	GenderSettingsTemplateIDSpawnV0195PokemonQuagsireNormal,
 	GenderSettingsTemplateIDSpawnV0196PokemonEspeon,
@@ -3651,6 +3665,7 @@ var GenderSettingsTemplateIDValues = [...]GenderSettingsTemplateID{
 	GenderSettingsTemplateIDSpawnV0464PokemonRhyperiorNormal,
 	GenderSettingsTemplateIDSpawnV0465PokemonTangrowth,
 	GenderSettingsTemplateIDSpawnV0465PokemonTangrowthNormal,
+	GenderSettingsTemplateIDSpawnV0465PokemonTangrowthWinter202601,
 	GenderSettingsTemplateIDSpawnV0466PokemonElectivire,
 	GenderSettingsTemplateIDSpawnV0466PokemonElectivireNormal,
 	GenderSettingsTemplateIDSpawnV0467PokemonMagmortar,
@@ -4912,6 +4927,7 @@ var GenderSettingsTemplateIDValues = [...]GenderSettingsTemplateID{
 	GenderSettingsTemplateIDSpawnV0979PokemonAnnihilapeNormal,
 	GenderSettingsTemplateIDSpawnV0980PokemonClodsire,
 	GenderSettingsTemplateIDSpawnV0980PokemonClodsireNormal,
+	GenderSettingsTemplateIDSpawnV0980PokemonClodsireWinter202601,
 	GenderSettingsTemplateIDSpawnV0981PokemonFarigiraf,
 	GenderSettingsTemplateIDSpawnV0981PokemonFarigirafNormal,
 	GenderSettingsTemplateIDSpawnV0982PokemonDudunsparce,

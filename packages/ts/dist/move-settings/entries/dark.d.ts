@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "dark", 18 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "dark", 19 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -267,6 +267,23 @@ export type MoveSettingsV0407MoveAuraWheelDark = S<
 		}
 	>
 >;
+export type MoveSettingsV0613MoveMultiAttackDark = S<
+	MoveSettings<
+		"V0613_MOVE_MULTI_ATTACK_DARK",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: "MULTI_ATTACK_DARK";
+			pokemonType: "POKEMON_TYPE_DARK";
+			power: 125;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsV0615MoveKowtowCleave = S<
 	MoveSettings<
 		"V0615_MOVE_KOWTOW_CLEAVE",
@@ -378,6 +395,7 @@ export type MoveSettingsDarkMasterfileEntry =
 	| MoveSettingsV0370MoveObstruct
 	| MoveSettingsV0400MoveDarkestLariat
 	| MoveSettingsV0407MoveAuraWheelDark
+	| MoveSettingsV0613MoveMultiAttackDark
 	| MoveSettingsV0615MoveKowtowCleave
 	| MoveSettingsVmMoveTempEvolutionMegaV0229PokemonHoundoom
 	| MoveSettingsVnBm016

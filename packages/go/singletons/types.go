@@ -1078,8 +1078,7 @@ type MainMenuChanges struct {
 }
 
 type MapDisplaySettings struct {
-	ShowEnhancedSky bool   `json:"showEnhancedSky"`
-	SkyEffectName   string `json:"skyEffectName"`
+	ShowEnhancedSky bool `json:"showEnhancedSky"`
 }
 
 type MapObjectCollisionAvoidanceSettings struct {
@@ -1163,10 +1162,7 @@ type NaturalArtDayNightFeatureSettings struct {
 	NightEndTime         string  `json:"nightEndTime"`
 }
 
-type NearbyPokemonSettings struct {
-	ObEnabled                    bool `json:"obEnabled"`
-	ObNearbyPokemonSettingsBool1 bool `json:"obNearbyPokemonSettingsBool1"`
-}
+type NearbyPokemonSettings struct{}
 
 type NeutralAvatarSettingsBustSlider struct {
 	MaxBounds float64 `json:"maxBounds"`
@@ -1598,11 +1594,7 @@ type PokemonTagSettings struct {
 	MinPlayerLevelForPokemonTagging uint64                            `json:"minPlayerLevelForPokemonTagging"`
 }
 
-type PopupControlSettings struct {
-	HideAwareOfYourSurroundingsPopup          bool `json:"hideAwareOfYourSurroundingsPopup"`
-	HideMedalEarnedPopupUnitAfterFirstPokemon bool `json:"hideMedalEarnedPopupUnitAfterFirstPokemon"`
-	HideWeatherWarningPopup                   bool `json:"hideWeatherWarningPopup"`
-}
+type PopupControlSettings struct{}
 
 type PostcardCollectionSettings struct {
 	Enabled bool `json:"enabled"`
@@ -2046,11 +2038,7 @@ type TimeBoxedSpawnEventsSettings struct {
 	TimeBoxedSpawnEvents [6]TimeBoxedSpawnEventsSettingsTimeBoxedSpawnEvents `json:"timeBoxedSpawnEvents"`
 }
 
-type TodayViewSettings struct {
-	FavoriteQuestEnabled            bool `json:"favoriteQuestEnabled"`
-	NotificationServerAuthoritative bool `json:"notificationServerAuthoritative"`
-	PinClaimableQuestEnabled        bool `json:"pinClaimableQuestEnabled"`
-}
+type TodayViewSettings struct{}
 
 type TutorialSettingsItem struct {
 	Count  uint64 `json:"count"`
@@ -2169,7 +2157,7 @@ type VnextBattleConfig struct {
 }
 
 type VsSeekerClientSettings struct {
-	AllowedVsSeekerLeagueTemplateId [2]string `json:"allowedVsSeekerLeagueTemplateId"`
+	AllowedVsSeekerLeagueTemplateId [3]string `json:"allowedVsSeekerLeagueTemplateId"`
 }
 
 type VsSeekerScheduleSettingsVsSeekerSchedules struct {
@@ -2182,6 +2170,12 @@ type VsSeekerScheduleSettingsVsSeekerSchedulesV2 struct {
 	EndTimeMs                string    `json:"endTimeMs"`
 	StartTimeMs              string    `json:"startTimeMs"`
 	VsSeekerLeagueTempalteId [2]string `json:"vsSeekerLeagueTempalteId"`
+}
+
+type VsSeekerScheduleSettingsVsSeekerSchedulesV3 struct {
+	EndTimeMs                string    `json:"endTimeMs"`
+	StartTimeMs              string    `json:"startTimeMs"`
+	VsSeekerLeagueTempalteId [4]string `json:"vsSeekerLeagueTempalteId"`
 }
 
 type VsSeekerScheduleSettingsSeasonSchedules struct {

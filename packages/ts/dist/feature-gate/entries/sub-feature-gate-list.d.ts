@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "featureGate", split "sub-feature-gate-list", 17 entries.
+// Generated from Pokémon GO masterfile — group "featureGate", split "sub-feature-gate-list", 18 entries.
 
 import type { S } from "../../_utils";
 import type { FeatureGate } from "../types";
@@ -56,6 +56,26 @@ export type FeatureGateEventTicketDatetimeRange = S<
 			subFeatureGateList: [
 				{
 					name: "ALWAYS_USE_EXPANDED_TIME_RANGE";
+					rolloutPercentage: 100;
+					status: 1;
+				},
+			];
+		}
+	>
+>;
+export type FeatureGateGarbageCollectIncremental = S<
+	FeatureGate<
+		"GARBAGE_COLLECT_INCREMENTAL_FEATURE_GATE",
+		{
+			status: 1;
+			subFeatureGateList: [
+				{
+					name: "GARBAGE_COLLECT_INCREMENTAL_TODAY_VIEW";
+					rolloutPercentage: 100;
+					status: 1;
+				},
+				{
+					name: "GARBAGE_COLLECT_INCREMENTAL_ENCOUNTER";
 					rolloutPercentage: 100;
 					status: 1;
 				},
@@ -403,6 +423,7 @@ export type FeatureGateSubFeatureGateListMasterfileEntry =
 	| FeatureGateAppraisal
 	| FeatureGateDetailRendererDuplicateModels
 	| FeatureGateEventTicketDatetimeRange
+	| FeatureGateGarbageCollectIncremental
 	| FeatureGateGymDefaultRaidLevel
 	| FeatureGateLocationCardBackgrounds
 	| FeatureGateLocationCardBackgroundsRenderer
