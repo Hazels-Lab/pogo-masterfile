@@ -235,6 +235,8 @@ const (
 	IapItemDisplayTemplateIDBundleSteelMettle20221                                     IapItemDisplayTemplateID = "bundle.steel_mettle2022.1"
 	IapItemDisplayTemplateIDBundleSteelMettle20222                                     IapItemDisplayTemplateID = "bundle.steel_mettle2022.2"
 	IapItemDisplayTemplateIDBundleSteelMettle20223                                     IapItemDisplayTemplateID = "bundle.steel_mettle2022.3"
+	IapItemDisplayTemplateIDBundleSummerSplash1                                        IapItemDisplayTemplateID = "bundle.summer_splash.1"
+	IapItemDisplayTemplateIDBundleSummerSplash2                                        IapItemDisplayTemplateID = "bundle.summer_splash.2"
 	IapItemDisplayTemplateIDBundleTakeover20221                                        IapItemDisplayTemplateID = "bundle.takeover2022.1"
 	IapItemDisplayTemplateIDBundleTakeover20222                                        IapItemDisplayTemplateID = "bundle.takeover2022.2"
 	IapItemDisplayTemplateIDBundleTakeover20223                                        IapItemDisplayTemplateID = "bundle.takeover2022.3"
@@ -259,6 +261,9 @@ const (
 	IapItemDisplayTemplateIDBundleXmasLarge1                                           IapItemDisplayTemplateID = "bundle.xmas.large.1"
 	IapItemDisplayTemplateIDBundleZoruamakegood2022                                    IapItemDisplayTemplateID = "bundle.zoruamakegood2022"
 	IapItemDisplayTemplateIDBundleZzraid1                                              IapItemDisplayTemplateID = "bundle.zzraid.1"
+	IapItemDisplayTemplateIDDecember12026DeluxeEventPassTrackUnlock                    IapItemDisplayTemplateID = "december1_2026_deluxe_event_pass_track_unlock"
+	IapItemDisplayTemplateIDDecember12026DeluxeEventPassTrackUnlockPlusPoints          IapItemDisplayTemplateID = "december1_2026_deluxe_event_pass_track_unlock_plus_points"
+	IapItemDisplayTemplateIDDecember12026DeluxeEventPassTrackUnlockRedirect            IapItemDisplayTemplateID = "december1_2026_deluxe_event_pass_track_unlock_redirect"
 	IapItemDisplayTemplateIDDiademuertos                                               IapItemDisplayTemplateID = "diademuertos"
 	IapItemDisplayTemplateIDEventPassMonth1SeasonStoreRedirect                         IapItemDisplayTemplateID = "EVENT_PASS_MONTH1_SEASON_STORE_REDIRECT"
 	IapItemDisplayTemplateIDEventPassSeptember1EventStoreRedirect                      IapItemDisplayTemplateID = "EVENT_PASS_SEPTEMBER1_EVENT_STORE_REDIRECT"
@@ -289,18 +294,15 @@ const (
 	IapItemDisplayTemplateIDMaxpotion10                                                IapItemDisplayTemplateID = "maxpotion.10"
 	IapItemDisplayTemplateIDMaxrevive3                                                 IapItemDisplayTemplateID = "maxrevive.3"
 	IapItemDisplayTemplateIDMaxrevive6                                                 IapItemDisplayTemplateID = "maxrevive.6"
+	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackRedirect                         IapItemDisplayTemplateID = "month1_deluxe_event_pass_track_redirect"
+	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlock                           IapItemDisplayTemplateID = "month1_deluxe_event_pass_track_unlock"
 	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlock                           IapItemDisplayTemplateID = "MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK"
+	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlockPlusPoints                 IapItemDisplayTemplateID = "month1_deluxe_event_pass_track_unlock_plus_points"
 	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlockPlusPoints                 IapItemDisplayTemplateID = "MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS"
-	IapItemDisplayTemplateIDMonth3DeluxeEventPassTrackRedirect                         IapItemDisplayTemplateID = "month3_deluxe_event_pass_track_redirect"
-	IapItemDisplayTemplateIDMonth3DeluxeEventPassTrackUnlock                           IapItemDisplayTemplateID = "month3_deluxe_event_pass_track_unlock"
-	IapItemDisplayTemplateIDMonth3DeluxeEventPassTrackUnlockPlusPoints                 IapItemDisplayTemplateID = "month3_deluxe_event_pass_track_unlock_plus_points"
 	IapItemDisplayTemplateIDMpReplenishRrp1                                            IapItemDisplayTemplateID = "mp_replenish_rrp.1"
 	IapItemDisplayTemplateIDMpReplenishRrp3                                            IapItemDisplayTemplateID = "mp_replenish_rrp.3"
 	IapItemDisplayTemplateIDMpReplenish1                                               IapItemDisplayTemplateID = "mp_replenish.1"
 	IapItemDisplayTemplateIDMpReplenish3                                               IapItemDisplayTemplateID = "mp_replenish.3"
-	IapItemDisplayTemplateIDNovember12026DeluxeEventPassTrackUnlock                    IapItemDisplayTemplateID = "november1_2026_deluxe_event_pass_track_unlock"
-	IapItemDisplayTemplateIDNovember12026DeluxeEventPassTrackUnlockPlusPoints          IapItemDisplayTemplateID = "november1_2026_deluxe_event_pass_track_unlock_plus_points"
-	IapItemDisplayTemplateIDNovember12026DeluxeEventPassTrackUnlockRedirect            IapItemDisplayTemplateID = "november1_2026_deluxe_event_pass_track_unlock_redirect"
 	IapItemDisplayTemplateIDOctober12026DeluxeEventPassTrackUnlock                     IapItemDisplayTemplateID = "OCTOBER1_2026_DELUXE_EVENT_PASS_TRACK_UNLOCK"
 	IapItemDisplayTemplateIDOctober12026DeluxeEventPassTrackUnlockPlusPoints           IapItemDisplayTemplateID = "OCTOBER1_2026_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS"
 	IapItemDisplayTemplateIDOctober12026DeluxeEventPassTrackUnlockRedirect             IapItemDisplayTemplateID = "OCTOBER1_2026_DELUXE_EVENT_PASS_TRACK_UNLOCK_REDIRECT"
@@ -716,6 +718,8 @@ const (
 	IapItemDisplayTemplateIDStickerMankey45                                            IapItemDisplayTemplateID = "STICKER_MANKEY_4.5"
 	IapItemDisplayTemplateIDStickerNagano063123                                        IapItemDisplayTemplateID = "STICKER_NAGANO_06_312.3"
 	IapItemDisplayTemplateIDStickerNagano063125                                        IapItemDisplayTemplateID = "STICKER_NAGANO_06_312.5"
+	IapItemDisplayTemplateIDStickerNagano083                                           IapItemDisplayTemplateID = "STICKER_NAGANO_08.3"
+	IapItemDisplayTemplateIDStickerNagano085                                           IapItemDisplayTemplateID = "STICKER_NAGANO_08.5"
 	IapItemDisplayTemplateIDStickerNagano113                                           IapItemDisplayTemplateID = "STICKER_NAGANO_11.3"
 	IapItemDisplayTemplateIDStickerNagano115                                           IapItemDisplayTemplateID = "STICKER_NAGANO_11.5"
 	IapItemDisplayTemplateIDStickerNagano153123                                        IapItemDisplayTemplateID = "STICKER_NAGANO_15_312.3"
@@ -858,6 +862,8 @@ const (
 	IapItemDisplayTemplateIDStickerRowletcd35                                          IapItemDisplayTemplateID = "STICKER_ROWLETCD_3.5"
 	IapItemDisplayTemplateIDStickerRowletcd43                                          IapItemDisplayTemplateID = "STICKER_ROWLETCD_4.3"
 	IapItemDisplayTemplateIDStickerRowletcd45                                          IapItemDisplayTemplateID = "STICKER_ROWLETCD_4.5"
+	IapItemDisplayTemplateIDStickerSecretsofthejungle53                                IapItemDisplayTemplateID = "STICKER_SECRETSOFTHEJUNGLE_5.3"
+	IapItemDisplayTemplateIDStickerSecretsofthejungle55                                IapItemDisplayTemplateID = "STICKER_SECRETSOFTHEJUNGLE_5.5"
 	IapItemDisplayTemplateIDStickerSewaddlecd13                                        IapItemDisplayTemplateID = "STICKER_SEWADDLECD_1.3"
 	IapItemDisplayTemplateIDStickerSewaddlecd15                                        IapItemDisplayTemplateID = "STICKER_SEWADDLECD_1.5"
 	IapItemDisplayTemplateIDStickerSewaddlecd23                                        IapItemDisplayTemplateID = "STICKER_SEWADDLECD_2.3"
@@ -1064,6 +1070,10 @@ const (
 	IapItemDisplayTemplateIDStickerWinter202455                                        IapItemDisplayTemplateID = "STICKER_WINTER_2024_5.5"
 	IapItemDisplayTemplateIDStickerWinter202463                                        IapItemDisplayTemplateID = "STICKER_WINTER_2024_6.3"
 	IapItemDisplayTemplateIDStickerWinter202465                                        IapItemDisplayTemplateID = "STICKER_WINTER_2024_6.5"
+	IapItemDisplayTemplateIDStickerWinter202613                                        IapItemDisplayTemplateID = "STICKER_WINTER_2026_1.3"
+	IapItemDisplayTemplateIDStickerWinter202615                                        IapItemDisplayTemplateID = "STICKER_WINTER_2026_1.5"
+	IapItemDisplayTemplateIDStickerWinter202623                                        IapItemDisplayTemplateID = "STICKER_WINTER_2026_2.3"
+	IapItemDisplayTemplateIDStickerWinter202625                                        IapItemDisplayTemplateID = "STICKER_WINTER_2026_2.5"
 	IapItemDisplayTemplateIDStickerWinterAmaura3                                       IapItemDisplayTemplateID = "STICKER_WINTER_AMAURA.3"
 	IapItemDisplayTemplateIDStickerWinterAmaura5                                       IapItemDisplayTemplateID = "STICKER_WINTER_AMAURA.5"
 	IapItemDisplayTemplateIDStickerWinterDarumaka3                                     IapItemDisplayTemplateID = "STICKER_WINTER_DARUMAKA.3"
@@ -1337,6 +1347,8 @@ var IapItemDisplayTemplateIDValues = [...]IapItemDisplayTemplateID{
 	IapItemDisplayTemplateIDBundleSteelMettle20221,
 	IapItemDisplayTemplateIDBundleSteelMettle20222,
 	IapItemDisplayTemplateIDBundleSteelMettle20223,
+	IapItemDisplayTemplateIDBundleSummerSplash1,
+	IapItemDisplayTemplateIDBundleSummerSplash2,
 	IapItemDisplayTemplateIDBundleTakeover20221,
 	IapItemDisplayTemplateIDBundleTakeover20222,
 	IapItemDisplayTemplateIDBundleTakeover20223,
@@ -1361,6 +1373,9 @@ var IapItemDisplayTemplateIDValues = [...]IapItemDisplayTemplateID{
 	IapItemDisplayTemplateIDBundleXmasLarge1,
 	IapItemDisplayTemplateIDBundleZoruamakegood2022,
 	IapItemDisplayTemplateIDBundleZzraid1,
+	IapItemDisplayTemplateIDDecember12026DeluxeEventPassTrackUnlock,
+	IapItemDisplayTemplateIDDecember12026DeluxeEventPassTrackUnlockPlusPoints,
+	IapItemDisplayTemplateIDDecember12026DeluxeEventPassTrackUnlockRedirect,
 	IapItemDisplayTemplateIDDiademuertos,
 	IapItemDisplayTemplateIDEventPassMonth1SeasonStoreRedirect,
 	IapItemDisplayTemplateIDEventPassSeptember1EventStoreRedirect,
@@ -1391,18 +1406,15 @@ var IapItemDisplayTemplateIDValues = [...]IapItemDisplayTemplateID{
 	IapItemDisplayTemplateIDMaxpotion10,
 	IapItemDisplayTemplateIDMaxrevive3,
 	IapItemDisplayTemplateIDMaxrevive6,
+	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackRedirect,
+	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlock,
 	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlock,
 	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlockPlusPoints,
-	IapItemDisplayTemplateIDMonth3DeluxeEventPassTrackRedirect,
-	IapItemDisplayTemplateIDMonth3DeluxeEventPassTrackUnlock,
-	IapItemDisplayTemplateIDMonth3DeluxeEventPassTrackUnlockPlusPoints,
+	IapItemDisplayTemplateIDMonth1DeluxeEventPassTrackUnlockPlusPoints,
 	IapItemDisplayTemplateIDMpReplenishRrp1,
 	IapItemDisplayTemplateIDMpReplenishRrp3,
 	IapItemDisplayTemplateIDMpReplenish1,
 	IapItemDisplayTemplateIDMpReplenish3,
-	IapItemDisplayTemplateIDNovember12026DeluxeEventPassTrackUnlock,
-	IapItemDisplayTemplateIDNovember12026DeluxeEventPassTrackUnlockPlusPoints,
-	IapItemDisplayTemplateIDNovember12026DeluxeEventPassTrackUnlockRedirect,
 	IapItemDisplayTemplateIDOctober12026DeluxeEventPassTrackUnlock,
 	IapItemDisplayTemplateIDOctober12026DeluxeEventPassTrackUnlockPlusPoints,
 	IapItemDisplayTemplateIDOctober12026DeluxeEventPassTrackUnlockRedirect,
@@ -1818,6 +1830,8 @@ var IapItemDisplayTemplateIDValues = [...]IapItemDisplayTemplateID{
 	IapItemDisplayTemplateIDStickerMankey45,
 	IapItemDisplayTemplateIDStickerNagano063123,
 	IapItemDisplayTemplateIDStickerNagano063125,
+	IapItemDisplayTemplateIDStickerNagano083,
+	IapItemDisplayTemplateIDStickerNagano085,
 	IapItemDisplayTemplateIDStickerNagano113,
 	IapItemDisplayTemplateIDStickerNagano115,
 	IapItemDisplayTemplateIDStickerNagano153123,
@@ -1960,6 +1974,8 @@ var IapItemDisplayTemplateIDValues = [...]IapItemDisplayTemplateID{
 	IapItemDisplayTemplateIDStickerRowletcd35,
 	IapItemDisplayTemplateIDStickerRowletcd43,
 	IapItemDisplayTemplateIDStickerRowletcd45,
+	IapItemDisplayTemplateIDStickerSecretsofthejungle53,
+	IapItemDisplayTemplateIDStickerSecretsofthejungle55,
 	IapItemDisplayTemplateIDStickerSewaddlecd13,
 	IapItemDisplayTemplateIDStickerSewaddlecd15,
 	IapItemDisplayTemplateIDStickerSewaddlecd23,
@@ -2166,6 +2182,10 @@ var IapItemDisplayTemplateIDValues = [...]IapItemDisplayTemplateID{
 	IapItemDisplayTemplateIDStickerWinter202455,
 	IapItemDisplayTemplateIDStickerWinter202463,
 	IapItemDisplayTemplateIDStickerWinter202465,
+	IapItemDisplayTemplateIDStickerWinter202613,
+	IapItemDisplayTemplateIDStickerWinter202615,
+	IapItemDisplayTemplateIDStickerWinter202623,
+	IapItemDisplayTemplateIDStickerWinter202625,
 	IapItemDisplayTemplateIDStickerWinterAmaura3,
 	IapItemDisplayTemplateIDStickerWinterAmaura5,
 	IapItemDisplayTemplateIDStickerWinterDarumaka3,

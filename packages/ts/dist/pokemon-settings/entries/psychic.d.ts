@@ -725,7 +725,7 @@ export type PokemonSettingsV0079PokemonSlowpokeGalarian = S<
 			buddyOffsetMale: [13.6, 0, -35.6];
 			buddyPortraitOffset: [0, 0, 0];
 			buddyScale: 19;
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAward: 75;
 			camera: {
 				cylinderHeightM: 1.25;
 				cylinderRadiusM: 0.75;
