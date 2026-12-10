@@ -58,24 +58,6 @@ pub struct AvailablePokemonV2 {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct PokemonV2 {
-    pub pokemon_display: PokemonDisplay,
-    pub pokemon_id: String,
-    pub shiny_probability: f64,
-}
-
-#[derive(Debug, Clone, Serialize, Deserialize)]
-#[serde(rename_all = "camelCase")]
-pub struct AvailablePokemonV3 {
-    pub attack_iv_override: AttackIvOverride,
-    pub defense_iv_override: AttackIvOverride,
-    pub pokemon: PokemonV2,
-    pub stamina_iv_override: AttackIvOverride,
-    pub unlocked_at_rank: u64,
-}
-
-#[derive(Debug, Clone, Serialize, Deserialize)]
-#[serde(rename_all = "camelCase")]
 pub struct GuaranteedLimitedPokemonRewardV2 {
     pub identifier: String,
     pub per_competitive_combat_season_max_count: u64,
@@ -84,10 +66,28 @@ pub struct GuaranteedLimitedPokemonRewardV2 {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct AvailablePokemonV4 {
+pub struct AvailablePokemonV3 {
     pub attack_iv_override: AttackIvOverride,
     pub defense_iv_override: AttackIvOverride,
     pub guaranteed_limited_pokemon_reward: GuaranteedLimitedPokemonRewardV2,
+    pub stamina_iv_override: AttackIvOverride,
+    pub unlocked_at_rank: u64,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct PokemonV2 {
+    pub pokemon_display: PokemonDisplay,
+    pub pokemon_id: String,
+    pub shiny_probability: f64,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct AvailablePokemonV4 {
+    pub attack_iv_override: AttackIvOverride,
+    pub defense_iv_override: AttackIvOverride,
+    pub pokemon: PokemonV2,
     pub stamina_iv_override: AttackIvOverride,
     pub unlocked_at_rank: u64,
 }

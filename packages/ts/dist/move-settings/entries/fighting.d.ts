@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "fighting", 26 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "fighting", 27 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -451,6 +451,23 @@ export type MoveSettingsV0489MoveSecretSword = S<
 		}
 	>
 >;
+export type MoveSettingsV0598MoveMultiAttackFighting = S<
+	MoveSettings<
+		"V0598_MOVE_MULTI_ATTACK_FIGHTING",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: "MULTI_ATTACK_FIGHTING";
+			pokemonType: "POKEMON_TYPE_FIGHTING";
+			power: 125;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsVmMoveTempEvolutionMegaV0870PokemonFalinks = S<
 	MoveSettings<
 		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0870_POKEMON_FALINKS",
@@ -555,6 +572,7 @@ export type MoveSettingsFightingMasterfileEntry =
 	| MoveSettingsV0462MoveForcePalmFast
 	| MoveSettingsV0471MoveUpperHand
 	| MoveSettingsV0489MoveSecretSword
+	| MoveSettingsV0598MoveMultiAttackFighting
 	| MoveSettingsVmMoveTempEvolutionMegaV0870PokemonFalinks
 	| MoveSettingsVmMoveTempEvolutionMegaXV0150PokemonMewtwo
 	| MoveSettingsVnBm005

@@ -221,6 +221,14 @@ pub enum PokemonExtendedSettingsTemplateId {
     ExtendedV0025PokemonPikachuGotour2026C,
     #[serde(rename = "EXTENDED_V0025_POKEMON_PIKACHU_GOTOUR_2026_C_02")]
     ExtendedV0025PokemonPikachuGotour2026C02,
+    #[serde(rename = "EXTENDED_V0025_POKEMON_PIKACHU_GOTOUR_2027_A")]
+    ExtendedV0025PokemonPikachuGotour2027A,
+    #[serde(rename = "EXTENDED_V0025_POKEMON_PIKACHU_GOTOUR_2027_A_02")]
+    ExtendedV0025PokemonPikachuGotour2027A02,
+    #[serde(rename = "EXTENDED_V0025_POKEMON_PIKACHU_GOTOUR_2027_B")]
+    ExtendedV0025PokemonPikachuGotour2027B,
+    #[serde(rename = "EXTENDED_V0025_POKEMON_PIKACHU_GOTOUR_2027_B_02")]
+    ExtendedV0025PokemonPikachuGotour2027B02,
     #[serde(rename = "EXTENDED_V0025_POKEMON_PIKACHU_HALLOWEEN_2026")]
     ExtendedV0025PokemonPikachuHalloween2026,
     #[serde(rename = "EXTENDED_V0025_POKEMON_PIKACHU_HORIZONS")]
@@ -697,6 +705,8 @@ pub enum PokemonExtendedSettingsTemplateId {
     ExtendedV0114PokemonTangela,
     #[serde(rename = "EXTENDED_V0114_POKEMON_TANGELA_NORMAL")]
     ExtendedV0114PokemonTangelaNormal,
+    #[serde(rename = "EXTENDED_V0114_POKEMON_TANGELA_WINTER_2026_01")]
+    ExtendedV0114PokemonTangelaWinter202601,
     #[serde(rename = "EXTENDED_V0115_POKEMON_KANGASKHAN")]
     ExtendedV0115PokemonKangaskhan,
     #[serde(rename = "EXTENDED_V0115_POKEMON_KANGASKHAN_NORMAL")]
@@ -1055,6 +1065,8 @@ pub enum PokemonExtendedSettingsTemplateId {
     ExtendedV0194PokemonWooperNormal,
     #[serde(rename = "EXTENDED_V0194_POKEMON_WOOPER_PALDEA")]
     ExtendedV0194PokemonWooperPaldea,
+    #[serde(rename = "EXTENDED_V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01")]
+    ExtendedV0194PokemonWooperPaldeaWinter202601,
     #[serde(rename = "EXTENDED_V0195_POKEMON_QUAGSIRE")]
     ExtendedV0195PokemonQuagsire,
     #[serde(rename = "EXTENDED_V0195_POKEMON_QUAGSIRE_NORMAL")]
@@ -2295,6 +2307,8 @@ pub enum PokemonExtendedSettingsTemplateId {
     ExtendedV0465PokemonTangrowth,
     #[serde(rename = "EXTENDED_V0465_POKEMON_TANGROWTH_NORMAL")]
     ExtendedV0465PokemonTangrowthNormal,
+    #[serde(rename = "EXTENDED_V0465_POKEMON_TANGROWTH_WINTER_2026_01")]
+    ExtendedV0465PokemonTangrowthWinter202601,
     #[serde(rename = "EXTENDED_V0466_POKEMON_ELECTIVIRE")]
     ExtendedV0466PokemonElectivire,
     #[serde(rename = "EXTENDED_V0466_POKEMON_ELECTIVIRE_NORMAL")]
@@ -4801,6 +4815,8 @@ pub enum PokemonExtendedSettingsTemplateId {
     ExtendedV0980PokemonClodsire,
     #[serde(rename = "EXTENDED_V0980_POKEMON_CLODSIRE_NORMAL")]
     ExtendedV0980PokemonClodsireNormal,
+    #[serde(rename = "EXTENDED_V0980_POKEMON_CLODSIRE_WINTER_2026_01")]
+    ExtendedV0980PokemonClodsireWinter202601,
     #[serde(rename = "EXTENDED_V0981_POKEMON_FARIGIRAF")]
     ExtendedV0981PokemonFarigiraf,
     #[serde(rename = "EXTENDED_V0981_POKEMON_FARIGIRAF_NORMAL")]
