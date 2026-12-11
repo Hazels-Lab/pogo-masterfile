@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "featureGate", split "misc", 141 entries.
+// Generated from Pokémon GO masterfile — group "featureGate", split "misc", 160 entries.
 
 import type { S } from "../../_utils";
 import type { FeatureGate } from "../types";
@@ -27,6 +27,14 @@ export type FeatureGateAcForegroundCatchPoiFocus = S<
 		}
 	>
 >;
+export type FeatureGateAcForegroundHiddenIconFeatureGateCr = S<
+	FeatureGate<
+		"AC_FOREGROUND_HIDDEN_ICON_FEATURE_GATE_CR",
+		{
+			status: 1;
+		}
+	>
+>;
 export type FeatureGateAcLoBreadChecks = S<
 	FeatureGate<
 		"AC_LO_BREAD_CHECKS_FEATURE_GATE",
@@ -38,6 +46,14 @@ export type FeatureGateAcLoBreadChecks = S<
 export type FeatureGateAcLoSocChecks = S<
 	FeatureGate<
 		"AC_LO_SOC_CHECKS_FEATURE_GATE",
+		{
+			status: 1;
+		}
+	>
+>;
+export type FeatureGateAddressablesAssetLifetimeFix = S<
+	FeatureGate<
+		"ADDRESSABLES_ASSET_LIFETIME_FIX_FEATURE_GATE",
 		{
 			status: 1;
 		}
@@ -56,6 +72,14 @@ export type FeatureGateAdventureEffectsInLobby = S<
 		"ADVENTURE_EFFECTS_IN_LOBBY_FEATURE_GATE",
 		{
 			status: 482931;
+		}
+	>
+>;
+export type FeatureGateAlwaysUpdateCpLimiterCacheFeatureGateCr = S<
+	FeatureGate<
+		"ALWAYS_UPDATE_CP_LIMITER_CACHE_FEATURE_GATE_CR",
+		{
+			status: 1;
 		}
 	>
 >;
@@ -155,19 +179,19 @@ export type FeatureGateBulkHealQuestProgressAggregationFeatureGateSr = S<
 		}
 	>
 >;
-export type FeatureGateCombatAcceptedTurnSwapSuppressionFeatureGateCr = S<
+export type FeatureGateCatchLocationPrivacyDisplayFeatureGateCr = S<
 	FeatureGate<
-		"COMBAT_ACCEPTED_TURN_SWAP_SUPPRESSION_FEATURE_GATE_CR",
+		"CATCH_LOCATION_PRIVACY_DISPLAY_FEATURE_GATE_CR",
 		{
 			status: 1;
 		}
 	>
 >;
-export type FeatureGateCombatSuppressFastMovePredictionsOnSwap = S<
+export type FeatureGateCombatAcceptedTurnSwapSuppressionFeatureGateCr = S<
 	FeatureGate<
-		"COMBAT_SUPPRESS_FAST_MOVE_PREDICTIONS_ON_SWAP_FEATURE_GATE",
+		"COMBAT_ACCEPTED_TURN_SWAP_SUPPRESSION_FEATURE_GATE_CR",
 		{
-			status: 2;
+			status: 1;
 		}
 	>
 >;
@@ -227,6 +251,14 @@ export type FeatureGateCombatVnextReactToShieldActionResponseFeatureGateCr = S<
 		}
 	>
 >;
+export type FeatureGateCombatVnextRecoverSamePokemonAfterPredictedKoFeatureGateCr = S<
+	FeatureGate<
+		"COMBAT_VNEXT_RECOVER_SAME_POKEMON_AFTER_PREDICTED_KO_FEATURE_GATE_CR",
+		{
+			status: 1;
+		}
+	>
+>;
 export type FeatureGateCombatVnextShowMiniorIbfcToasts = S<
 	FeatureGate<
 		"COMBAT_VNEXT_SHOW_MINIOR_IBFC_TOASTS_FEATURE_GATE",
@@ -267,14 +299,6 @@ export type FeatureGateCombatVnextUseSynchronizedFormForCameraScale = S<
 		}
 	>
 >;
-export type FeatureGateCombineCompassAndWeather = S<
-	FeatureGate<
-		"COMBINE_COMPASS_AND_WEATHER_FEATURE_GATE",
-		{
-			status: 2059828614;
-		}
-	>
->;
 export type FeatureGateCompassSortingOrderFix = S<
 	FeatureGate<
 		"COMPASS_SORTING_ORDER_FIX_FEATURE_GATE",
@@ -307,6 +331,14 @@ export type FeatureGateDailyEncounterGenerationContext = S<
 		}
 	>
 >;
+export type FeatureGateDeleteLegacyBattleLogsFeatureGateCr = S<
+	FeatureGate<
+		"DELETE_LEGACY_BATTLE_LOGS_FEATURE_GATE_CR",
+		{
+			status: 1;
+		}
+	>
+>;
 export type FeatureGateDeprecateVerifyEligibility = S<
 	FeatureGate<
 		"DEPRECATE_VERIFY_ELIGIBILITY_FEATURE_GATE",
@@ -315,9 +347,25 @@ export type FeatureGateDeprecateVerifyEligibility = S<
 		}
 	>
 >;
+export type FeatureGateDerivedCullingMaskFeatureGateCr = S<
+	FeatureGate<
+		"DERIVED_CULLING_MASK_FEATURE_GATE_CR",
+		{
+			status: 1;
+		}
+	>
+>;
 export type FeatureGateDisableLegacyNearbyPokemon = S<
 	FeatureGate<
 		"DISABLE_LEGACY_NEARBY_POKEMON_FEATURE_GATE",
+		{
+			status: 1;
+		}
+	>
+>;
+export type FeatureGateDisabledCamReuseDepthTexture = S<
+	FeatureGate<
+		"DISABLED_CAM_REUSE_DEPTH_TEXTURE_FEATURE_GATE",
 		{
 			status: 1;
 		}
@@ -403,6 +451,14 @@ export type FeatureGateEventPassEncounterLoadTransitionFeatureGateCr = S<
 		}
 	>
 >;
+export type FeatureGateEventPassEncounterRetentionFeatureGateSr = S<
+	FeatureGate<
+		"EVENT_PASS_ENCOUNTER_RETENTION_FEATURE_GATE_SR",
+		{
+			status: 1;
+		}
+	>
+>;
 export type FeatureGateEventPassMissingTierProtectionFeatureGateSr = S<
 	FeatureGate<
 		"EVENT_PASS_MISSING_TIER_PROTECTION_FEATURE_GATE_SR",
@@ -459,6 +515,14 @@ export type FeatureGateGetGmtAnalysisForPlayer = S<
 		}
 	>
 >;
+export type FeatureGateGiftRecipientEventBadgeOwnershipFeatureGateSr = S<
+	FeatureGate<
+		"GIFT_RECIPIENT_EVENT_BADGE_OWNERSHIP_FEATURE_GATE_SR",
+		{
+			status: 1;
+		}
+	>
+>;
 export type FeatureGateGlobalChallengeBonusesModalShownFeatureGateCr = S<
 	FeatureGate<
 		"GLOBAL_CHALLENGE_BONUSES_MODAL_SHOWN_FEATURE_GATE_CR",
@@ -502,6 +566,14 @@ export type FeatureGateGymSpriteFix = S<
 export type FeatureGateHideUiInMiniorIbfc = S<
 	FeatureGate<
 		"HIDE_UI_IN_MINIOR_IBFC_FEATURE_GATE",
+		{
+			status: 1;
+		}
+	>
+>;
+export type FeatureGateI18nThrottleRemoteLoadsFeatureGateCr = S<
+	FeatureGate<
+		"I18N_THROTTLE_REMOTE_LOADS_FEATURE_GATE_CR",
 		{
 			status: 1;
 		}
@@ -715,6 +787,14 @@ export type FeatureGatePairedDeviceHelp = S<
 		}
 	>
 >;
+export type FeatureGatePersistedInventorySnapshot = S<
+	FeatureGate<
+		"PERSISTED_INVENTORY_SNAPSHOT",
+		{
+			status: 1;
+		}
+	>
+>;
 export type FeatureGatePhoneBoothLateSpawnFeatureGateCr = S<
 	FeatureGate<
 		"PHONE_BOOTH_LATE_SPAWN_FEATURE_GATE_CR",
@@ -726,6 +806,14 @@ export type FeatureGatePhoneBoothLateSpawnFeatureGateCr = S<
 export type FeatureGatePhotobombTimePortalFutureFeatureGateSr = S<
 	FeatureGate<
 		"PHOTOBOMB_TIME_PORTAL_FUTURE_FEATURE_GATE_SR",
+		{
+			status: 1;
+		}
+	>
+>;
+export type FeatureGatePhotobombTimeTravelFeatureGateSr = S<
+	FeatureGate<
+		"PHOTOBOMB_TIME_TRAVEL_FEATURE_GATE_SR",
 		{
 			status: 1;
 		}
@@ -779,6 +867,14 @@ export type FeatureGatePokedexScrollingFix = S<
 		}
 	>
 >;
+export type FeatureGatePokemonInventoryLongHoldDuplicateFavoriteFeatureGateCr = S<
+	FeatureGate<
+		"POKEMON_INVENTORY_LONG_HOLD_DUPLICATE_FAVORITE_FEATURE_GATE_CR",
+		{
+			status: 1;
+		}
+	>
+>;
 export type FeatureGatePokemonNameChip = S<
 	FeatureGate<
 		"POKEMON_NAME_CHIP_FEATURE_GATE",
@@ -787,11 +883,11 @@ export type FeatureGatePokemonNameChip = S<
 		}
 	>
 >;
-export type FeatureGatePokemonSpawnAvoidanceRework = S<
+export type FeatureGateProfileBackgroundStateOnOpenFeatureGateCr = S<
 	FeatureGate<
-		"POKEMON_SPAWN_AVOIDANCE_REWORK_FEATURE_GATE",
+		"PROFILE_BACKGROUND_STATE_ON_OPEN_FEATURE_GATE_CR",
 		{
-			status: 67485911;
+			status: 1;
 		}
 	>
 >;
@@ -851,6 +947,14 @@ export type FeatureGateRegisterDevice = S<
 		}
 	>
 >;
+export type FeatureGateRemoteRaidInviteNoPassFixFeatureGateCr = S<
+	FeatureGate<
+		"REMOTE_RAID_INVITE_NO_PASS_FIX_FEATURE_GATE_CR",
+		{
+			status: 1;
+		}
+	>
+>;
 export type FeatureGateRemoteTradeImprovements = S<
 	FeatureGate<
 		"REMOTE_TRADE_IMPROVEMENTS_FEATURE_GATE",
@@ -867,9 +971,33 @@ export type FeatureGateRemoteTradeSpeedGiftFix = S<
 		}
 	>
 >;
+export type FeatureGateRemoveUnusedRocketHideoutDecorationsFeatureGateCr = S<
+	FeatureGate<
+		"REMOVE_UNUSED_ROCKET_HIDEOUT_DECORATIONS_FEATURE_GATE_CR",
+		{
+			status: 1;
+		}
+	>
+>;
 export type FeatureGateReplaySbVfxFeatureGateCr = S<
 	FeatureGate<
 		"REPLAY_SB_VFX_FEATURE_GATE_CR",
+		{
+			status: 1;
+		}
+	>
+>;
+export type FeatureGateRouteDetailsRestoreGroundDiscFeatureGateCr = S<
+	FeatureGate<
+		"ROUTE_DETAILS_RESTORE_GROUND_DISC_FEATURE_GATE_CR",
+		{
+			status: 1;
+		}
+	>
+>;
+export type FeatureGateRouteTimeTravelFeatureGateSr = S<
+	FeatureGate<
+		"ROUTE_TIME_TRAVEL_FEATURE_GATE_SR",
 		{
 			status: 1;
 		}
@@ -907,6 +1035,22 @@ export type FeatureGateSavePlayerSnapshotImmediateReason = S<
 		}
 	>
 >;
+export type FeatureGateSavedPartyOwnLeagueFeatureGateCr = S<
+	FeatureGate<
+		"SAVED_PARTY_OWN_LEAGUE_FEATURE_GATE_CR",
+		{
+			status: 1;
+		}
+	>
+>;
+export type FeatureGateSchedulerCallbackAllocations = S<
+	FeatureGate<
+		"SCHEDULER_CALLBACK_ALLOCATIONS_FEATURE_GATE",
+		{
+			status: 1;
+		}
+	>
+>;
 export type FeatureGateSeafGetMapObjectsRateLimiter = S<
 	FeatureGate<
 		"SEAF_GET_MAP_OBJECTS_RATE_LIMITER_FEATURE_GATE",
@@ -939,19 +1083,19 @@ export type FeatureGateSoftSfidaWidgetBackgroundColor = S<
 		}
 	>
 >;
-export type FeatureGateStampRallyMiniGameAnimationLockFix = S<
+export type FeatureGateSpecialBackgroundRenderTextureFeatureGateCr = S<
 	FeatureGate<
-		"STAMP_RALLY_MINI_GAME_ANIMATION_LOCK_FIX_FEATURE_GATE",
+		"SPECIAL_BACKGROUND_RENDER_TEXTURE_FEATURE_GATE_CR",
 		{
 			status: 1;
 		}
 	>
 >;
-export type FeatureGateStampRallyTimeTravelClient = S<
+export type FeatureGateStampRallyMiniGameAnimationLockFix = S<
 	FeatureGate<
-		"STAMP_RALLY_TIME_TRAVEL_CLIENT_FEATURE_GATE",
+		"STAMP_RALLY_MINI_GAME_ANIMATION_LOCK_FIX_FEATURE_GATE",
 		{
-			status: 293813;
+			status: 1;
 		}
 	>
 >;
@@ -1051,6 +1195,14 @@ export type FeatureGateUseAccurateModelScaleFeatureGateCr = S<
 		}
 	>
 >;
+export type FeatureGateUseCurrentCpForDownscalingFeatureGateSr = S<
+	FeatureGate<
+		"USE_CURRENT_CP_FOR_DOWNSCALING_FEATURE_GATE_SR",
+		{
+			status: 1;
+		}
+	>
+>;
 export type FeatureGateUseHalfLevelsForCpLimiter = S<
 	FeatureGate<
 		"USE_HALF_LEVELS_FOR_CP_LIMITER_FEATURE_GATE",
@@ -1136,10 +1288,13 @@ export type FeatureGateMiscMasterfileEntry =
 	| FeatureGateAcForegroundCatchEncounter
 	| FeatureGateAcForegroundCatchMapFocus
 	| FeatureGateAcForegroundCatchPoiFocus
+	| FeatureGateAcForegroundHiddenIconFeatureGateCr
 	| FeatureGateAcLoBreadChecks
 	| FeatureGateAcLoSocChecks
+	| FeatureGateAddressablesAssetLifetimeFix
 	| FeatureGateAdminGmNiaOpsOnlyFilterAms
 	| FeatureGateAdventureEffectsInLobby
+	| FeatureGateAlwaysUpdateCpLimiterCacheFeatureGateCr
 	| FeatureGateAms
 	| FeatureGateAmsFrontend
 	| FeatureGateAvatarGlowingArticlesOptimization
@@ -1152,8 +1307,8 @@ export type FeatureGateMiscMasterfileEntry =
 	| FeatureGateBuddyScreenRendererSlotFeatureGateCr
 	| FeatureGateBuddySwapPlayerSnapshot
 	| FeatureGateBulkHealQuestProgressAggregationFeatureGateSr
+	| FeatureGateCatchLocationPrivacyDisplayFeatureGateCr
 	| FeatureGateCombatAcceptedTurnSwapSuppressionFeatureGateCr
-	| FeatureGateCombatSuppressFastMovePredictionsOnSwap
 	| FeatureGateCombatVnextAllowLateSimultaneousIbfcFeatureGateCr
 	| FeatureGateCombatVnextClearInputBufferOnFaintsFeatureGateCr
 	| FeatureGateCombatVnextFixFlashingCmButtonsFeatureGateCr
@@ -1161,18 +1316,21 @@ export type FeatureGateMiscMasterfileEntry =
 	| FeatureGateCombatVnextPlayMissedFm
 	| FeatureGateCombatVnextPreserveAddressableDirtMaterialBugFix
 	| FeatureGateCombatVnextReactToShieldActionResponseFeatureGateCr
+	| FeatureGateCombatVnextRecoverSamePokemonAfterPredictedKoFeatureGateCr
 	| FeatureGateCombatVnextShowMiniorIbfcToasts
 	| FeatureGateCombatVnextStatChangeBatching
 	| FeatureGateCombatVnextSuppressFmAtCmScreenPointFixFeatureGateCr
 	| FeatureGateCombatVnextTriggerSimultaneousIbfcOnLateCinematicFeatureGateCr
 	| FeatureGateCombatVnextUseSynchronizedFormForCameraScale
-	| FeatureGateCombineCompassAndWeather
 	| FeatureGateCompassSortingOrderFix
 	| FeatureGateConditionStringFeatureGateCr
 	| FeatureGateCutsceneDismissWaitsForPlayedStateFeatureGateCr
 	| FeatureGateDailyEncounterGenerationContext
+	| FeatureGateDeleteLegacyBattleLogsFeatureGateCr
 	| FeatureGateDeprecateVerifyEligibility
+	| FeatureGateDerivedCullingMaskFeatureGateCr
 	| FeatureGateDisableLegacyNearbyPokemon
+	| FeatureGateDisabledCamReuseDepthTexture
 	| FeatureGateDismissPokedexOnAdventureEffect
 	| FeatureGateDmaxGachaSystemRemoval
 	| FeatureGateDynamicRewardArrowPaddingFeatureGateCr
@@ -1183,6 +1341,7 @@ export type FeatureGateMiscMasterfileEntry =
 	| FeatureGateEventPassBonusQuestNoCollapseFeatureGateCr
 	| FeatureGateEventPassBushFeatureGateCr
 	| FeatureGateEventPassEncounterLoadTransitionFeatureGateCr
+	| FeatureGateEventPassEncounterRetentionFeatureGateSr
 	| FeatureGateEventPassMissingTierProtectionFeatureGateSr
 	| FeatureGateEventPassWidgetForceRebuildOptimization
 	| FeatureGateExpireMinuteStringFeatureGateCr
@@ -1190,12 +1349,14 @@ export type FeatureGateMiscMasterfileEntry =
 	| FeatureGateFortStableDataDiffing
 	| FeatureGateFriendshipLevelPageRefresh
 	| FeatureGateGetGmtAnalysisForPlayer
+	| FeatureGateGiftRecipientEventBadgeOwnershipFeatureGateSr
 	| FeatureGateGlobalChallengeBonusesModalShownFeatureGateCr
 	| FeatureGateGmoWildPokemonS2Location
 	| FeatureGateGmoWildPokemonS2LocationServer
 	| FeatureGateGrantCheckInBadgeWithoutRewards
 	| FeatureGateGymSpriteFix
 	| FeatureGateHideUiInMiniorIbfc
+	| FeatureGateI18nThrottleRemoteLoadsFeatureGateCr
 	| FeatureGateImmersiveCatchSummary
 	| FeatureGateImpersonationStatSyncFeatureGateSr
 	| FeatureGateItemUseSortContext
@@ -1222,16 +1383,19 @@ export type FeatureGateMiscMasterfileEntry =
 	| FeatureGateNeutralAvatarShopItemForceRebuildOptimization
 	| FeatureGateNpcGiftAutoClaim
 	| FeatureGatePairedDeviceHelp
+	| FeatureGatePersistedInventorySnapshot
 	| FeatureGatePhoneBoothLateSpawnFeatureGateCr
 	| FeatureGatePhotobombTimePortalFutureFeatureGateSr
+	| FeatureGatePhotobombTimeTravelFeatureGateSr
 	| FeatureGatePlayPokemonPoolReuseFeatureGateCr
 	| FeatureGatePlayerEncounterRandomizationSalt
 	| FeatureGatePlayerProfileScaleFeatureGateCr
 	| FeatureGatePokedexDefenderGymFix
 	| FeatureGatePokedexRegionMaterialMemoryLeakFixFeatureGateCr
 	| FeatureGatePokedexScrollingFix
+	| FeatureGatePokemonInventoryLongHoldDuplicateFavoriteFeatureGateCr
 	| FeatureGatePokemonNameChip
-	| FeatureGatePokemonSpawnAvoidanceRework
+	| FeatureGateProfileBackgroundStateOnOpenFeatureGateCr
 	| FeatureGateProfileFtueRewardsBannerRecheck
 	| FeatureGateQuestProgressAggregationFeatureGateSr
 	| FeatureGateQuestTotalDaysCatchResultFix
@@ -1239,19 +1403,25 @@ export type FeatureGateMiscMasterfileEntry =
 	| FeatureGateRaidcoinMaterialMemoryLeakFixFeatureGateCr
 	| FeatureGateReapplyMaterialStateDelegateCacheFeatureGateCr
 	| FeatureGateRegisterDevice
+	| FeatureGateRemoteRaidInviteNoPassFixFeatureGateCr
 	| FeatureGateRemoteTradeImprovements
 	| FeatureGateRemoteTradeSpeedGiftFix
+	| FeatureGateRemoveUnusedRocketHideoutDecorationsFeatureGateCr
 	| FeatureGateReplaySbVfxFeatureGateCr
+	| FeatureGateRouteDetailsRestoreGroundDiscFeatureGateCr
+	| FeatureGateRouteTimeTravelFeatureGateSr
 	| FeatureGateRouteTravelQuestProgressAggregationFeatureGateSr
 	| FeatureGateRunCellUpdatesBackgroundThreadProcessing
 	| FeatureGateSanitizeAdventureEffectServerOnlyFields
 	| FeatureGateSavePlayerSnapshotImmediateReason
+	| FeatureGateSavedPartyOwnLeagueFeatureGateCr
+	| FeatureGateSchedulerCallbackAllocations
 	| FeatureGateSeafGetMapObjectsRateLimiter
 	| FeatureGateSkipZeroLevelBadgesFeatureGateSr
 	| FeatureGateSoftSfidaPastDayRecapFeatureGateCr
 	| FeatureGateSoftSfidaWidgetBackgroundColor
+	| FeatureGateSpecialBackgroundRenderTextureFeatureGateCr
 	| FeatureGateStampRallyMiniGameAnimationLockFix
-	| FeatureGateStampRallyTimeTravelClient
 	| FeatureGateStampRallyTimeTravelServer
 	| FeatureGateTgrNoLocationExitFeatureGateCr
 	| FeatureGateThemeConfigCacheFeatureGateCr
@@ -1264,6 +1434,7 @@ export type FeatureGateMiscMasterfileEntry =
 	| FeatureGateUncostumedOverrideFeatureGateCr
 	| FeatureGateUnifiedSku
 	| FeatureGateUseAccurateModelScaleFeatureGateCr
+	| FeatureGateUseCurrentCpForDownscalingFeatureGateSr
 	| FeatureGateUseHalfLevelsForCpLimiter
 	| FeatureGateUseReworkedPvpNameplateFeatureGateCr
 	| FeatureGateVnextCameraControllerCacheFormFeatureGateCr

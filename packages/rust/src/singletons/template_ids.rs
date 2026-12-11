@@ -223,6 +223,8 @@ pub enum SingletonsTemplateId {
     PtcOauthSettings,
     #[serde(rename = "QUEST_DIALOGUE_INBOX_SETTINGS")]
     QuestDialogueInboxSettings,
+    #[serde(rename = "QUEST_SHARED_SETTINGS")]
+    QuestSharedSettings,
     #[serde(rename = "RAID_CLIENT_SETTINGS")]
     RaidClientSettings,
     #[serde(rename = "RAID_ENTRY_COST_SETTINGS")]
