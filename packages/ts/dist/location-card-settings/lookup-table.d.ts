@@ -79,6 +79,7 @@ import type {
 	LocationCardSettings2026FcSeoul,
 	LocationCardSettings2026GowaMexicocity,
 	LocationCardSettings2026GowaSendai,
+	LocationCardSettings2026JpBlue,
 	LocationCardSettings2026JpGreen,
 	LocationCardSettings2026JpRed,
 	LocationCardSettings2026LondonNo001,
@@ -362,6 +363,7 @@ export interface LocationCardSettingsLookup {
 	LC_2026_FC_SEOUL: LocationCardSettings2026FcSeoul;
 	LC_2026_GOWA_MEXICOCITY: LocationCardSettings2026GowaMexicocity;
 	LC_2026_GOWA_SENDAI: LocationCardSettings2026GowaSendai;
+	LC_2026_JP_BLUE: LocationCardSettings2026JpBlue;
 	LC_2026_JP_GREEN: LocationCardSettings2026JpGreen;
 	LC_2026_JP_RED: LocationCardSettings2026JpRed;
 	LC_2026_LONDON_NO_001: LocationCardSettings2026LondonNo001;

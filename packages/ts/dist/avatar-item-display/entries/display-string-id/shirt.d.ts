@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "avatarItemDisplay", split "display-string-id/shirt", 469 entries.
+// Generated from Pokémon GO masterfile — group "avatarItemDisplay", split "display-string-id/shirt", 471 entries.
 
 import type { S } from "../../../_utils";
 import type { AvatarItemDisplay } from "../../types";
@@ -2937,6 +2937,15 @@ export type AvatarItemDisplayNShirtStevenfirst0 = S<
 		}
 	>
 >;
+export type AvatarItemDisplayNShirtStunfiskcardigan = S<
+	AvatarItemDisplay<
+		"N_DISPLAY_n_shirt_stunfiskcardigan",
+		{
+			displayStringId: "avatar_shirt_stunfiskcardigan";
+			iconAddress: "n_shirt_stunfiskcardigan_icon";
+		}
+	>
+>;
 export type AvatarItemDisplayNShirtSukajanblastoise0 = S<
 	AvatarItemDisplay<
 		"N_DISPLAY_n_shirt_sukajanblastoise_0",
@@ -3783,6 +3792,15 @@ export type AvatarItemDisplayNShirtUglysweatersudowoodo0 = S<
 		}
 	>
 >;
+export type AvatarItemDisplayNShirtUglysweatertangrowth = S<
+	AvatarItemDisplay<
+		"N_DISPLAY_n_shirt_uglysweatertangrowth",
+		{
+			displayStringId: "avatar_shirt_uglysweatertangrowth";
+			iconAddress: "n_shirt_uglysweatertangrowth_icon";
+		}
+	>
+>;
 export type AvatarItemDisplayNShirtUltraA0 = S<
 	AvatarItemDisplay<
 		"N_DISPLAY_n_shirt_ultra_a_0",
@@ -4552,6 +4570,7 @@ export type AvatarItemDisplayDisplayStringIdShirtMasterfileEntry =
 	| AvatarItemDisplayNShirtSsB0
 	| AvatarItemDisplayNShirtSteven0
 	| AvatarItemDisplayNShirtStevenfirst0
+	| AvatarItemDisplayNShirtStunfiskcardigan
 	| AvatarItemDisplayNShirtSukajanblastoise0
 	| AvatarItemDisplayNShirtSukajancharizard0
 	| AvatarItemDisplayNShirtSukajanhouou0
@@ -4646,6 +4665,7 @@ export type AvatarItemDisplayDisplayStringIdShirtMasterfileEntry =
 	| AvatarItemDisplayNShirtTurtleneck303
 	| AvatarItemDisplayNShirtTurtwigonesie0
 	| AvatarItemDisplayNShirtUglysweatersudowoodo0
+	| AvatarItemDisplayNShirtUglysweatertangrowth
 	| AvatarItemDisplayNShirtUltraA0
 	| AvatarItemDisplayNShirtUltraB0
 	| AvatarItemDisplayNShirtUltrareconsquad0
