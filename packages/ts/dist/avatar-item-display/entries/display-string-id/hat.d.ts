@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "avatarItemDisplay", split "display-string-id/hat", 227 entries.
+// Generated from Pokémon GO masterfile — group "avatarItemDisplay", split "display-string-id/hat", 228 entries.
 
 import type { S } from "../../../_utils";
 import type { AvatarItemDisplay } from "../../types";
@@ -171,6 +171,15 @@ export type AvatarItemDisplayNHatClay0 = S<
 		{
 			displayStringId: "n_hat_clay_0_display_name";
 			iconAddress: "n_hat_clay_0_icon";
+		}
+	>
+>;
+export type AvatarItemDisplayNHatClodsiresanta = S<
+	AvatarItemDisplay<
+		"N_DISPLAY_n_hat_clodsiresanta",
+		{
+			displayStringId: "avatar_hat_clodsiresanta";
+			iconAddress: "n_hat_clodsiresanta_icon";
 		}
 	>
 >;
@@ -2067,6 +2076,7 @@ export type AvatarItemDisplayDisplayStringIdHatMasterfileEntry =
 	| AvatarItemDisplayNHatCasket0
 	| AvatarItemDisplayNHatCetoddlehat0
 	| AvatarItemDisplayNHatClay0
+	| AvatarItemDisplayNHatClodsiresanta
 	| AvatarItemDisplayNHatCofagrigusitems0
 	| AvatarItemDisplayNHatCommunityambassador0
 	| AvatarItemDisplayNHatCosmog0

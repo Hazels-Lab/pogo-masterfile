@@ -221,6 +221,14 @@ pub enum PokemonSettingsTemplateId {
     V0025PokemonPikachuGotour2026C,
     #[serde(rename = "V0025_POKEMON_PIKACHU_GOTOUR_2026_C_02")]
     V0025PokemonPikachuGotour2026C02,
+    #[serde(rename = "V0025_POKEMON_PIKACHU_GOTOUR_2027_A")]
+    V0025PokemonPikachuGotour2027A,
+    #[serde(rename = "V0025_POKEMON_PIKACHU_GOTOUR_2027_A_02")]
+    V0025PokemonPikachuGotour2027A02,
+    #[serde(rename = "V0025_POKEMON_PIKACHU_GOTOUR_2027_B")]
+    V0025PokemonPikachuGotour2027B,
+    #[serde(rename = "V0025_POKEMON_PIKACHU_GOTOUR_2027_B_02")]
+    V0025PokemonPikachuGotour2027B02,
     #[serde(rename = "V0025_POKEMON_PIKACHU_HALLOWEEN_2026")]
     V0025PokemonPikachuHalloween2026,
     #[serde(rename = "V0025_POKEMON_PIKACHU_HORIZONS")]
@@ -697,6 +705,8 @@ pub enum PokemonSettingsTemplateId {
     V0114PokemonTangela,
     #[serde(rename = "V0114_POKEMON_TANGELA_NORMAL")]
     V0114PokemonTangelaNormal,
+    #[serde(rename = "V0114_POKEMON_TANGELA_WINTER_2026_01")]
+    V0114PokemonTangelaWinter202601,
     #[serde(rename = "V0115_POKEMON_KANGASKHAN")]
     V0115PokemonKangaskhan,
     #[serde(rename = "V0115_POKEMON_KANGASKHAN_NORMAL")]
@@ -1055,6 +1065,8 @@ pub enum PokemonSettingsTemplateId {
     V0194PokemonWooperNormal,
     #[serde(rename = "V0194_POKEMON_WOOPER_PALDEA")]
     V0194PokemonWooperPaldea,
+    #[serde(rename = "V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01")]
+    V0194PokemonWooperPaldeaWinter202601,
     #[serde(rename = "V0195_POKEMON_QUAGSIRE")]
     V0195PokemonQuagsire,
     #[serde(rename = "V0195_POKEMON_QUAGSIRE_NORMAL")]
@@ -2295,6 +2307,8 @@ pub enum PokemonSettingsTemplateId {
     V0465PokemonTangrowth,
     #[serde(rename = "V0465_POKEMON_TANGROWTH_NORMAL")]
     V0465PokemonTangrowthNormal,
+    #[serde(rename = "V0465_POKEMON_TANGROWTH_WINTER_2026_01")]
+    V0465PokemonTangrowthWinter202601,
     #[serde(rename = "V0466_POKEMON_ELECTIVIRE")]
     V0466PokemonElectivire,
     #[serde(rename = "V0466_POKEMON_ELECTIVIRE_NORMAL")]
@@ -4811,6 +4825,8 @@ pub enum PokemonSettingsTemplateId {
     V0980PokemonClodsire,
     #[serde(rename = "V0980_POKEMON_CLODSIRE_NORMAL")]
     V0980PokemonClodsireNormal,
+    #[serde(rename = "V0980_POKEMON_CLODSIRE_WINTER_2026_01")]
+    V0980PokemonClodsireWinter202601,
     #[serde(rename = "V0981_POKEMON_FARIGIRAF")]
     V0981PokemonFarigiraf,
     #[serde(rename = "V0981_POKEMON_FARIGIRAF_NORMAL")]

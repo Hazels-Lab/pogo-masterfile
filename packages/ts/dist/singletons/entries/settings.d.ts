@@ -301,7 +301,7 @@ export interface BreadBattleClientSettings {
 			maxPlayersPerBreadDoughLobby: 100;
 			maxPlayersPerBreadLobby: 4;
 			maxPlayersToPrepareBreadDoughLobby: 98;
-			maxRemoteBreadBattlePassesAllowed: 20;
+			maxRemoteBreadBattlePassesAllowed: 10;
 			maxRemotePlayersPerBreadDoughLobby: 100;
 			maxRemotePlayersPerBreadLobby: 4;
 			minPlayersToPrepareBreadLobby: 1;
@@ -3672,7 +3672,6 @@ export interface MapDisplaySettings {
 		templateId: "MAP_DISPLAY_SETTINGS";
 		mapDisplaySettings: {
 			showEnhancedSky: true;
-			skyEffectName: "EventSkyFX_S8";
 		};
 	};
 }
@@ -3858,10 +3857,7 @@ export interface NearbyPokemonSettings {
 	templateId: "NEARBY_POKEMON_SETTINGS";
 	data: {
 		templateId: "NEARBY_POKEMON_SETTINGS";
-		nearbyPokemonSettings: {
-			obEnabled: true;
-			obNearbyPokemonSettingsBool1: true;
-		};
+		nearbyPokemonSettings: object;
 	};
 }
 
@@ -4747,7 +4743,7 @@ export interface PokemonHomeSettings {
 		pokemonHomeSettings: {
 			energySkuId: "hometransport.1";
 			playerMinLevel: 1;
-			transporterEnergyGainPerHour: 60;
+			transporterEnergyGainPerHour: 420;
 			transporterMaxEnergy: 10000;
 		};
 	};
@@ -4802,11 +4798,7 @@ export interface PopupControlSettings {
 	templateId: "POPUP_CONTROL_SETTINGS";
 	data: {
 		templateId: "POPUP_CONTROL_SETTINGS";
-		popupControlSettings: {
-			hideAwareOfYourSurroundingsPopup: true;
-			hideMedalEarnedPopupUnitAfterFirstPokemon: true;
-			hideWeatherWarningPopup: true;
-		};
+		popupControlSettings: object;
 	};
 }
 
@@ -4913,6 +4905,13 @@ export interface QuestDialogueInboxSettings {
 				},
 			];
 		};
+	};
+}
+
+export interface QuestSharedSettings {
+	templateId: "QUEST_SHARED_SETTINGS";
+	data: {
+		templateId: "QUEST_SHARED_SETTINGS";
 	};
 }
 
@@ -5127,7 +5126,7 @@ export interface RaidSettings {
 			maxRemotePlayersPerLobby: 10;
 			maxRemoteRaidPasses: 3;
 			minPlayersToBoot: 2;
-			obRaidClientSettingsNumber1: 1;
+			obRaidClientSettingsNumber1: 2;
 			obRaidClientSettingsNumber29: 1;
 			pokemonMusicOverrides: [
 				{
@@ -5851,7 +5850,7 @@ export interface SquashSettings {
 	data: {
 		templateId: "REMOTE_RAID_LIMIT_SETTINGS";
 		squashSettings: {
-			dailySquashLimit: 20;
+			dailySquashLimit: 10;
 			enabled: true;
 		};
 	};
@@ -6205,11 +6204,7 @@ export interface TodayViewSettings {
 	templateId: "TODAY_VIEW_SETTINGS_V2";
 	data: {
 		templateId: "TODAY_VIEW_SETTINGS_V2";
-		todayViewSettings: {
-			favoriteQuestEnabled: true;
-			notificationServerAuthoritative: true;
-			pinClaimableQuestEnabled: true;
-		};
+		todayViewSettings: object;
 	};
 }
 
@@ -6324,7 +6319,7 @@ export interface VsSeekerClientSettings {
 	data: {
 		templateId: "VS_SEEKER_CLIENT_SETTINGS";
 		vsSeekerClientSettings: {
-			allowedVsSeekerLeagueTemplateId: ["COMBAT_LEAGUE_VS_SEEKER_MASTER", "COMBAT_LEAGUE_VS_SEEKER_GREAT_CATCH_S24_MEGAS"];
+			allowedVsSeekerLeagueTemplateId: ["COMBAT_LEAGUE_VS_SEEKER_GREAT_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_MOUNTAIN_GREAT"];
 		};
 	};
 }
@@ -6339,77 +6334,87 @@ export interface VsSeekerScheduleSettings {
 			enableTodayView: true;
 			seasonSchedules: [
 				{
-					blogUrl: "https://pokemongo.com/news/go-battle-league-twilight-trails";
-					descriptionKey: "24";
-					seasonTitle: "24";
+					blogUrl: "https://pokemongo.com/news/go-battle-league-daydream-destinations";
+					descriptionKey: "25";
+					seasonTitle: "25";
 					vsSeekerSchedules: [
 						{
-							endTimeMs: "1789502400000";
-							startTimeMs: "1788897600000";
+							endTimeMs: "1796763600000";
+							startTimeMs: "1796158800000";
 							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_GREAT_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_ULTRA_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_MASTER_MEGAS"];
 						},
 						{
-							endTimeMs: "1790107200000";
-							startTimeMs: "1789502400000";
-							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_GREAT", "COMBAT_LEAGUE_VS_SEEKER_ULTRA_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_WILLPOWER"];
+							endTimeMs: "1797368400000";
+							startTimeMs: "1796763600000";
+							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_GREAT_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_MOUNTAIN_GREAT"];
 						},
 						{
-							endTimeMs: "1790712000000";
-							startTimeMs: "1790107200000";
-							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_ULTRA", "COMBAT_LEAGUE_VS_SEEKER_MASTER_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_GREAT_RETRO"];
+							endTimeMs: "1797973200000";
+							startTimeMs: "1797368400000";
+							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_ULTRA_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY"];
 						},
 						{
-							endTimeMs: "1791316800000";
-							startTimeMs: "1790712000000";
-							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_MASTER", "COMBAT_LEAGUE_VS_SEEKER_COLOR_GREAT_MEGAS"];
+							endTimeMs: "1798578000000";
+							startTimeMs: "1797973200000";
+							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_MASTER_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY"];
 						},
 						{
-							endTimeMs: "1791921600000";
-							startTimeMs: "1791316800000";
+							endTimeMs: "1799182800000";
+							startTimeMs: "1798578000000";
 							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_GREAT_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_ULTRA_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_MASTER_MEGAS"];
 						},
 						{
-							endTimeMs: "1792526400000";
-							startTimeMs: "1791921600000";
-							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_GREAT", "COMBAT_LEAGUE_VS_SEEKER_ULTRA_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_GREAT_LITTLE"];
+							endTimeMs: "1799787600000";
+							startTimeMs: "1799182800000";
+							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_GREAT_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_GREAT_FIGHTING"];
 						},
 						{
-							endTimeMs: "1793131200000";
-							startTimeMs: "1792526400000";
-							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_ULTRA", "COMBAT_LEAGUE_VS_SEEKER_MASTER_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_GREAT_FANTASY"];
+							endTimeMs: "1800392400000";
+							startTimeMs: "1799787600000";
+							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_ULTRA_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_GREAT_JUNGLE"];
 						},
 						{
-							endTimeMs: "1793739600000";
-							startTimeMs: "1793131200000";
-							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_MASTER", "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN_MEGAS"];
+							endTimeMs: "1800997200000";
+							startTimeMs: "1800392400000";
+							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_MASTER_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_MASTER"];
 						},
 						{
-							endTimeMs: "1794344400000";
-							startTimeMs: "1793739600000";
+							endTimeMs: "1801602000000";
+							startTimeMs: "1800997200000";
 							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_GREAT_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_ULTRA_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_MASTER_MEGAS"];
 						},
 						{
-							endTimeMs: "1794949200000";
-							startTimeMs: "1794344400000";
+							endTimeMs: "1802206800000";
+							startTimeMs: "1801602000000";
+							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_GREAT_MEGAS", "COMBAT_LEAGUE_VS_SEEKER_MASTER"];
+						},
+						{
+							endTimeMs: "1802811600000";
+							startTimeMs: "1802206800000";
 							vsSeekerLeagueTempalteId: [
-								"COMBAT_LEAGUE_VS_SEEKER_GREAT",
 								"COMBAT_LEAGUE_VS_SEEKER_ULTRA_MEGAS",
-								"COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIP_SERIES",
+								"COMBAT_LEAGUE_VS_SEEKER_GREAT_LOVE",
+								"COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIP_SERIES_EUIC",
 							];
 						},
 						{
-							endTimeMs: "1795554000000";
-							startTimeMs: "1794949200000";
+							endTimeMs: "1803416400000";
+							startTimeMs: "1802811600000";
 							vsSeekerLeagueTempalteId: [
-								"COMBAT_LEAGUE_VS_SEEKER_ULTRA",
 								"COMBAT_LEAGUE_VS_SEEKER_MASTER_MEGAS",
-								"COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIP_SERIES",
+								"COMBAT_LEAGUE_VS_SEEKER_GREAT_CATCH_S25_MEGAS",
+								"COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIP_SERIES_EUIC",
 							];
 						},
 						{
-							endTimeMs: "1796158800000";
-							startTimeMs: "1795554000000";
-							vsSeekerLeagueTempalteId: ["COMBAT_LEAGUE_VS_SEEKER_MASTER", "COMBAT_LEAGUE_VS_SEEKER_GREAT_CATCH_S24_MEGAS"];
+							endTimeMs: "1804021200000";
+							startTimeMs: "1803416400000";
+							vsSeekerLeagueTempalteId: [
+								"COMBAT_LEAGUE_VS_SEEKER_GREAT_MEGAS",
+								"COMBAT_LEAGUE_VS_SEEKER_ULTRA_MEGAS",
+								"COMBAT_LEAGUE_VS_SEEKER_MASTER_MEGAS",
+								"COMBAT_LEAGUE_VS_SEEKER_GREAT_CATCH_S25_MEGAS",
+							];
 						},
 					];
 				},
@@ -6642,6 +6647,7 @@ export type SingletonsSettingsMasterfileEntry =
 	| PrimalEvoSettings
 	| PtcOauthSettings
 	| QuestDialogueInboxSettings
+	| QuestSharedSettings
 	| RaidEntryCostSettings
 	| RaidLobbyCounterSettings
 	| RaidSettings

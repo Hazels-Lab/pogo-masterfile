@@ -195,8 +195,8 @@ pub enum MasterfileEntry {
     MoveSequenceSettings(move_sequence_settings::MoveSequenceSettingsEntry),
     LocationCardSettings(location_card_settings::LocationCardSettingsEntry),
     SettingsOverrideRule(settings_override_rule::SettingsOverrideRuleEntry),
-    ItemSettings(item_settings::ItemSettingsEntry),
     FeatureGate(feature_gate::FeatureGateEntry),
+    ItemSettings(item_settings::ItemSettingsEntry),
     MegaEvoLevelSettings(mega_evo_level_settings::MegaEvoLevelSettingsEntry),
     CombatLeague(combat_league::CombatLeagueEntry),
     InvasionNpcDisplaySettings(invasion_npc_display_settings::InvasionNpcDisplaySettingsEntry),
@@ -233,10 +233,10 @@ pub enum MasterfileEntry {
     QuickInviteSettings(quick_invite_settings::QuickInviteSettingsEntry),
     TappableSettings(tappable_settings::TappableSettingsEntry),
     BuddyLevelSettings(buddy_level_settings::BuddyLevelSettingsEntry),
-    RollBack(roll_back::RollBackEntry),
     CodeGateProto(code_gate_proto::CodeGateProtoEntry),
     FortPowerUpLevelSettings(fort_power_up_level_settings::FortPowerUpLevelSettingsEntry),
     PokemonHomeEnergyCosts(pokemon_home_energy_costs::PokemonHomeEnergyCostsEntry),
+    RollBack(roll_back::RollBackEntry),
     CombatNpcPersonality(combat_npc_personality::CombatNpcPersonalityEntry),
     LanguageSettings(language_settings::LanguageSettingsEntry),
     QuestSettings(quest_settings::QuestSettingsEntry),
@@ -357,6 +357,7 @@ pub enum MasterfileEntry {
     PrimalEvoSettings(singletons::PrimalEvoSettingsEntry),
     PtcOauthSettings(singletons::PtcOauthSettingsEntry),
     QuestDialogueInboxSettings(singletons::QuestDialogueInboxSettingsEntry),
+    QuestSharedSettings(singletons::QuestSharedSettingsEntry),
     RaidEntryCostSettings(singletons::RaidEntryCostSettingsEntry),
     RaidLobbyCounterSettings(singletons::RaidLobbyCounterSettingsEntry),
     RaidSettings(singletons::RaidSettingsEntry),
@@ -450,8 +451,8 @@ impl<'de> Deserialize<'de> for MasterfileEntry {
                 "settingsOverrideRule" => {
                     serde_json::from_value(value).map(Self::SettingsOverrideRule)
                 }
-                "itemSettings" => serde_json::from_value(value).map(Self::ItemSettings),
                 "featureGate" => serde_json::from_value(value).map(Self::FeatureGate),
+                "itemSettings" => serde_json::from_value(value).map(Self::ItemSettings),
                 "megaEvoLevelSettings" => {
                     serde_json::from_value(value).map(Self::MegaEvoLevelSettings)
                 }
@@ -522,7 +523,6 @@ impl<'de> Deserialize<'de> for MasterfileEntry {
                 }
                 "tappableSettings" => serde_json::from_value(value).map(Self::TappableSettings),
                 "buddyLevelSettings" => serde_json::from_value(value).map(Self::BuddyLevelSettings),
-                "rollBack" => serde_json::from_value(value).map(Self::RollBack),
                 "codeGateProto" => serde_json::from_value(value).map(Self::CodeGateProto),
                 "fortPowerUpLevelSettings" => {
                     serde_json::from_value(value).map(Self::FortPowerUpLevelSettings)
@@ -530,6 +530,7 @@ impl<'de> Deserialize<'de> for MasterfileEntry {
                 "pokemonHomeEnergyCosts" => {
                     serde_json::from_value(value).map(Self::PokemonHomeEnergyCosts)
                 }
+                "rollBack" => serde_json::from_value(value).map(Self::RollBack),
                 "combatNpcPersonality" => {
                     serde_json::from_value(value).map(Self::CombatNpcPersonality)
                 }
@@ -897,6 +898,9 @@ impl<'de> Deserialize<'de> for MasterfileEntry {
             match template_id.as_deref() {
                 Some("LOCATION_CARD_FEATURE_SETTINGS") => {
                     serde_json::from_value(value).map(Self::LocationCardFeatureSettings)
+                }
+                Some("QUEST_SHARED_SETTINGS") => {
+                    serde_json::from_value(value).map(Self::QuestSharedSettings)
                 }
                 Some(other) => Err(serde_json::Error::custom(format!(
                     "unknown stub templateId: {}",

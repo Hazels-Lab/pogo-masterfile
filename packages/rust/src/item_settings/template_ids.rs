@@ -179,6 +179,10 @@ pub enum ItemSettingsTemplateId {
     ItemEventTicketS25202601,
     #[serde(rename = "ITEM_EVENT_TICKET_S25_2026_02")]
     ItemEventTicketS25202602,
+    #[serde(rename = "ITEM_EVENT_TICKET_S25_2026_03")]
+    ItemEventTicketS25202603,
+    #[serde(rename = "ITEM_EVENT_TICKET_S25_2026_04")]
+    ItemEventTicketS25202604,
     #[serde(rename = "ITEM_EVENT_TICKET_S25_2026_16")]
     ItemEventTicketS25202616,
     #[serde(rename = "ITEM_EVERGREEN_TICKET")]
@@ -249,6 +253,40 @@ pub enum ItemSettingsTemplateId {
     ItemMaxPotion,
     #[serde(rename = "ITEM_MAX_REVIVE")]
     ItemMaxRevive,
+    #[serde(rename = "ITEM_MEMORY_SHARD_BUG")]
+    ItemMemoryShardBug,
+    #[serde(rename = "ITEM_MEMORY_SHARD_DARK")]
+    ItemMemoryShardDark,
+    #[serde(rename = "ITEM_MEMORY_SHARD_DRAGON")]
+    ItemMemoryShardDragon,
+    #[serde(rename = "ITEM_MEMORY_SHARD_ELECTRIC")]
+    ItemMemoryShardElectric,
+    #[serde(rename = "ITEM_MEMORY_SHARD_FAIRY")]
+    ItemMemoryShardFairy,
+    #[serde(rename = "ITEM_MEMORY_SHARD_FIGHTING")]
+    ItemMemoryShardFighting,
+    #[serde(rename = "ITEM_MEMORY_SHARD_FIRE")]
+    ItemMemoryShardFire,
+    #[serde(rename = "ITEM_MEMORY_SHARD_FLYING")]
+    ItemMemoryShardFlying,
+    #[serde(rename = "ITEM_MEMORY_SHARD_GHOST")]
+    ItemMemoryShardGhost,
+    #[serde(rename = "ITEM_MEMORY_SHARD_GRASS")]
+    ItemMemoryShardGrass,
+    #[serde(rename = "ITEM_MEMORY_SHARD_GROUND")]
+    ItemMemoryShardGround,
+    #[serde(rename = "ITEM_MEMORY_SHARD_ICE")]
+    ItemMemoryShardIce,
+    #[serde(rename = "ITEM_MEMORY_SHARD_POISON")]
+    ItemMemoryShardPoison,
+    #[serde(rename = "ITEM_MEMORY_SHARD_PSYCHIC")]
+    ItemMemoryShardPsychic,
+    #[serde(rename = "ITEM_MEMORY_SHARD_ROCK")]
+    ItemMemoryShardRock,
+    #[serde(rename = "ITEM_MEMORY_SHARD_STEEL")]
+    ItemMemoryShardSteel,
+    #[serde(rename = "ITEM_MEMORY_SHARD_WATER")]
+    ItemMemoryShardWater,
     #[serde(rename = "ITEM_METAL_COAT")]
     ItemMetalCoat,
     #[serde(rename = "ITEM_MOVE_REROLL_ELITE_FAST_ATTACK")]
