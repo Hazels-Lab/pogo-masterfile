@@ -108,6 +108,10 @@ import type {
 	PokemonSettingsV0025PokemonPikachuGotour2026B02,
 	PokemonSettingsV0025PokemonPikachuGotour2026C,
 	PokemonSettingsV0025PokemonPikachuGotour2026C02,
+	PokemonSettingsV0025PokemonPikachuGotour2027A,
+	PokemonSettingsV0025PokemonPikachuGotour2027A02,
+	PokemonSettingsV0025PokemonPikachuGotour2027B,
+	PokemonSettingsV0025PokemonPikachuGotour2027B02,
 	PokemonSettingsV0025PokemonPikachuHalloween2026,
 	PokemonSettingsV0025PokemonPikachuHorizons,
 	PokemonSettingsV0025PokemonPikachuJeju,
@@ -346,6 +350,7 @@ import type {
 	PokemonSettingsV0113PokemonChanseyNormal,
 	PokemonSettingsV0114PokemonTangela,
 	PokemonSettingsV0114PokemonTangelaNormal,
+	PokemonSettingsV0114PokemonTangelaWinter202601,
 	PokemonSettingsV0115PokemonKangaskhan,
 	PokemonSettingsV0115PokemonKangaskhanNormal,
 	PokemonSettingsV0116PokemonHorsea,
@@ -525,6 +530,7 @@ import type {
 	PokemonSettingsV0194PokemonWooper,
 	PokemonSettingsV0194PokemonWooperNormal,
 	PokemonSettingsV0194PokemonWooperPaldea,
+	PokemonSettingsV0194PokemonWooperPaldeaWinter202601,
 	PokemonSettingsV0195PokemonQuagsire,
 	PokemonSettingsV0195PokemonQuagsireNormal,
 	PokemonSettingsV0196PokemonEspeon,
@@ -1145,6 +1151,7 @@ import type {
 	PokemonSettingsV0464PokemonRhyperiorNormal,
 	PokemonSettingsV0465PokemonTangrowth,
 	PokemonSettingsV0465PokemonTangrowthNormal,
+	PokemonSettingsV0465PokemonTangrowthWinter202601,
 	PokemonSettingsV0466PokemonElectivire,
 	PokemonSettingsV0466PokemonElectivireNormal,
 	PokemonSettingsV0467PokemonMagmortar,
@@ -2403,6 +2410,7 @@ import type {
 	PokemonSettingsV0979PokemonAnnihilapeNormal,
 	PokemonSettingsV0980PokemonClodsire,
 	PokemonSettingsV0980PokemonClodsireNormal,
+	PokemonSettingsV0980PokemonClodsireWinter202601,
 	PokemonSettingsV0981PokemonFarigiraf,
 	PokemonSettingsV0981PokemonFarigirafNormal,
 	PokemonSettingsV0982PokemonDudunsparce,
@@ -2607,6 +2615,10 @@ export interface PokemonSettingsLookup {
 	V0025_POKEMON_PIKACHU_GOTOUR_2026_B_02: PokemonSettingsV0025PokemonPikachuGotour2026B02;
 	V0025_POKEMON_PIKACHU_GOTOUR_2026_C: PokemonSettingsV0025PokemonPikachuGotour2026C;
 	V0025_POKEMON_PIKACHU_GOTOUR_2026_C_02: PokemonSettingsV0025PokemonPikachuGotour2026C02;
+	V0025_POKEMON_PIKACHU_GOTOUR_2027_A: PokemonSettingsV0025PokemonPikachuGotour2027A;
+	V0025_POKEMON_PIKACHU_GOTOUR_2027_A_02: PokemonSettingsV0025PokemonPikachuGotour2027A02;
+	V0025_POKEMON_PIKACHU_GOTOUR_2027_B: PokemonSettingsV0025PokemonPikachuGotour2027B;
+	V0025_POKEMON_PIKACHU_GOTOUR_2027_B_02: PokemonSettingsV0025PokemonPikachuGotour2027B02;
 	V0025_POKEMON_PIKACHU_HALLOWEEN_2026: PokemonSettingsV0025PokemonPikachuHalloween2026;
 	V0025_POKEMON_PIKACHU_HORIZONS: PokemonSettingsV0025PokemonPikachuHorizons;
 	V0025_POKEMON_PIKACHU_JEJU: PokemonSettingsV0025PokemonPikachuJeju;
@@ -2845,6 +2857,7 @@ export interface PokemonSettingsLookup {
 	V0113_POKEMON_CHANSEY_NORMAL: PokemonSettingsV0113PokemonChanseyNormal;
 	V0114_POKEMON_TANGELA: PokemonSettingsV0114PokemonTangela;
 	V0114_POKEMON_TANGELA_NORMAL: PokemonSettingsV0114PokemonTangelaNormal;
+	V0114_POKEMON_TANGELA_WINTER_2026_01: PokemonSettingsV0114PokemonTangelaWinter202601;
 	V0115_POKEMON_KANGASKHAN: PokemonSettingsV0115PokemonKangaskhan;
 	V0115_POKEMON_KANGASKHAN_NORMAL: PokemonSettingsV0115PokemonKangaskhanNormal;
 	V0116_POKEMON_HORSEA: PokemonSettingsV0116PokemonHorsea;
@@ -3024,6 +3037,7 @@ export interface PokemonSettingsLookup {
 	V0194_POKEMON_WOOPER: PokemonSettingsV0194PokemonWooper;
 	V0194_POKEMON_WOOPER_NORMAL: PokemonSettingsV0194PokemonWooperNormal;
 	V0194_POKEMON_WOOPER_PALDEA: PokemonSettingsV0194PokemonWooperPaldea;
+	V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01: PokemonSettingsV0194PokemonWooperPaldeaWinter202601;
 	V0195_POKEMON_QUAGSIRE: PokemonSettingsV0195PokemonQuagsire;
 	V0195_POKEMON_QUAGSIRE_NORMAL: PokemonSettingsV0195PokemonQuagsireNormal;
 	V0196_POKEMON_ESPEON: PokemonSettingsV0196PokemonEspeon;
@@ -3644,6 +3658,7 @@ export interface PokemonSettingsLookup {
 	V0464_POKEMON_RHYPERIOR_NORMAL: PokemonSettingsV0464PokemonRhyperiorNormal;
 	V0465_POKEMON_TANGROWTH: PokemonSettingsV0465PokemonTangrowth;
 	V0465_POKEMON_TANGROWTH_NORMAL: PokemonSettingsV0465PokemonTangrowthNormal;
+	V0465_POKEMON_TANGROWTH_WINTER_2026_01: PokemonSettingsV0465PokemonTangrowthWinter202601;
 	V0466_POKEMON_ELECTIVIRE: PokemonSettingsV0466PokemonElectivire;
 	V0466_POKEMON_ELECTIVIRE_NORMAL: PokemonSettingsV0466PokemonElectivireNormal;
 	V0467_POKEMON_MAGMORTAR: PokemonSettingsV0467PokemonMagmortar;
@@ -4902,6 +4917,7 @@ export interface PokemonSettingsLookup {
 	V0979_POKEMON_ANNIHILAPE_NORMAL: PokemonSettingsV0979PokemonAnnihilapeNormal;
 	V0980_POKEMON_CLODSIRE: PokemonSettingsV0980PokemonClodsire;
 	V0980_POKEMON_CLODSIRE_NORMAL: PokemonSettingsV0980PokemonClodsireNormal;
+	V0980_POKEMON_CLODSIRE_WINTER_2026_01: PokemonSettingsV0980PokemonClodsireWinter202601;
 	V0981_POKEMON_FARIGIRAF: PokemonSettingsV0981PokemonFarigiraf;
 	V0981_POKEMON_FARIGIRAF_NORMAL: PokemonSettingsV0981PokemonFarigirafNormal;
 	V0982_POKEMON_DUDUNSPARCE: PokemonSettingsV0982PokemonDudunsparce;

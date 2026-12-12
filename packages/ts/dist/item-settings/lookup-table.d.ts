@@ -87,6 +87,8 @@ import type {
 	ItemSettingsItemEventTicketS23202612ToGift,
 	ItemSettingsItemEventTicketS25202601,
 	ItemSettingsItemEventTicketS25202602,
+	ItemSettingsItemEventTicketS25202603,
+	ItemSettingsItemEventTicketS25202604,
 	ItemSettingsItemEventTicketS25202616,
 	ItemSettingsItemEvergreenTicket,
 	ItemSettingsItemEvergreenTicketToGift,
@@ -122,6 +124,23 @@ import type {
 	ItemSettingsItemMaxBoost,
 	ItemSettingsItemMaxPotion,
 	ItemSettingsItemMaxRevive,
+	ItemSettingsItemMemoryShardBug,
+	ItemSettingsItemMemoryShardDark,
+	ItemSettingsItemMemoryShardDragon,
+	ItemSettingsItemMemoryShardElectric,
+	ItemSettingsItemMemoryShardFairy,
+	ItemSettingsItemMemoryShardFighting,
+	ItemSettingsItemMemoryShardFire,
+	ItemSettingsItemMemoryShardFlying,
+	ItemSettingsItemMemoryShardGhost,
+	ItemSettingsItemMemoryShardGrass,
+	ItemSettingsItemMemoryShardGround,
+	ItemSettingsItemMemoryShardIce,
+	ItemSettingsItemMemoryShardPoison,
+	ItemSettingsItemMemoryShardPsychic,
+	ItemSettingsItemMemoryShardRock,
+	ItemSettingsItemMemoryShardSteel,
+	ItemSettingsItemMemoryShardWater,
 	ItemSettingsItemMetalCoat,
 	ItemSettingsItemMoveRerollEliteFastAttack,
 	ItemSettingsItemMoveRerollEliteSpecialAttack,
@@ -270,6 +289,8 @@ export interface ItemSettingsLookup {
 	ITEM_EVENT_TICKET_S24_SEP_26_CATCH: ItemSettingsItemEventTicketS24Sep26Catch;
 	ITEM_EVENT_TICKET_S25_2026_01: ItemSettingsItemEventTicketS25202601;
 	ITEM_EVENT_TICKET_S25_2026_02: ItemSettingsItemEventTicketS25202602;
+	ITEM_EVENT_TICKET_S25_2026_03: ItemSettingsItemEventTicketS25202603;
+	ITEM_EVENT_TICKET_S25_2026_04: ItemSettingsItemEventTicketS25202604;
 	ITEM_EVENT_TICKET_S25_2026_16: ItemSettingsItemEventTicketS25202616;
 	ITEM_EVERGREEN_TICKET: ItemSettingsItemEvergreenTicket;
 	ITEM_EVERGREEN_TICKET_TO_GIFT: ItemSettingsItemEvergreenTicketToGift;
@@ -305,6 +326,23 @@ export interface ItemSettingsLookup {
 	ITEM_MAX_BOOST: ItemSettingsItemMaxBoost;
 	ITEM_MAX_POTION: ItemSettingsItemMaxPotion;
 	ITEM_MAX_REVIVE: ItemSettingsItemMaxRevive;
+	ITEM_MEMORY_SHARD_BUG: ItemSettingsItemMemoryShardBug;
+	ITEM_MEMORY_SHARD_DARK: ItemSettingsItemMemoryShardDark;
+	ITEM_MEMORY_SHARD_DRAGON: ItemSettingsItemMemoryShardDragon;
+	ITEM_MEMORY_SHARD_ELECTRIC: ItemSettingsItemMemoryShardElectric;
+	ITEM_MEMORY_SHARD_FAIRY: ItemSettingsItemMemoryShardFairy;
+	ITEM_MEMORY_SHARD_FIGHTING: ItemSettingsItemMemoryShardFighting;
+	ITEM_MEMORY_SHARD_FIRE: ItemSettingsItemMemoryShardFire;
+	ITEM_MEMORY_SHARD_FLYING: ItemSettingsItemMemoryShardFlying;
+	ITEM_MEMORY_SHARD_GHOST: ItemSettingsItemMemoryShardGhost;
+	ITEM_MEMORY_SHARD_GRASS: ItemSettingsItemMemoryShardGrass;
+	ITEM_MEMORY_SHARD_GROUND: ItemSettingsItemMemoryShardGround;
+	ITEM_MEMORY_SHARD_ICE: ItemSettingsItemMemoryShardIce;
+	ITEM_MEMORY_SHARD_POISON: ItemSettingsItemMemoryShardPoison;
+	ITEM_MEMORY_SHARD_PSYCHIC: ItemSettingsItemMemoryShardPsychic;
+	ITEM_MEMORY_SHARD_ROCK: ItemSettingsItemMemoryShardRock;
+	ITEM_MEMORY_SHARD_STEEL: ItemSettingsItemMemoryShardSteel;
+	ITEM_MEMORY_SHARD_WATER: ItemSettingsItemMemoryShardWater;
 	ITEM_METAL_COAT: ItemSettingsItemMetalCoat;
 	ITEM_MOVE_REROLL_ELITE_FAST_ATTACK: ItemSettingsItemMoveRerollEliteFastAttack;
 	ITEM_MOVE_REROLL_ELITE_SPECIAL_ATTACK: ItemSettingsItemMoveRerollEliteSpecialAttack;

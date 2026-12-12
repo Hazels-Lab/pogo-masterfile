@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "dragon", 18 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "dragon", 19 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -288,6 +288,23 @@ export type MoveSettingsV0590MoveGlaiveRush = S<
 		}
 	>
 >;
+export type MoveSettingsV0612MoveMultiAttackDragon = S<
+	MoveSettings<
+		"V0612_MOVE_MULTI_ATTACK_DRAGON",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: "MULTI_ATTACK_DRAGON";
+			pokemonType: "POKEMON_TYPE_DRAGON";
+			power: 125;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsVmMoveTempEvolutionMegaV0149PokemonDragonite = S<
 	MoveSettings<
 		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE",
@@ -380,6 +397,7 @@ export type MoveSettingsDragonMasterfileEntry =
 	| MoveSettingsV0484MoveClangingScales
 	| MoveSettingsV0486MoveDragonEnergy
 	| MoveSettingsV0590MoveGlaiveRush
+	| MoveSettingsV0612MoveMultiAttackDragon
 	| MoveSettingsVmMoveTempEvolutionMegaV0149PokemonDragonite
 	| MoveSettingsVnBm012
 	| MoveSettingsVnBm044

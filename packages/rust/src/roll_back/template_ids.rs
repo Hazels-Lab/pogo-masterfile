@@ -9,8 +9,6 @@ use serde::{Deserialize, Serialize};
 pub enum RollBackTemplateId {
     #[serde(rename = "FRIENDS_AND_SOCIAL_LAZY_LOAD_ROLL_BACK")]
     FriendsAndSocialLazyLoadRollBack,
-    #[serde(rename = "GET_FRIEND_DETAILS_PAGINATED_ROLL_BACK")]
-    GetFriendDetailsPaginatedRollBack,
     #[serde(rename = "IOS_KEYBOARD_APPEARANCE_FIX_ROLL_BACK")]
     IosKeyboardAppearanceFixRollBack,
     #[serde(rename = "MAP_RADIUS_ENHANCE_GRAPHICS_ROLL_BACK")]

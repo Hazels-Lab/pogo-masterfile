@@ -208,6 +208,7 @@ const (
 	BadgeSettingsTemplateIDBadgeEvent0260                                   BadgeSettingsTemplateID = "BADGE_EVENT_0260"
 	BadgeSettingsTemplateIDBadgeEvent0262                                   BadgeSettingsTemplateID = "BADGE_EVENT_0262"
 	BadgeSettingsTemplateIDBadgeEvent0263                                   BadgeSettingsTemplateID = "BADGE_EVENT_0263"
+	BadgeSettingsTemplateIDBadgeEvent0264                                   BadgeSettingsTemplateID = "BADGE_EVENT_0264"
 	BadgeSettingsTemplateIDBadgeEvent0271                                   BadgeSettingsTemplateID = "BADGE_EVENT_0271"
 	BadgeSettingsTemplateIDBadgeEvent0272                                   BadgeSettingsTemplateID = "BADGE_EVENT_0272"
 	BadgeSettingsTemplateIDBadgeEvent0273                                   BadgeSettingsTemplateID = "BADGE_EVENT_0273"
@@ -224,7 +225,9 @@ const (
 	BadgeSettingsTemplateIDBadgeEvent0288                                   BadgeSettingsTemplateID = "BADGE_EVENT_0288"
 	BadgeSettingsTemplateIDBadgeEvent0289                                   BadgeSettingsTemplateID = "BADGE_EVENT_0289"
 	BadgeSettingsTemplateIDBadgeEvent0290                                   BadgeSettingsTemplateID = "BADGE_EVENT_0290"
+	BadgeSettingsTemplateIDBadgeEvent0291                                   BadgeSettingsTemplateID = "BADGE_EVENT_0291"
 	BadgeSettingsTemplateIDBadgeEvent0295                                   BadgeSettingsTemplateID = "BADGE_EVENT_0295"
+	BadgeSettingsTemplateIDBadgeEvent0296                                   BadgeSettingsTemplateID = "BADGE_EVENT_0296"
 	BadgeSettingsTemplateIDBadgeEvolvedTotal                                BadgeSettingsTemplateID = "BADGE_EVOLVED_TOTAL"
 	BadgeSettingsTemplateIDBadgeGlobalTicketedEvent                         BadgeSettingsTemplateID = "BADGE_GLOBAL_TICKETED_EVENT"
 	BadgeSettingsTemplateIDBadgeGoTour2025GlobalBlackVersion                BadgeSettingsTemplateID = "BADGE_GO_TOUR_2025_GLOBAL_BLACK_VERSION"
@@ -296,6 +299,9 @@ const (
 	BadgeSettingsTemplateIDBadgeGoTour2026TainanTestPark                    BadgeSettingsTemplateID = "BADGE_GO_TOUR_2026_TAINAN_TEST_PARK"
 	BadgeSettingsTemplateIDBadgeGoTour2026TainanVip                         BadgeSettingsTemplateID = "BADGE_GO_TOUR_2026_TAINAN_VIP"
 	BadgeSettingsTemplateIDBadgeGoTour2027Global                            BadgeSettingsTemplateID = "BADGE_GO_TOUR_2027_GLOBAL"
+	BadgeSettingsTemplateIDBadgeGoTour2027GlobalMoonVersion                 BadgeSettingsTemplateID = "BADGE_GO_TOUR_2027_GLOBAL_MOON_VERSION"
+	BadgeSettingsTemplateIDBadgeGoTour2027GlobalSunVersion                  BadgeSettingsTemplateID = "BADGE_GO_TOUR_2027_GLOBAL_SUN_VERSION"
+	BadgeSettingsTemplateIDBadgeGoTour2027IslandChallengeChampion           BadgeSettingsTemplateID = "BADGE_GO_TOUR_2027_ISLAND_CHALLENGE_CHAMPION"
 	BadgeSettingsTemplateIDBadgeGofest2019AmericasDay00NorthEarlyaccess     BadgeSettingsTemplateID = "BADGE_GOFEST_2019_AMERICAS_DAY_00_NORTH_EARLYACCESS"
 	BadgeSettingsTemplateIDBadgeGofest2019AmericasDay00NorthGeneral         BadgeSettingsTemplateID = "BADGE_GOFEST_2019_AMERICAS_DAY_00_NORTH_GENERAL"
 	BadgeSettingsTemplateIDBadgeGofest2019AmericasDay00SouthEarlyaccess     BadgeSettingsTemplateID = "BADGE_GOFEST_2019_AMERICAS_DAY_00_SOUTH_EARLYACCESS"
@@ -1329,6 +1335,7 @@ var BadgeSettingsTemplateIDValues = [...]BadgeSettingsTemplateID{
 	BadgeSettingsTemplateIDBadgeEvent0260,
 	BadgeSettingsTemplateIDBadgeEvent0262,
 	BadgeSettingsTemplateIDBadgeEvent0263,
+	BadgeSettingsTemplateIDBadgeEvent0264,
 	BadgeSettingsTemplateIDBadgeEvent0271,
 	BadgeSettingsTemplateIDBadgeEvent0272,
 	BadgeSettingsTemplateIDBadgeEvent0273,
@@ -1345,7 +1352,9 @@ var BadgeSettingsTemplateIDValues = [...]BadgeSettingsTemplateID{
 	BadgeSettingsTemplateIDBadgeEvent0288,
 	BadgeSettingsTemplateIDBadgeEvent0289,
 	BadgeSettingsTemplateIDBadgeEvent0290,
+	BadgeSettingsTemplateIDBadgeEvent0291,
 	BadgeSettingsTemplateIDBadgeEvent0295,
+	BadgeSettingsTemplateIDBadgeEvent0296,
 	BadgeSettingsTemplateIDBadgeEvolvedTotal,
 	BadgeSettingsTemplateIDBadgeGlobalTicketedEvent,
 	BadgeSettingsTemplateIDBadgeGoTour2025GlobalBlackVersion,
@@ -1417,6 +1426,9 @@ var BadgeSettingsTemplateIDValues = [...]BadgeSettingsTemplateID{
 	BadgeSettingsTemplateIDBadgeGoTour2026TainanTestPark,
 	BadgeSettingsTemplateIDBadgeGoTour2026TainanVip,
 	BadgeSettingsTemplateIDBadgeGoTour2027Global,
+	BadgeSettingsTemplateIDBadgeGoTour2027GlobalMoonVersion,
+	BadgeSettingsTemplateIDBadgeGoTour2027GlobalSunVersion,
+	BadgeSettingsTemplateIDBadgeGoTour2027IslandChallengeChampion,
 	BadgeSettingsTemplateIDBadgeGofest2019AmericasDay00NorthEarlyaccess,
 	BadgeSettingsTemplateIDBadgeGofest2019AmericasDay00NorthGeneral,
 	BadgeSettingsTemplateIDBadgeGofest2019AmericasDay00SouthEarlyaccess,

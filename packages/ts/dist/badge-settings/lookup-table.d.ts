@@ -204,6 +204,7 @@ import type {
 	BadgeSettingsEvent0260,
 	BadgeSettingsEvent0262,
 	BadgeSettingsEvent0263,
+	BadgeSettingsEvent0264,
 	BadgeSettingsEvent0271,
 	BadgeSettingsEvent0272,
 	BadgeSettingsEvent0273,
@@ -220,7 +221,9 @@ import type {
 	BadgeSettingsEvent0288,
 	BadgeSettingsEvent0289,
 	BadgeSettingsEvent0290,
+	BadgeSettingsEvent0291,
 	BadgeSettingsEvent0295,
+	BadgeSettingsEvent0296,
 	BadgeSettingsEvolvedTotal,
 	BadgeSettingsGlobalTicketedEvent,
 	BadgeSettingsGofest2019AmericasDay00NorthEarlyaccess,
@@ -681,6 +684,9 @@ import type {
 	BadgeSettingsGoTour2026TainanTestPark,
 	BadgeSettingsGoTour2026TainanVip,
 	BadgeSettingsGoTour2027Global,
+	BadgeSettingsGoTour2027GlobalMoonVersion,
+	BadgeSettingsGoTour2027GlobalSunVersion,
+	BadgeSettingsGoTour2027IslandChallengeChampion,
 	BadgeSettingsGotour2021GreenGlobal,
 	BadgeSettingsGotour2021GreenTest,
 	BadgeSettingsGotour2021RedGlobal,
@@ -1325,6 +1331,7 @@ export interface BadgeSettingsLookup {
 	BADGE_EVENT_0260: BadgeSettingsEvent0260;
 	BADGE_EVENT_0262: BadgeSettingsEvent0262;
 	BADGE_EVENT_0263: BadgeSettingsEvent0263;
+	BADGE_EVENT_0264: BadgeSettingsEvent0264;
 	BADGE_EVENT_0271: BadgeSettingsEvent0271;
 	BADGE_EVENT_0272: BadgeSettingsEvent0272;
 	BADGE_EVENT_0273: BadgeSettingsEvent0273;
@@ -1341,7 +1348,9 @@ export interface BadgeSettingsLookup {
 	BADGE_EVENT_0288: BadgeSettingsEvent0288;
 	BADGE_EVENT_0289: BadgeSettingsEvent0289;
 	BADGE_EVENT_0290: BadgeSettingsEvent0290;
+	BADGE_EVENT_0291: BadgeSettingsEvent0291;
 	BADGE_EVENT_0295: BadgeSettingsEvent0295;
+	BADGE_EVENT_0296: BadgeSettingsEvent0296;
 	BADGE_EVOLVED_TOTAL: BadgeSettingsEvolvedTotal;
 	BADGE_GLOBAL_TICKETED_EVENT: BadgeSettingsGlobalTicketedEvent;
 	BADGE_GO_TOUR_2025_GLOBAL_BLACK_VERSION: BadgeSettingsGoTour2025GlobalBlackVersion;
@@ -1413,6 +1422,9 @@ export interface BadgeSettingsLookup {
 	BADGE_GO_TOUR_2026_TAINAN_TEST_PARK: BadgeSettingsGoTour2026TainanTestPark;
 	BADGE_GO_TOUR_2026_TAINAN_VIP: BadgeSettingsGoTour2026TainanVip;
 	BADGE_GO_TOUR_2027_GLOBAL: BadgeSettingsGoTour2027Global;
+	BADGE_GO_TOUR_2027_GLOBAL_MOON_VERSION: BadgeSettingsGoTour2027GlobalMoonVersion;
+	BADGE_GO_TOUR_2027_GLOBAL_SUN_VERSION: BadgeSettingsGoTour2027GlobalSunVersion;
+	BADGE_GO_TOUR_2027_ISLAND_CHALLENGE_CHAMPION: BadgeSettingsGoTour2027IslandChallengeChampion;
 	BADGE_GOFEST_2019_AMERICAS_DAY_00_NORTH_EARLYACCESS: BadgeSettingsGofest2019AmericasDay00NorthEarlyaccess;
 	BADGE_GOFEST_2019_AMERICAS_DAY_00_NORTH_GENERAL: BadgeSettingsGofest2019AmericasDay00NorthGeneral;
 	BADGE_GOFEST_2019_AMERICAS_DAY_00_SOUTH_EARLYACCESS: BadgeSettingsGofest2019AmericasDay00SouthEarlyaccess;

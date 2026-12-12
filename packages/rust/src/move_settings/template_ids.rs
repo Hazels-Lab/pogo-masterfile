@@ -663,6 +663,42 @@ pub enum MoveSettingsTemplateId {
     V0594MoveGulpMissileGulping,
     #[serde(rename = "V0595_MOVE_GULP_MISSILE_GORGING")]
     V0595MoveGulpMissileGorging,
+    #[serde(rename = "V0597_MOVE_MULTI_ATTACK_NORMAL")]
+    V0597MoveMultiAttackNormal,
+    #[serde(rename = "V0598_MOVE_MULTI_ATTACK_FIGHTING")]
+    V0598MoveMultiAttackFighting,
+    #[serde(rename = "V0599_MOVE_MULTI_ATTACK_FLYING")]
+    V0599MoveMultiAttackFlying,
+    #[serde(rename = "V0600_MOVE_MULTI_ATTACK_POISON")]
+    V0600MoveMultiAttackPoison,
+    #[serde(rename = "V0601_MOVE_MULTI_ATTACK_GROUND")]
+    V0601MoveMultiAttackGround,
+    #[serde(rename = "V0602_MOVE_MULTI_ATTACK_ROCK")]
+    V0602MoveMultiAttackRock,
+    #[serde(rename = "V0603_MOVE_MULTI_ATTACK_BUG")]
+    V0603MoveMultiAttackBug,
+    #[serde(rename = "V0604_MOVE_MULTI_ATTACK_GHOST")]
+    V0604MoveMultiAttackGhost,
+    #[serde(rename = "V0605_MOVE_MULTI_ATTACK_STEEL")]
+    V0605MoveMultiAttackSteel,
+    #[serde(rename = "V0606_MOVE_MULTI_ATTACK_FIRE")]
+    V0606MoveMultiAttackFire,
+    #[serde(rename = "V0607_MOVE_MULTI_ATTACK_WATER")]
+    V0607MoveMultiAttackWater,
+    #[serde(rename = "V0608_MOVE_MULTI_ATTACK_GRASS")]
+    V0608MoveMultiAttackGrass,
+    #[serde(rename = "V0609_MOVE_MULTI_ATTACK_ELECTRIC")]
+    V0609MoveMultiAttackElectric,
+    #[serde(rename = "V0610_MOVE_MULTI_ATTACK_PSYCHIC")]
+    V0610MoveMultiAttackPsychic,
+    #[serde(rename = "V0611_MOVE_MULTI_ATTACK_ICE")]
+    V0611MoveMultiAttackIce,
+    #[serde(rename = "V0612_MOVE_MULTI_ATTACK_DRAGON")]
+    V0612MoveMultiAttackDragon,
+    #[serde(rename = "V0613_MOVE_MULTI_ATTACK_DARK")]
+    V0613MoveMultiAttackDark,
+    #[serde(rename = "V0614_MOVE_MULTI_ATTACK_FAIRY")]
+    V0614MoveMultiAttackFairy,
     #[serde(rename = "V0615_MOVE_KOWTOW_CLEAVE")]
     V0615MoveKowtowCleave,
     #[serde(rename = "V0616_MOVE_SOAK_FAST")]
@@ -673,6 +709,8 @@ pub enum MoveSettingsTemplateId {
     VmMoveTempEvolutionMegaV0036PokemonClefable,
     #[serde(rename = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL")]
     VmMoveTempEvolutionMegaV0071PokemonVictreebel,
+    #[serde(rename = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO")]
+    VmMoveTempEvolutionMegaV0080PokemonSlowbro,
     #[serde(rename = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE")]
     VmMoveTempEvolutionMegaV0121PokemonStarmie,
     #[serde(rename = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE")]

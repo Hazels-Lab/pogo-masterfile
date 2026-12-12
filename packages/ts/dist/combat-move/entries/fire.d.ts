@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "fire", 27 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "fire", 28 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -32,7 +32,7 @@ export type CombatMoveV0042MoveHeatWave = S<
 		"COMBAT_V0042_MOVE_HEAT_WAVE",
 		{
 			energyDelta: -45;
-			power: 75;
+			power: 85;
 			type: "POKEMON_TYPE_FIRE";
 			uniqueId: "HEAT_WAVE";
 			vfxName: "heat_wave";
@@ -355,6 +355,18 @@ export type CombatMoveV0493MovePyroball = S<
 		}
 	>
 >;
+export type CombatMoveV0606MoveMultiAttackFire = S<
+	CombatMove<
+		"COMBAT_V0606_MOVE_MULTI_ATTACK_FIRE",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_FIRE";
+			uniqueId: "MULTI_ATTACK_FIRE";
+			vfxName: "techno_blast_burn";
+		}
+	>
+>;
 export type CombatMoveVmMoveTempEvolutionMegaV0655PokemonDelphox = S<
 	CombatMove<
 		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0655_POKEMON_DELPHOX",
@@ -399,4 +411,5 @@ export type CombatMoveFireMasterfileEntry =
 	| CombatMoveV0468MoveTorchSong
 	| CombatMoveV0491MoveMindBlown
 	| CombatMoveV0493MovePyroball
+	| CombatMoveV0606MoveMultiAttackFire
 	| CombatMoveVmMoveTempEvolutionMegaV0655PokemonDelphox;
