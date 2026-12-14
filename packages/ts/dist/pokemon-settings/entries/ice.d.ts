@@ -2377,7 +2377,7 @@ export type PokemonSettingsV0378PokemonRegice = S<
 				diskRadiusM: 0.555;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["BLIZZARD", "EARTHQUAKE", "FOCUS_BLAST"];
+			cinematicMoves: ["BLIZZARD", "EARTHQUAKE", "FOCUS_BLAST", "ICE_BEAM"];
 			eliteCinematicMove: ["THUNDER"];
 			encounter: {
 				attackProbability: 0.2;
@@ -2452,7 +2452,7 @@ export type PokemonSettingsV0378PokemonRegiceNormal = S<
 				diskRadiusM: 0.555;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["BLIZZARD", "EARTHQUAKE", "FOCUS_BLAST"];
+			cinematicMoves: ["BLIZZARD", "EARTHQUAKE", "FOCUS_BLAST", "ICE_BEAM"];
 			eliteCinematicMove: ["THUNDER"];
 			encounter: {
 				attackProbability: 0.2;
@@ -3941,7 +3941,7 @@ export type PokemonSettingsV0614PokemonBeartic = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["ICE_PUNCH", "SURF", "PLAY_ROUGH", "LIQUIDATION"];
+			cinematicMoves: ["ICE_PUNCH", "SURF", "PLAY_ROUGH", "LIQUIDATION", "BRICK_BREAK"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -4009,7 +4009,7 @@ export type PokemonSettingsV0614PokemonBearticNormal = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["ICE_PUNCH", "SURF", "PLAY_ROUGH", "LIQUIDATION"];
+			cinematicMoves: ["ICE_PUNCH", "SURF", "PLAY_ROUGH", "LIQUIDATION", "BRICK_BREAK"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -4078,7 +4078,7 @@ export type PokemonSettingsV0614PokemonBearticWinter2020 = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["ICE_PUNCH", "SURF", "PLAY_ROUGH", "LIQUIDATION"];
+			cinematicMoves: ["ICE_PUNCH", "SURF", "PLAY_ROUGH", "LIQUIDATION", "BRICK_BREAK"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -4407,7 +4407,7 @@ export type PokemonSettingsV0713PokemonAvalugg = S<
 				cylinderHeightM: 2.05;
 				cylinderRadiusM: 2.05;
 			};
-			cinematicMoves: ["CRUNCH", "AVALANCHE", "EARTHQUAKE", "BODY_SLAM", "MIRROR_COAT", "ICY_WIND"];
+			cinematicMoves: ["CRUNCH", "AVALANCHE", "EARTHQUAKE", "BODY_SLAM", "MIRROR_COAT", "ICY_WIND", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -4536,7 +4536,7 @@ export type PokemonSettingsV0713PokemonAvaluggNormal = S<
 				cylinderHeightM: 2.05;
 				cylinderRadiusM: 2.05;
 			};
-			cinematicMoves: ["CRUNCH", "AVALANCHE", "EARTHQUAKE", "BODY_SLAM", "MIRROR_COAT", "ICY_WIND"];
+			cinematicMoves: ["CRUNCH", "AVALANCHE", "EARTHQUAKE", "BODY_SLAM", "MIRROR_COAT", "ICY_WIND", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;

@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "iapItemDisplay", split "bundle", 287 entries.
+// Generated from Pokémon GO masterfile — group "iapItemDisplay", split "bundle", 291 entries.
 
 import type { S } from "../../_utils";
 import type { IapItemDisplay } from "../types";
@@ -282,6 +282,40 @@ export type IapItemDisplayBundleCitysafari450hktw1 = S<
 			sortOrder: 1;
 			spriteId: "bundle.general1.large.2";
 			title: "bundle.citysafari.box.1_title";
+		}
+	>
+>;
+export type IapItemDisplayBundleDecembercd202612111 = S<
+	IapItemDisplay<
+		"bundle.decembercd.20261211.1",
+		{
+			category: "IAP_CATEGORY_BUNDLE";
+			sale: true;
+			sku: "bundle.decembercd.20261211.1";
+			skuDisableTime: "2026-12-13T23:59:59";
+			skuDisableTimeUtcMs: "1797206399000";
+			skuEnableTime: "2026-12-11T12:00:00";
+			skuEnableTimeUtcMs: "1796990400000";
+			sortOrder: 1;
+			spriteId: "bundle.general4.small.1";
+			title: "bundle.general4.small.1_title";
+		}
+	>
+>;
+export type IapItemDisplayBundleDecembercd202612112 = S<
+	IapItemDisplay<
+		"bundle.decembercd.20261211.2",
+		{
+			category: "IAP_CATEGORY_BUNDLE";
+			sale: true;
+			sku: "bundle.decembercd.20261211.2";
+			skuDisableTime: "2026-12-13T23:59:59";
+			skuDisableTimeUtcMs: "1797206399000";
+			skuEnableTime: "2026-12-11T12:00:00";
+			skuEnableTimeUtcMs: "1796990400000";
+			sortOrder: 2;
+			spriteId: "bundle.general1.medium.1";
+			title: "bundle.general1.medium.1_title";
 		}
 	>
 >;
@@ -1735,17 +1769,11 @@ export type IapItemDisplayBundleHisuiraidday20231 = S<
 		"bundle.hisuiraidday2023.1",
 		{
 			category: "IAP_CATEGORY_BUNDLE";
-			showDiscountTag: true;
-			showStrikethroughPrice: true;
+			hidden: true;
 			sku: "bundle.hisuiraidday2023.1";
-			skuDisableTime: "2026-11-29T17:00:00";
-			skuDisableTimeUtcMs: "1795971600000";
-			skuEnableTime: "2022-10-13T12:00:00";
-			skuEnableTimeUtcMs: "1665662400000";
 			sortOrder: 1;
 			spriteId: "bundle.general.remotebox.medium.1";
 			title: "great_raid_box_title";
-			totalValue: 1035;
 		}
 	>
 >;
@@ -2911,6 +2939,38 @@ export type IapItemDisplayBundleSteelMettle20223 = S<
 		}
 	>
 >;
+export type IapItemDisplayBundleSummerSplash1 = S<
+	IapItemDisplay<
+		"bundle.summer_splash.1",
+		{
+			category: "IAP_CATEGORY_BUNDLE";
+			hidden: true;
+			showDiscountTag: true;
+			showStrikethroughPrice: true;
+			sku: "bundle.summer_splash.1";
+			sortOrder: 1;
+			spriteId: "bundle2.sprite.a";
+			title: "bundle.summer.splash.box.1_title";
+			totalValue: 190;
+		}
+	>
+>;
+export type IapItemDisplayBundleSummerSplash2 = S<
+	IapItemDisplay<
+		"bundle.summer_splash.2",
+		{
+			category: "IAP_CATEGORY_BUNDLE";
+			hidden: true;
+			showDiscountTag: true;
+			showStrikethroughPrice: true;
+			sku: "bundle.summer_splash.2";
+			sortOrder: 1;
+			spriteId: "bundle2.sprite.b";
+			title: "bundle.summer.splash.box.2_title";
+			totalValue: 500;
+		}
+	>
+>;
 export type IapItemDisplayBundleTakeover20221 = S<
 	IapItemDisplay<
 		"bundle.takeover2022.1",
@@ -3993,6 +4053,8 @@ export type IapItemDisplayBundleMasterfileEntry =
 	| IapItemDisplayBundleCd20222
 	| IapItemDisplayBundleCdrecapstickers1
 	| IapItemDisplayBundleCitysafari450hktw1
+	| IapItemDisplayBundleDecembercd202612111
+	| IapItemDisplayBundleDecembercd202612112
 	| IapItemDisplayBundleDecroutes20231
 	| IapItemDisplayBundleDiademuertos20251
 	| IapItemDisplayBundleDiademuertosmax1001
@@ -4182,6 +4244,8 @@ export type IapItemDisplayBundleMasterfileEntry =
 	| IapItemDisplayBundleSteelMettle20221
 	| IapItemDisplayBundleSteelMettle20222
 	| IapItemDisplayBundleSteelMettle20223
+	| IapItemDisplayBundleSummerSplash1
+	| IapItemDisplayBundleSummerSplash2
 	| IapItemDisplayBundleTakeover20221
 	| IapItemDisplayBundleTakeover20222
 	| IapItemDisplayBundleTakeover20223

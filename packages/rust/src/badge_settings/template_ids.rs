@@ -413,6 +413,8 @@ pub enum BadgeSettingsTemplateId {
     BadgeEvent0262,
     #[serde(rename = "BADGE_EVENT_0263")]
     BadgeEvent0263,
+    #[serde(rename = "BADGE_EVENT_0264")]
+    BadgeEvent0264,
     #[serde(rename = "BADGE_EVENT_0271")]
     BadgeEvent0271,
     #[serde(rename = "BADGE_EVENT_0272")]
@@ -445,8 +447,12 @@ pub enum BadgeSettingsTemplateId {
     BadgeEvent0289,
     #[serde(rename = "BADGE_EVENT_0290")]
     BadgeEvent0290,
+    #[serde(rename = "BADGE_EVENT_0291")]
+    BadgeEvent0291,
     #[serde(rename = "BADGE_EVENT_0295")]
     BadgeEvent0295,
+    #[serde(rename = "BADGE_EVENT_0296")]
+    BadgeEvent0296,
     #[serde(rename = "BADGE_EVOLVED_TOTAL")]
     BadgeEvolvedTotal,
     #[serde(rename = "BADGE_GLOBAL_TICKETED_EVENT")]
@@ -589,6 +595,12 @@ pub enum BadgeSettingsTemplateId {
     BadgeGoTour2026TainanVip,
     #[serde(rename = "BADGE_GO_TOUR_2027_GLOBAL")]
     BadgeGoTour2027Global,
+    #[serde(rename = "BADGE_GO_TOUR_2027_GLOBAL_MOON_VERSION")]
+    BadgeGoTour2027GlobalMoonVersion,
+    #[serde(rename = "BADGE_GO_TOUR_2027_GLOBAL_SUN_VERSION")]
+    BadgeGoTour2027GlobalSunVersion,
+    #[serde(rename = "BADGE_GO_TOUR_2027_ISLAND_CHALLENGE_CHAMPION")]
+    BadgeGoTour2027IslandChallengeChampion,
     #[serde(rename = "BADGE_GOFEST_2019_AMERICAS_DAY_00_NORTH_EARLYACCESS")]
     BadgeGofest2019AmericasDay00NorthEarlyaccess,
     #[serde(rename = "BADGE_GOFEST_2019_AMERICAS_DAY_00_NORTH_GENERAL")]

@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "pokemonSettings", split "electric", 204 entries.
+// Generated from Pokémon GO masterfile — group "pokemonSettings", split "electric", 208 entries.
 
 import type { S } from "../../_utils";
 import type { PokemonSettings } from "../types";
@@ -3763,6 +3763,318 @@ export type PokemonSettingsV0025PokemonPikachuGotour2026C02 = S<
 		}
 	>
 >;
+export type PokemonSettingsV0025PokemonPikachuGotour2027A = S<
+	PokemonSettings<
+		"V0025_POKEMON_PIKACHU_GOTOUR_2027_A",
+		{
+			animationTime: [1.8333, 0.6667, 1.6, 1.5667, 0, 1.8, 1.1333, 1.066667];
+			breadTierGroup: "GROUP_1";
+			buddyGroupNumber: 1;
+			buddyOffsetFemale: [0, 0, 0];
+			buddyOffsetMale: [0, 0, 0];
+			buddyScale: 11;
+			buddySize: "BUDDY_SHOULDER";
+			buddyWalkedMegaEnergyAwards: [
+				{
+					megaEnergyAwardAmount: 5;
+					megaPokemonId: "RAICHU";
+					tempEvoId: "TEMP_EVOLUTION_MEGA_X";
+				},
+				{
+					megaEnergyAwardAmount: 5;
+					megaPokemonId: "RAICHU";
+					tempEvoId: "TEMP_EVOLUTION_MEGA_Y";
+				},
+			];
+			camera: {
+				cylinderHeightM: 0.5;
+				cylinderRadiusM: 0.37;
+				diskRadiusM: 0.555;
+				shoulderModeScale: 0.5;
+			};
+			cinematicMoves: ["DISCHARGE", "THUNDERBOLT", "WILD_CHARGE"];
+			disableTransferToPokemonHome: true;
+			encounter: {
+				attackProbability: 0.1;
+				attackTimerS: 29;
+				cameraDistance: 2.775;
+				collisionHeadRadiusM: 0.13;
+				collisionHeightM: 0.16;
+				collisionRadiusM: 0.16;
+				dodgeDistance: 1;
+				dodgeDurationS: 1;
+				dodgeProbability: 0.15;
+				jumpTimeS: 1;
+				maxPokemonActionFrequencyS: 1.6;
+				minPokemonActionFrequencyS: 0.2;
+				movementTimerS: 10;
+				movementType: "MOVEMENT_JUMP";
+			};
+			evolutionPips: 1;
+			familyId: "FAMILY_PIKACHU";
+			form: "PIKACHU_GOTOUR_2027_A";
+			heightStdDev: 0.05;
+			ibfc: object;
+			isDeployable: true;
+			isTradable: true;
+			isTransferable: true;
+			kmBuddyDistance: 1;
+			modelHeight: 0.4;
+			modelScale: 1.48;
+			modelScaleV2: 1.1;
+			parentPokemonId: "PICHU";
+			pokedexHeightM: 0.4;
+			pokedexWeightKg: 6;
+			pokemonId: "PIKACHU";
+			quickMoves: ["THUNDER_SHOCK_FAST", "QUICK_ATTACK_FAST"];
+			stats: {
+				baseAttack: 112;
+				baseDefense: 96;
+				baseStamina: 111;
+			};
+			thirdMove: {
+				candyToUnlock: 25;
+				stardustToUnlock: 10000;
+			};
+			type: "POKEMON_TYPE_ELECTRIC";
+			weightStdDev: 0.75;
+		}
+	>
+>;
+export type PokemonSettingsV0025PokemonPikachuGotour2027A02 = S<
+	PokemonSettings<
+		"V0025_POKEMON_PIKACHU_GOTOUR_2027_A_02",
+		{
+			animationTime: [1.8333, 0.6667, 1.6, 1.5667, 0, 1.8, 1.1333, 1.066667];
+			breadTierGroup: "GROUP_1";
+			buddyGroupNumber: 1;
+			buddyOffsetFemale: [0, 0, 0];
+			buddyOffsetMale: [0, 0, 0];
+			buddyScale: 11;
+			buddySize: "BUDDY_SHOULDER";
+			buddyWalkedMegaEnergyAwards: [
+				{
+					megaEnergyAwardAmount: 5;
+					megaPokemonId: "RAICHU";
+					tempEvoId: "TEMP_EVOLUTION_MEGA_X";
+				},
+				{
+					megaEnergyAwardAmount: 5;
+					megaPokemonId: "RAICHU";
+					tempEvoId: "TEMP_EVOLUTION_MEGA_Y";
+				},
+			];
+			camera: {
+				cylinderHeightM: 0.5;
+				cylinderRadiusM: 0.37;
+				diskRadiusM: 0.555;
+				shoulderModeScale: 0.5;
+			};
+			cinematicMoves: ["DISCHARGE", "THUNDERBOLT", "WILD_CHARGE"];
+			disableTransferToPokemonHome: true;
+			encounter: {
+				attackProbability: 0.1;
+				attackTimerS: 29;
+				cameraDistance: 2.775;
+				collisionHeadRadiusM: 0.13;
+				collisionHeightM: 0.16;
+				collisionRadiusM: 0.16;
+				dodgeDistance: 1;
+				dodgeDurationS: 1;
+				dodgeProbability: 0.15;
+				jumpTimeS: 1;
+				maxPokemonActionFrequencyS: 1.6;
+				minPokemonActionFrequencyS: 0.2;
+				movementTimerS: 10;
+				movementType: "MOVEMENT_JUMP";
+			};
+			evolutionPips: 1;
+			familyId: "FAMILY_PIKACHU";
+			form: "PIKACHU_GOTOUR_2027_A_02";
+			heightStdDev: 0.05;
+			ibfc: object;
+			isDeployable: true;
+			isTradable: true;
+			isTransferable: true;
+			kmBuddyDistance: 1;
+			modelHeight: 0.4;
+			modelScale: 1.48;
+			modelScaleV2: 1.1;
+			parentPokemonId: "PICHU";
+			pokedexHeightM: 0.4;
+			pokedexWeightKg: 6;
+			pokemonId: "PIKACHU";
+			quickMoves: ["THUNDER_SHOCK_FAST", "QUICK_ATTACK_FAST"];
+			stats: {
+				baseAttack: 112;
+				baseDefense: 96;
+				baseStamina: 111;
+			};
+			thirdMove: {
+				candyToUnlock: 25;
+				stardustToUnlock: 10000;
+			};
+			type: "POKEMON_TYPE_ELECTRIC";
+			weightStdDev: 0.75;
+		}
+	>
+>;
+export type PokemonSettingsV0025PokemonPikachuGotour2027B = S<
+	PokemonSettings<
+		"V0025_POKEMON_PIKACHU_GOTOUR_2027_B",
+		{
+			animationTime: [1.8333, 0.6667, 1.6, 1.5667, 0, 1.8, 1.1333, 1.066667];
+			breadTierGroup: "GROUP_1";
+			buddyGroupNumber: 1;
+			buddyOffsetFemale: [0, 0, 0];
+			buddyOffsetMale: [0, 0, 0];
+			buddyScale: 11;
+			buddySize: "BUDDY_SHOULDER";
+			buddyWalkedMegaEnergyAwards: [
+				{
+					megaEnergyAwardAmount: 5;
+					megaPokemonId: "RAICHU";
+					tempEvoId: "TEMP_EVOLUTION_MEGA_X";
+				},
+				{
+					megaEnergyAwardAmount: 5;
+					megaPokemonId: "RAICHU";
+					tempEvoId: "TEMP_EVOLUTION_MEGA_Y";
+				},
+			];
+			camera: {
+				cylinderHeightM: 0.5;
+				cylinderRadiusM: 0.37;
+				diskRadiusM: 0.555;
+				shoulderModeScale: 0.5;
+			};
+			cinematicMoves: ["DISCHARGE", "THUNDERBOLT", "WILD_CHARGE"];
+			disableTransferToPokemonHome: true;
+			encounter: {
+				attackProbability: 0.1;
+				attackTimerS: 29;
+				cameraDistance: 2.775;
+				collisionHeadRadiusM: 0.13;
+				collisionHeightM: 0.16;
+				collisionRadiusM: 0.16;
+				dodgeDistance: 1;
+				dodgeDurationS: 1;
+				dodgeProbability: 0.15;
+				jumpTimeS: 1;
+				maxPokemonActionFrequencyS: 1.6;
+				minPokemonActionFrequencyS: 0.2;
+				movementTimerS: 10;
+				movementType: "MOVEMENT_JUMP";
+			};
+			evolutionPips: 1;
+			familyId: "FAMILY_PIKACHU";
+			form: "PIKACHU_GOTOUR_2027_B";
+			heightStdDev: 0.05;
+			ibfc: object;
+			isDeployable: true;
+			isTradable: true;
+			isTransferable: true;
+			kmBuddyDistance: 1;
+			modelHeight: 0.4;
+			modelScale: 1.48;
+			modelScaleV2: 1.1;
+			parentPokemonId: "PICHU";
+			pokedexHeightM: 0.4;
+			pokedexWeightKg: 6;
+			pokemonId: "PIKACHU";
+			quickMoves: ["THUNDER_SHOCK_FAST", "QUICK_ATTACK_FAST"];
+			stats: {
+				baseAttack: 112;
+				baseDefense: 96;
+				baseStamina: 111;
+			};
+			thirdMove: {
+				candyToUnlock: 25;
+				stardustToUnlock: 10000;
+			};
+			type: "POKEMON_TYPE_ELECTRIC";
+			weightStdDev: 0.75;
+		}
+	>
+>;
+export type PokemonSettingsV0025PokemonPikachuGotour2027B02 = S<
+	PokemonSettings<
+		"V0025_POKEMON_PIKACHU_GOTOUR_2027_B_02",
+		{
+			animationTime: [1.8333, 0.6667, 1.6, 1.5667, 0, 1.8, 1.1333, 1.066667];
+			breadTierGroup: "GROUP_1";
+			buddyGroupNumber: 1;
+			buddyOffsetFemale: [0, 0, 0];
+			buddyOffsetMale: [0, 0, 0];
+			buddyScale: 11;
+			buddySize: "BUDDY_SHOULDER";
+			buddyWalkedMegaEnergyAwards: [
+				{
+					megaEnergyAwardAmount: 5;
+					megaPokemonId: "RAICHU";
+					tempEvoId: "TEMP_EVOLUTION_MEGA_X";
+				},
+				{
+					megaEnergyAwardAmount: 5;
+					megaPokemonId: "RAICHU";
+					tempEvoId: "TEMP_EVOLUTION_MEGA_Y";
+				},
+			];
+			camera: {
+				cylinderHeightM: 0.5;
+				cylinderRadiusM: 0.37;
+				diskRadiusM: 0.555;
+				shoulderModeScale: 0.5;
+			};
+			cinematicMoves: ["DISCHARGE", "THUNDERBOLT", "WILD_CHARGE"];
+			disableTransferToPokemonHome: true;
+			encounter: {
+				attackProbability: 0.1;
+				attackTimerS: 29;
+				cameraDistance: 2.775;
+				collisionHeadRadiusM: 0.13;
+				collisionHeightM: 0.16;
+				collisionRadiusM: 0.16;
+				dodgeDistance: 1;
+				dodgeDurationS: 1;
+				dodgeProbability: 0.15;
+				jumpTimeS: 1;
+				maxPokemonActionFrequencyS: 1.6;
+				minPokemonActionFrequencyS: 0.2;
+				movementTimerS: 10;
+				movementType: "MOVEMENT_JUMP";
+			};
+			evolutionPips: 1;
+			familyId: "FAMILY_PIKACHU";
+			form: "PIKACHU_GOTOUR_2027_B_02";
+			heightStdDev: 0.05;
+			ibfc: object;
+			isDeployable: true;
+			isTradable: true;
+			isTransferable: true;
+			kmBuddyDistance: 1;
+			modelHeight: 0.4;
+			modelScale: 1.48;
+			modelScaleV2: 1.1;
+			parentPokemonId: "PICHU";
+			pokedexHeightM: 0.4;
+			pokedexWeightKg: 6;
+			pokemonId: "PIKACHU";
+			quickMoves: ["THUNDER_SHOCK_FAST", "QUICK_ATTACK_FAST"];
+			stats: {
+				baseAttack: 112;
+				baseDefense: 96;
+				baseStamina: 111;
+			};
+			thirdMove: {
+				candyToUnlock: 25;
+				stardustToUnlock: 10000;
+			};
+			type: "POKEMON_TYPE_ELECTRIC";
+			weightStdDev: 0.75;
+		}
+	>
+>;
 export type PokemonSettingsV0025PokemonPikachuHalloween2026 = S<
 	PokemonSettings<
 		"V0025_POKEMON_PIKACHU_HALLOWEEN_2026",
@@ -7009,7 +7321,7 @@ export type PokemonSettingsV0125PokemonElectabuzz = S<
 				diskRadiusM: 0.8453;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["THUNDER_PUNCH", "THUNDERBOLT", "THUNDER"];
+			cinematicMoves: ["THUNDER_PUNCH", "THUNDERBOLT", "THUNDER", "CROSS_CHOP", "WILD_CHARGE"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 17;
@@ -7053,7 +7365,7 @@ export type PokemonSettingsV0125PokemonElectabuzz = S<
 			pokedexHeightM: 1.1;
 			pokedexWeightKg: 30;
 			pokemonId: "ELECTABUZZ";
-			quickMoves: ["THUNDER_SHOCK_FAST", "LOW_KICK_FAST"];
+			quickMoves: ["THUNDER_SHOCK_FAST", "LOW_KICK_FAST", "KARATE_CHOP_FAST"];
 			shadow: {
 				purificationCandyNeeded: 5;
 				purificationStardustNeeded: 5000;
@@ -7091,7 +7403,7 @@ export type PokemonSettingsV0125PokemonElectabuzzNormal = S<
 				diskRadiusM: 0.8453;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["THUNDER_PUNCH", "THUNDERBOLT", "THUNDER"];
+			cinematicMoves: ["THUNDER_PUNCH", "THUNDERBOLT", "THUNDER", "CROSS_CHOP", "WILD_CHARGE"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 17;
@@ -7136,7 +7448,7 @@ export type PokemonSettingsV0125PokemonElectabuzzNormal = S<
 			pokedexHeightM: 1.1;
 			pokedexWeightKg: 30;
 			pokemonId: "ELECTABUZZ";
-			quickMoves: ["THUNDER_SHOCK_FAST", "LOW_KICK_FAST"];
+			quickMoves: ["THUNDER_SHOCK_FAST", "LOW_KICK_FAST", "KARATE_CHOP_FAST"];
 			shadow: {
 				purificationCandyNeeded: 5;
 				purificationStardustNeeded: 5000;
@@ -7851,7 +8163,7 @@ export type PokemonSettingsV0180PokemonFlaaffy = S<
 			pokedexHeightM: 0.79;
 			pokedexWeightKg: 13.3;
 			pokemonId: "FLAAFFY";
-			quickMoves: ["TACKLE_FAST", "CHARGE_BEAM_FAST"];
+			quickMoves: ["TACKLE_FAST", "CHARGE_BEAM_FAST", "THUNDER_SHOCK_FAST"];
 			shadow: {
 				purificationCandyNeeded: 5;
 				purificationStardustNeeded: 5000;
@@ -7938,7 +8250,7 @@ export type PokemonSettingsV0180PokemonFlaaffyNormal = S<
 			pokedexHeightM: 0.79;
 			pokedexWeightKg: 13.3;
 			pokemonId: "FLAAFFY";
-			quickMoves: ["TACKLE_FAST", "CHARGE_BEAM_FAST"];
+			quickMoves: ["TACKLE_FAST", "CHARGE_BEAM_FAST", "THUNDER_SHOCK_FAST"];
 			shadow: {
 				purificationCandyNeeded: 5;
 				purificationStardustNeeded: 5000;
@@ -11207,7 +11519,7 @@ export type PokemonSettingsV0603PokemonEelektrik = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["CRUNCH", "THUNDERBOLT", "DISCHARGE"];
+			cinematicMoves: ["CRUNCH", "THUNDERBOLT", "DISCHARGE", "AQUA_TAIL", "LUNGE"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -11249,7 +11561,7 @@ export type PokemonSettingsV0603PokemonEelektrik = S<
 			pokedexHeightM: 1.2;
 			pokedexWeightKg: 22;
 			pokemonId: "EELEKTRIK";
-			quickMoves: ["ACID_FAST", "SPARK_FAST"];
+			quickMoves: ["ACID_FAST", "SPARK_FAST", "VOLT_SWITCH_FAST"];
 			stats: {
 				baseAttack: 156;
 				baseDefense: 130;
@@ -11282,7 +11594,7 @@ export type PokemonSettingsV0603PokemonEelektrikNormal = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["CRUNCH", "THUNDERBOLT", "DISCHARGE"];
+			cinematicMoves: ["CRUNCH", "THUNDERBOLT", "DISCHARGE", "AQUA_TAIL", "LUNGE"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -11326,7 +11638,7 @@ export type PokemonSettingsV0603PokemonEelektrikNormal = S<
 			pokedexHeightM: 1.2;
 			pokedexWeightKg: 22;
 			pokemonId: "EELEKTRIK";
-			quickMoves: ["ACID_FAST", "SPARK_FAST"];
+			quickMoves: ["ACID_FAST", "SPARK_FAST", "VOLT_SWITCH_FAST"];
 			stats: {
 				baseAttack: 156;
 				baseDefense: 130;
@@ -11359,7 +11671,7 @@ export type PokemonSettingsV0604PokemonEelektross = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["CRUNCH", "THUNDERBOLT", "ACID_SPRAY", "DRAGON_CLAW", "LIQUIDATION"];
+			cinematicMoves: ["CRUNCH", "THUNDERBOLT", "ACID_SPRAY", "DRAGON_CLAW", "LIQUIDATION", "LUNGE", "PSYCHIC_FANGS"];
 			eliteQuickMove: ["VOLT_SWITCH_FAST"];
 			encounter: {
 				attackProbability: 0.1;
@@ -11428,7 +11740,7 @@ export type PokemonSettingsV0604PokemonEelektrossNormal = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["CRUNCH", "THUNDERBOLT", "ACID_SPRAY", "DRAGON_CLAW", "LIQUIDATION"];
+			cinematicMoves: ["CRUNCH", "THUNDERBOLT", "ACID_SPRAY", "DRAGON_CLAW", "LIQUIDATION", "LUNGE", "PSYCHIC_FANGS"];
 			eliteQuickMove: ["VOLT_SWITCH_FAST"];
 			encounter: {
 				attackProbability: 0.1;
@@ -12820,7 +13132,7 @@ export type PokemonSettingsV0836PokemonBoltund = S<
 				cylinderHeightM: 1;
 				cylinderRadiusM: 1;
 			};
-			cinematicMoves: ["CRUNCH", "THUNDER"];
+			cinematicMoves: ["CRUNCH", "THUNDER", "DIG", "PSYCHIC_FANGS"];
 			encounter: {
 				attackProbability: 0.2;
 				bonusCandyCaptureReward: 2;
@@ -12849,7 +13161,7 @@ export type PokemonSettingsV0836PokemonBoltund = S<
 			pokedexHeightM: 1;
 			pokedexWeightKg: 34;
 			pokemonId: "BOLTUND";
-			quickMoves: ["SPARK_FAST", "BITE_FAST"];
+			quickMoves: ["SPARK_FAST", "BITE_FAST", "VOLT_SWITCH_FAST"];
 			stats: {
 				baseAttack: 197;
 				baseDefense: 131;
@@ -12879,7 +13191,7 @@ export type PokemonSettingsV0836PokemonBoltundNormal = S<
 				cylinderHeightM: 1;
 				cylinderRadiusM: 1;
 			};
-			cinematicMoves: ["CRUNCH", "THUNDER"];
+			cinematicMoves: ["CRUNCH", "THUNDER", "DIG", "PSYCHIC_FANGS"];
 			encounter: {
 				attackProbability: 0.2;
 				bonusCandyCaptureReward: 2;
@@ -12909,7 +13221,7 @@ export type PokemonSettingsV0836PokemonBoltundNormal = S<
 			pokedexHeightM: 1;
 			pokedexWeightKg: 34;
 			pokemonId: "BOLTUND";
-			quickMoves: ["SPARK_FAST", "BITE_FAST"];
+			quickMoves: ["SPARK_FAST", "BITE_FAST", "VOLT_SWITCH_FAST"];
 			stats: {
 				baseAttack: 197;
 				baseDefense: 131;
@@ -15037,6 +15349,10 @@ export type PokemonSettingsElectricMasterfileEntry =
 	| PokemonSettingsV0025PokemonPikachuGotour2026B02
 	| PokemonSettingsV0025PokemonPikachuGotour2026C
 	| PokemonSettingsV0025PokemonPikachuGotour2026C02
+	| PokemonSettingsV0025PokemonPikachuGotour2027A
+	| PokemonSettingsV0025PokemonPikachuGotour2027A02
+	| PokemonSettingsV0025PokemonPikachuGotour2027B
+	| PokemonSettingsV0025PokemonPikachuGotour2027B02
 	| PokemonSettingsV0025PokemonPikachuHalloween2026
 	| PokemonSettingsV0025PokemonPikachuHorizons
 	| PokemonSettingsV0025PokemonPikachuJeju
