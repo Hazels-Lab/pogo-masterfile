@@ -310,7 +310,7 @@ export type PokemonSettingsV0008PokemonWartortle = S<
 			pokedexHeightM: 1;
 			pokedexWeightKg: 22.5;
 			pokemonId: "WARTORTLE";
-			quickMoves: ["WATER_GUN_FAST", "BITE_FAST"];
+			quickMoves: ["WATER_GUN_FAST", "BITE_FAST", "WATERFALL_FAST"];
 			shadow: {
 				purificationCandyNeeded: 3;
 				purificationStardustNeeded: 3000;
@@ -398,7 +398,7 @@ export type PokemonSettingsV0008PokemonWartortleNormal = S<
 			pokedexHeightM: 1;
 			pokedexWeightKg: 22.5;
 			pokemonId: "WARTORTLE";
-			quickMoves: ["WATER_GUN_FAST", "BITE_FAST"];
+			quickMoves: ["WATER_GUN_FAST", "BITE_FAST", "WATERFALL_FAST"];
 			shadow: {
 				purificationCandyNeeded: 3;
 				purificationStardustNeeded: 3000;
@@ -2306,6 +2306,7 @@ export type PokemonSettingsV0080PokemonSlowbro = S<
 					camera: {
 						cylinderHeightM: 2;
 					};
+					specialMove: "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO";
 					stats: {
 						baseAttack: 224;
 						baseDefense: 259;
@@ -2411,6 +2412,7 @@ export type PokemonSettingsV0080PokemonSlowbro2021 = S<
 					camera: {
 						cylinderHeightM: 2;
 					};
+					specialMove: "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO";
 					stats: {
 						baseAttack: 224;
 						baseDefense: 259;
@@ -2515,6 +2517,7 @@ export type PokemonSettingsV0080PokemonSlowbroNormal = S<
 					camera: {
 						cylinderHeightM: 2;
 					};
+					specialMove: "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO";
 					stats: {
 						baseAttack: 224;
 						baseDefense: 259;
@@ -4313,7 +4316,7 @@ export type PokemonSettingsV0121PokemonStarmie = S<
 				diskRadiusM: 0.7275;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["HYDRO_PUMP", "POWER_GEM", "PSYCHIC", "THUNDER", "ICE_BEAM", "PSYBEAM", "SURF", "AQUA_JET"];
+			cinematicMoves: ["HYDRO_PUMP", "POWER_GEM", "PSYCHIC", "THUNDER", "ICE_BEAM", "PSYBEAM", "SURF", "AQUA_JET", "TRIPLE_AXEL"];
 			eliteQuickMove: ["TACKLE_FAST"];
 			encounter: {
 				attackProbability: 0.1;
@@ -4421,7 +4424,7 @@ export type PokemonSettingsV0121PokemonStarmieNormal = S<
 				diskRadiusM: 0.7275;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["HYDRO_PUMP", "POWER_GEM", "PSYCHIC", "THUNDER", "ICE_BEAM", "PSYBEAM", "SURF", "AQUA_JET"];
+			cinematicMoves: ["HYDRO_PUMP", "POWER_GEM", "PSYCHIC", "THUNDER", "ICE_BEAM", "PSYBEAM", "SURF", "AQUA_JET", "TRIPLE_AXEL"];
 			eliteQuickMove: ["TACKLE_FAST"];
 			encounter: {
 				attackProbability: 0.1;
@@ -15816,7 +15819,7 @@ export type PokemonSettingsV0565PokemonCarracosta = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["SURF", "ANCIENT_POWER", "BODY_SLAM", "LIQUIDATION"];
+			cinematicMoves: ["SURF", "ANCIENT_POWER", "BODY_SLAM", "LIQUIDATION", "ROCK_SLIDE"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -15854,7 +15857,7 @@ export type PokemonSettingsV0565PokemonCarracosta = S<
 			pokedexHeightM: 1.2;
 			pokedexWeightKg: 81;
 			pokemonId: "CARRACOSTA";
-			quickMoves: ["WATER_GUN_FAST", "ROCK_THROW_FAST"];
+			quickMoves: ["WATER_GUN_FAST", "ROCK_THROW_FAST", "LOW_KICK_FAST"];
 			shadow: {
 				purificationCandyNeeded: 3;
 				purificationStardustNeeded: 3000;
@@ -15893,7 +15896,7 @@ export type PokemonSettingsV0565PokemonCarracostaNormal = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["SURF", "ANCIENT_POWER", "BODY_SLAM", "LIQUIDATION"];
+			cinematicMoves: ["SURF", "ANCIENT_POWER", "BODY_SLAM", "LIQUIDATION", "ROCK_SLIDE"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -15932,7 +15935,7 @@ export type PokemonSettingsV0565PokemonCarracostaNormal = S<
 			pokedexHeightM: 1.2;
 			pokedexWeightKg: 81;
 			pokemonId: "CARRACOSTA";
-			quickMoves: ["WATER_GUN_FAST", "ROCK_THROW_FAST"];
+			quickMoves: ["WATER_GUN_FAST", "ROCK_THROW_FAST", "LOW_KICK_FAST"];
 			shadow: {
 				purificationCandyNeeded: 3;
 				purificationStardustNeeded: 3000;
@@ -18237,6 +18240,8 @@ export type PokemonSettingsV0746PokemonWishiwashi = S<
 			buddyGroupNumber: 1;
 			buddyOffsetFemale: [0, 0, 0];
 			buddyOffsetMale: [0, 0, 0];
+			buddyPortraitOffset: [0, 0, -100];
+			buddyPortraitRotation: [0, -70, 0];
 			buddyScale: 19;
 			camera: {
 				cylinderGroundM: 0.15;
@@ -18260,13 +18265,27 @@ export type PokemonSettingsV0746PokemonWishiwashi = S<
 			};
 			familyId: "FAMILY_WISHIWASHI";
 			heightStdDev: 0.025;
-			ibfc: object;
+			ibfc: {
+				alternateForm: "WISHIWASHI_SCHOOL";
+				alternateToDefaultIbfcSettings: {
+					animationDurationTurns: 5;
+					animationPlayPoint: "BEFORE_CM_ATTACKER";
+					ibfcVfxKey: "ALTERNATE_TO_DEFAULT";
+				};
+				combatEnable: true;
+				defaultForm: "WISHIWASHI_SOLO";
+				defaultToAlternateIbfcSettings: {
+					animationDurationTurns: 5;
+					animationPlayPoint: "BEFORE_CM_ATTACKER";
+					ibfcVfxKey: "DEFAULT_TO_ALTERNATE";
+				};
+			};
 			isDeployable: true;
 			isTradable: true;
 			isTransferable: true;
 			kmBuddyDistance: 1;
-			modelHeight: 1;
-			modelScaleV2: 1;
+			modelHeight: 0.4;
+			modelScaleV2: 1.6;
 			pokedexHeightM: 0.2;
 			pokedexWeightKg: 0.3;
 			pokemonId: "WISHIWASHI";
@@ -18291,19 +18310,20 @@ export type PokemonSettingsV0746PokemonWishiwashiSchool = S<
 		{
 			breadTierGroup: "GROUP_3";
 			buddyGroupNumber: 3;
-			buddyOffsetFemale: [25, -50, -40];
-			buddyOffsetMale: [25, -50, -40];
-			buddyScale: 10;
-			buddySize: "BUDDY_BIG";
+			buddyOffsetFemale: [0, 0, 0];
+			buddyOffsetMale: [0, 0, 0];
+			buddyScale: 20;
 			camera: {
 				cylinderGroundM: 0.7;
 				cylinderHeightM: 5;
-				cylinderRadiusM: 5;
+				cylinderRadiusM: 4.5;
 			};
 			cinematicMoves: ["BRINE", "SURF", "AQUA_TAIL"];
+			combatOpponentFocusCameraAngle: [1, -0.9, 0];
+			combatPlayerFocusCameraAngle: [-4, -0.9, 0.8];
 			encounter: {
 				attackProbability: 0.1;
-				cameraDistance: 10;
+				cameraDistance: 6;
 				collisionHeadRadiusM: 1.5;
 				collisionHeightM: 5;
 				collisionRadiusM: 1.5;
@@ -18323,12 +18343,13 @@ export type PokemonSettingsV0746PokemonWishiwashiSchool = S<
 			isTradable: true;
 			isTransferable: true;
 			kmBuddyDistance: 1;
-			modelHeight: 1;
-			modelScaleV2: 1;
+			modelHeight: 3;
+			modelScaleV2: 0.455;
 			pokedexHeightM: 8.2;
 			pokedexWeightKg: 78.6;
 			pokemonId: "WISHIWASHI";
 			quickMoves: ["WATER_GUN_FAST", "WATERFALL_FAST", "IRON_TAIL_FAST"];
+			raidBossDistanceOffset: 10;
 			stats: {
 				baseAttack: 255;
 				baseDefense: 242;
@@ -18351,6 +18372,8 @@ export type PokemonSettingsV0746PokemonWishiwashiSolo = S<
 			buddyGroupNumber: 1;
 			buddyOffsetFemale: [0, 0, 0];
 			buddyOffsetMale: [0, 0, 0];
+			buddyPortraitOffset: [0, 0, -100];
+			buddyPortraitRotation: [0, -70, 0];
 			buddyScale: 19;
 			camera: {
 				cylinderGroundM: 0.15;
@@ -18380,8 +18403,8 @@ export type PokemonSettingsV0746PokemonWishiwashiSolo = S<
 			isTradable: true;
 			isTransferable: true;
 			kmBuddyDistance: 1;
-			modelHeight: 1;
-			modelScaleV2: 1;
+			modelHeight: 0.4;
+			modelScaleV2: 1.6;
 			pokedexHeightM: 0.2;
 			pokedexWeightKg: 0.3;
 			pokemonId: "WISHIWASHI";
@@ -18703,7 +18726,7 @@ export type PokemonSettingsV0771PokemonPyukumuku = S<
 			buddyGroupNumber: 2;
 			buddyOffsetFemale: [0, 0, 0];
 			buddyOffsetMale: [0, 0, 0];
-			buddyPortraitOffset: [5, -40, -175];
+			buddyPortraitOffset: [5, -5, -150];
 			buddyScale: 19;
 			camera: {
 				cylinderHeightM: 0.13;
@@ -18736,7 +18759,8 @@ export type PokemonSettingsV0771PokemonPyukumuku = S<
 			pokedexHeightM: 0.3;
 			pokedexWeightKg: 1.2;
 			pokemonId: "PYUKUMUKU";
-			quickMoves: ["COUNTER_FAST"];
+			quickMoves: ["COUNTER_FAST", "SOAK_FAST"];
+			raidBossDistanceOffset: 10;
 			stats: {
 				baseAttack: 97;
 				baseDefense: 224;
@@ -18759,7 +18783,7 @@ export type PokemonSettingsV0771PokemonPyukumukuNormal = S<
 			buddyGroupNumber: 2;
 			buddyOffsetFemale: [0, 0, 0];
 			buddyOffsetMale: [0, 0, 0];
-			buddyPortraitOffset: [5, -40, -175];
+			buddyPortraitOffset: [5, -5, -150];
 			buddyScale: 19;
 			camera: {
 				cylinderHeightM: 0.13;
@@ -18793,7 +18817,8 @@ export type PokemonSettingsV0771PokemonPyukumukuNormal = S<
 			pokedexHeightM: 0.3;
 			pokedexWeightKg: 1.2;
 			pokemonId: "PYUKUMUKU";
-			quickMoves: ["COUNTER_FAST"];
+			quickMoves: ["COUNTER_FAST", "SOAK_FAST"];
+			raidBossDistanceOffset: 10;
 			stats: {
 				baseAttack: 97;
 				baseDefense: 224;

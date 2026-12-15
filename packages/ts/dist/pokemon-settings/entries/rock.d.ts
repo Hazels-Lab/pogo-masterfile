@@ -361,7 +361,7 @@ export type PokemonSettingsV0075PokemonGravelerAlola = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 100;
-			cinematicMoves: ["THUNDERBOLT", "STONE_EDGE", "ROCK_BLAST"];
+			cinematicMoves: ["THUNDERBOLT", "STONE_EDGE", "ROCK_BLAST", "ROCK_SLIDE", "EARTH_POWER"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 5;
@@ -616,7 +616,7 @@ export type PokemonSettingsV0076PokemonGolemAlola = S<
 				diskRadiusM: 0.945;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["STONE_EDGE", "ROCK_BLAST", "WILD_CHARGE"];
+			cinematicMoves: ["STONE_EDGE", "ROCK_BLAST", "WILD_CHARGE", "ROCK_SLIDE", "BRICK_BREAK"];
 			eliteQuickMove: ["ROLLOUT_FAST"];
 			encounter: {
 				attackProbability: 0.1;
@@ -1105,7 +1105,7 @@ export type PokemonSettingsV0139PokemonOmastar = S<
 				diskRadiusM: 0.5625;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["ANCIENT_POWER", "HYDRO_PUMP", "ROCK_BLAST"];
+			cinematicMoves: ["ANCIENT_POWER", "HYDRO_PUMP", "ROCK_BLAST", "SCALD"];
 			eliteCinematicMove: ["ROCK_SLIDE"];
 			eliteQuickMove: ["ROCK_THROW_FAST"];
 			encounter: {
@@ -1184,7 +1184,7 @@ export type PokemonSettingsV0139PokemonOmastarNormal = S<
 				diskRadiusM: 0.5625;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["ANCIENT_POWER", "HYDRO_PUMP", "ROCK_BLAST"];
+			cinematicMoves: ["ANCIENT_POWER", "HYDRO_PUMP", "ROCK_BLAST", "SCALD"];
 			eliteCinematicMove: ["ROCK_SLIDE"];
 			eliteQuickMove: ["ROCK_THROW_FAST"];
 			encounter: {
@@ -1922,7 +1922,7 @@ export type PokemonSettingsV0185PokemonSudowoodo = S<
 			pokedexHeightM: 1.19;
 			pokedexWeightKg: 38;
 			pokemonId: "SUDOWOODO";
-			quickMoves: ["ROCK_THROW_FAST", "COUNTER_FAST"];
+			quickMoves: ["ROCK_THROW_FAST", "COUNTER_FAST", "LOW_KICK_FAST"];
 			shadow: {
 				purificationCandyNeeded: 5;
 				purificationStardustNeeded: 5000;
@@ -1992,7 +1992,7 @@ export type PokemonSettingsV0185PokemonSudowoodoNormal = S<
 			pokedexHeightM: 1.19;
 			pokedexWeightKg: 38;
 			pokemonId: "SUDOWOODO";
-			quickMoves: ["ROCK_THROW_FAST", "COUNTER_FAST"];
+			quickMoves: ["ROCK_THROW_FAST", "COUNTER_FAST", "LOW_KICK_FAST"];
 			shadow: {
 				purificationCandyNeeded: 5;
 				purificationStardustNeeded: 5000;
@@ -2062,7 +2062,7 @@ export type PokemonSettingsV0185PokemonSudowoodoWinter2025 = S<
 			pokedexHeightM: 1.19;
 			pokedexWeightKg: 38;
 			pokemonId: "SUDOWOODO";
-			quickMoves: ["ROCK_THROW_FAST", "COUNTER_FAST"];
+			quickMoves: ["ROCK_THROW_FAST", "COUNTER_FAST", "LOW_KICK_FAST"];
 			shadow: {
 				purificationCandyNeeded: 5;
 				purificationStardustNeeded: 5000;
@@ -3574,7 +3574,7 @@ export type PokemonSettingsV0348PokemonArmaldo = S<
 				diskRadiusM: 0.555;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["CROSS_POISON", "WATER_PULSE", "ROCK_BLAST", "LIQUIDATION"];
+			cinematicMoves: ["CROSS_POISON", "WATER_PULSE", "ROCK_BLAST", "LIQUIDATION", "ROCK_SLIDE"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 20;
@@ -3651,7 +3651,7 @@ export type PokemonSettingsV0348PokemonArmaldoNormal = S<
 				diskRadiusM: 0.555;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["CROSS_POISON", "WATER_PULSE", "ROCK_BLAST", "LIQUIDATION"];
+			cinematicMoves: ["CROSS_POISON", "WATER_PULSE", "ROCK_BLAST", "LIQUIDATION", "ROCK_SLIDE"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 20;
@@ -3730,7 +3730,7 @@ export type PokemonSettingsV0377PokemonRegirock = S<
 				diskRadiusM: 0.555;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["STONE_EDGE", "ZAP_CANNON", "FOCUS_BLAST"];
+			cinematicMoves: ["STONE_EDGE", "ZAP_CANNON", "FOCUS_BLAST", "METEOR_BEAM"];
 			eliteCinematicMove: ["EARTHQUAKE"];
 			encounter: {
 				attackProbability: 0.2;
@@ -3805,7 +3805,7 @@ export type PokemonSettingsV0377PokemonRegirockNormal = S<
 				diskRadiusM: 0.555;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["STONE_EDGE", "ZAP_CANNON", "FOCUS_BLAST"];
+			cinematicMoves: ["STONE_EDGE", "ZAP_CANNON", "FOCUS_BLAST", "METEOR_BEAM"];
 			eliteCinematicMove: ["EARTHQUAKE"];
 			encounter: {
 				attackProbability: 0.2;
@@ -6069,7 +6069,7 @@ export type PokemonSettingsV0696PokemonTyrunt = S<
 				cylinderHeightM: 1;
 				cylinderRadiusM: 0.75;
 			};
-			cinematicMoves: ["STOMP", "ANCIENT_POWER", "DRAGON_CLAW", "ROCK_TOMB"];
+			cinematicMoves: ["STOMP", "ANCIENT_POWER", "DRAGON_CLAW", "ROCK_TOMB", "PSYCHIC_FANGS"];
 			encounter: {
 				attackProbability: 0.7;
 				attackTimerS: 29;
@@ -6146,7 +6146,7 @@ export type PokemonSettingsV0696PokemonTyruntNormal = S<
 				cylinderHeightM: 1;
 				cylinderRadiusM: 0.75;
 			};
-			cinematicMoves: ["STOMP", "ANCIENT_POWER", "DRAGON_CLAW", "ROCK_TOMB"];
+			cinematicMoves: ["STOMP", "ANCIENT_POWER", "DRAGON_CLAW", "ROCK_TOMB", "PSYCHIC_FANGS"];
 			encounter: {
 				attackProbability: 0.7;
 				attackTimerS: 29;
@@ -9404,7 +9404,7 @@ export type PokemonSettingsV0934PokemonGarganacl = S<
 				cylinderHeightM: 2.24;
 				cylinderRadiusM: 0.935;
 			};
-			cinematicMoves: ["ROCK_BLAST", "ROCK_TOMB", "ANCIENT_POWER"];
+			cinematicMoves: ["ROCK_BLAST", "ROCK_TOMB", "ANCIENT_POWER", "DYNAMIC_PUNCH"];
 			encounter: {
 				attackProbability: 0.1;
 				bonusCandyCaptureReward: 7;
@@ -9460,7 +9460,7 @@ export type PokemonSettingsV0934PokemonGarganaclNormal = S<
 				cylinderHeightM: 2.24;
 				cylinderRadiusM: 0.935;
 			};
-			cinematicMoves: ["ROCK_BLAST", "ROCK_TOMB", "ANCIENT_POWER"];
+			cinematicMoves: ["ROCK_BLAST", "ROCK_TOMB", "ANCIENT_POWER", "DYNAMIC_PUNCH"];
 			encounter: {
 				attackProbability: 0.1;
 				bonusCandyCaptureReward: 7;

@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "dark", 15 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "dark", 16 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -127,7 +127,7 @@ export type CombatMoveV0367MoveBrutalSwing = S<
 		"COMBAT_V0367_MOVE_BRUTAL_SWING",
 		{
 			energyDelta: -35;
-			power: 55;
+			power: 60;
 			type: "POKEMON_TYPE_DARK";
 			uniqueId: "BRUTAL_SWING";
 			vfxName: "brutal_swing";
@@ -179,6 +179,18 @@ export type CombatMoveV0407MoveAuraWheelDark = S<
 		}
 	>
 >;
+export type CombatMoveV0613MoveMultiAttackDark = S<
+	CombatMove<
+		"COMBAT_V0613_MOVE_MULTI_ATTACK_DARK",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_DARK";
+			uniqueId: "MULTI_ATTACK_DARK";
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type CombatMoveV0615MoveKowtowCleave = S<
 	CombatMove<
 		"COMBAT_V0615_MOVE_KOWTOW_CLEAVE",
@@ -218,5 +230,6 @@ export type CombatMoveDarkMasterfileEntry =
 	| CombatMoveV0370MoveObstruct
 	| CombatMoveV0400MoveDarkestLariat
 	| CombatMoveV0407MoveAuraWheelDark
+	| CombatMoveV0613MoveMultiAttackDark
 	| CombatMoveV0615MoveKowtowCleave
 	| CombatMoveVmMoveTempEvolutionMegaV0229PokemonHoundoom;

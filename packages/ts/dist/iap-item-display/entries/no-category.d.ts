@@ -24,6 +24,40 @@ export type IapItemDisplayBundleEc600Rpp3 = S<
 		}
 	>
 >;
+export type IapItemDisplayDecember22026DeluxeEventPassTrackUnlock = S<
+	IapItemDisplay<
+		"december2_2026_deluxe_event_pass_track_unlock",
+		{
+			description: "deluxe_event_pass_track_unlock_description";
+			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg";
+			sku: "pgorelease.december2_2026_deluxe_event_pass_track_unlock";
+			skuDisableTime: "2026-12-14T20:00:00";
+			skuDisableTimeUtcMs: "1797278400000";
+			skuEnableTime: "2026-09-01T00:00:00";
+			skuEnableTimeUtcMs: "1788220800000";
+			sortOrder: 1;
+			title: "season_pass_premium_track_title_horizons_fall_2026";
+			useEnvironmentPrefix: true;
+		}
+	>
+>;
+export type IapItemDisplayDecember22026DeluxeEventPassTrackUnlockPlusPoints = S<
+	IapItemDisplay<
+		"december2_2026_deluxe_event_pass_track_unlock_plus_points",
+		{
+			description: "event_pass_plus_points_6_ranks_description";
+			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg";
+			sku: "pgorelease.december2_2026_deluxe_event_pass_track_unlock_plus_points";
+			skuDisableTime: "2026-12-14T20:00:00";
+			skuDisableTimeUtcMs: "1797278400000";
+			skuEnableTime: "2026-09-01T00:00:00";
+			skuEnableTimeUtcMs: "1788220800000";
+			sortOrder: 1;
+			title: "season_pass_premium_track_plus_six_ranks_title_horizons_fall_2026";
+			useEnvironmentPrefix: true;
+		}
+	>
+>;
 export type IapItemDisplayEventPassMonth1SeasonStoreRedirect = S<
 	IapItemDisplay<
 		"EVENT_PASS_MONTH1_SEASON_STORE_REDIRECT",
@@ -75,7 +109,24 @@ export type IapItemDisplayEventPassSeptember3EventStoreRedirect = S<
 		}
 	>
 >;
-export type IapItemDisplayMonth1DeluxeEventPassTrackUnlock = S<
+export type IapItemDisplayMonth1DeluxeEventPassTrackUnlock0 = S<
+	IapItemDisplay<
+		"month1_deluxe_event_pass_track_unlock",
+		{
+			description: "deluxe_event_pass_track_unlock_description";
+			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F913b0f4f_PGO-MCS_GO_Pass_December_2026_Timed_Incubator_1024x576.jpg";
+			sku: "pgorelease.month1_deluxe_event_pass_track_unlock";
+			skuDisableTime: "2027-01-07T20:00:00";
+			skuDisableTimeUtcMs: "1799352000000";
+			skuEnableTime: "2025-12-01T10:00:00";
+			skuEnableTimeUtcMs: "1764583200000";
+			sortOrder: 1;
+			title: "season_pass_premium_track_title_dec";
+			useEnvironmentPrefix: true;
+		}
+	>
+>;
+export type IapItemDisplayMonth1DeluxeEventPassTrackUnlock1 = S<
 	IapItemDisplay<
 		"MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK",
 		{
@@ -92,7 +143,24 @@ export type IapItemDisplayMonth1DeluxeEventPassTrackUnlock = S<
 		}
 	>
 >;
-export type IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints = S<
+export type IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints0 = S<
+	IapItemDisplay<
+		"month1_deluxe_event_pass_track_unlock_plus_points",
+		{
+			description: "deluxe_event_pass_track_unlock_plus_points_description";
+			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F913b0f4f_PGO-MCS_GO_Pass_December_2026_Timed_Incubator_1024x576.jpg";
+			sku: "pgorelease.month1_deluxe_event_pass_track_unlock_plus_points";
+			skuDisableTime: "2027-01-07T20:00:00";
+			skuDisableTimeUtcMs: "1799352000000";
+			skuEnableTime: "2025-12-01T10:00:00";
+			skuEnableTimeUtcMs: "1764583200000";
+			sortOrder: 1;
+			title: "season_pass_premium_track_plus_ten_ranks_title_dec";
+			useEnvironmentPrefix: true;
+		}
+	>
+>;
+export type IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints1 = S<
 	IapItemDisplay<
 		"MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS",
 		{
@@ -109,40 +177,6 @@ export type IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints = S<
 		}
 	>
 >;
-export type IapItemDisplayMonth3DeluxeEventPassTrackUnlock = S<
-	IapItemDisplay<
-		"month3_deluxe_event_pass_track_unlock",
-		{
-			description: "deluxe_event_pass_track_unlock_description";
-			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F25acca32_PGO-MCS_Ticket%20Art_Poke%CC%81Coin_1024x576.png";
-			sku: "pgorelease.month3_deluxe_event_pass_track_unlock";
-			skuDisableTime: "2026-12-03T10:00:00";
-			skuDisableTimeUtcMs: "1796292000000";
-			skuEnableTime: "2025-11-03T10:00:00";
-			skuEnableTimeUtcMs: "1762164000000";
-			sortOrder: 1;
-			title: "season_pass_premium_track_title_nov";
-			useEnvironmentPrefix: true;
-		}
-	>
->;
-export type IapItemDisplayMonth3DeluxeEventPassTrackUnlockPlusPoints = S<
-	IapItemDisplay<
-		"month3_deluxe_event_pass_track_unlock_plus_points",
-		{
-			description: "deluxe_event_pass_track_unlock_plus_points_description";
-			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F25acca32_PGO-MCS_Ticket%20Art_Poke%CC%81Coin_1024x576.png";
-			sku: "pgorelease.month3_deluxe_event_pass_track_unlock_plus_points";
-			skuDisableTime: "2026-12-03T10:00:00";
-			skuDisableTimeUtcMs: "1796292000000";
-			skuEnableTime: "2025-11-03T10:00:00";
-			skuEnableTimeUtcMs: "1762164000000";
-			sortOrder: 1;
-			title: "season_pass_premium_track_plus_ten_ranks_title_nov";
-			useEnvironmentPrefix: true;
-		}
-	>
->;
 export type IapItemDisplayMpReplenishRrp1 = S<
 	IapItemDisplay<
 		"mp_replenish_rrp.1",
@@ -156,40 +190,6 @@ export type IapItemDisplayMpReplenishRrp3 = S<
 		"mp_replenish_rrp.3",
 		{
 			sku: "mp_replenish_rrp.3";
-		}
-	>
->;
-export type IapItemDisplayNovember12026DeluxeEventPassTrackUnlock = S<
-	IapItemDisplay<
-		"november1_2026_deluxe_event_pass_track_unlock",
-		{
-			description: "deluxe_event_pass_track_unlock_description";
-			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F3b514292_PGO-MCS_S24_Finale_Key_Art_TICKET_v4_1024x576.jpg";
-			sku: "pgorelease.november1_2026_deluxe_event_pass_track_unlock";
-			skuDisableTime: "2026-12-02T20:00:00";
-			skuDisableTimeUtcMs: "1796241600000";
-			skuEnableTime: "2025-11-24T10:00:00";
-			skuEnableTimeUtcMs: "1763978400000";
-			sortOrder: 1;
-			title: "twilight_trails_finale_event_pass_deluxe_title";
-			useEnvironmentPrefix: true;
-		}
-	>
->;
-export type IapItemDisplayNovember12026DeluxeEventPassTrackUnlockPlusPoints = S<
-	IapItemDisplay<
-		"november1_2026_deluxe_event_pass_track_unlock_plus_points",
-		{
-			description: "event_pass_plus_points_6_ranks_description";
-			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F3b514292_PGO-MCS_S24_Finale_Key_Art_TICKET_v4_1024x576.jpg";
-			sku: "pgorelease.november1_2026_deluxe_event_pass_track_unlock_plus_points";
-			skuDisableTime: "2026-12-02T20:00:00";
-			skuDisableTimeUtcMs: "1796241600000";
-			skuEnableTime: "2025-11-24T10:00:00";
-			skuEnableTimeUtcMs: "1763978400000";
-			sortOrder: 1;
-			title: "twilight_trails_finale_event_pass_plus_six_levels_title";
-			useEnvironmentPrefix: true;
 		}
 	>
 >;
@@ -367,17 +367,17 @@ export type IapItemDisplaySeptember32026DeluxeEventPassTrackUnlockPlusPoints = S
 export type IapItemDisplayNoCategoryMasterfileEntry =
 	| IapItemDisplayBundleEc200Rpp1
 	| IapItemDisplayBundleEc600Rpp3
+	| IapItemDisplayDecember22026DeluxeEventPassTrackUnlock
+	| IapItemDisplayDecember22026DeluxeEventPassTrackUnlockPlusPoints
 	| IapItemDisplayEventPassMonth1SeasonStoreRedirect
 	| IapItemDisplayEventPassSeptember1EventStoreRedirect
 	| IapItemDisplayEventPassSeptember3EventStoreRedirect
-	| IapItemDisplayMonth1DeluxeEventPassTrackUnlock
-	| IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints
-	| IapItemDisplayMonth3DeluxeEventPassTrackUnlock
-	| IapItemDisplayMonth3DeluxeEventPassTrackUnlockPlusPoints
+	| IapItemDisplayMonth1DeluxeEventPassTrackUnlock0
+	| IapItemDisplayMonth1DeluxeEventPassTrackUnlock1
+	| IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints0
+	| IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints1
 	| IapItemDisplayMpReplenishRrp1
 	| IapItemDisplayMpReplenishRrp3
-	| IapItemDisplayNovember12026DeluxeEventPassTrackUnlock
-	| IapItemDisplayNovember12026DeluxeEventPassTrackUnlockPlusPoints
 	| IapItemDisplayOctober12026DeluxeEventPassTrackUnlock
 	| IapItemDisplayOctober12026DeluxeEventPassTrackUnlockPlusPoints
 	| IapItemDisplayOctober12026DeluxeEventPassTrackUnlockRedirect

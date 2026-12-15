@@ -113,6 +113,7 @@ const (
 	SingletonsTemplateIDPrimalEvoSettings                       SingletonsTemplateID = "PRIMAL_EVO_SETTINGS"
 	SingletonsTemplateIDPtcOauthSettings                        SingletonsTemplateID = "PTC_OAUTH_SETTINGS"
 	SingletonsTemplateIDQuestDialogueInboxSettings              SingletonsTemplateID = "QUEST_DIALOGUE_INBOX_SETTINGS"
+	SingletonsTemplateIDQuestSharedSettings                     SingletonsTemplateID = "QUEST_SHARED_SETTINGS"
 	SingletonsTemplateIDRaidClientSettings                      SingletonsTemplateID = "RAID_CLIENT_SETTINGS"
 	SingletonsTemplateIDRaidEntryCostSettings                   SingletonsTemplateID = "RAID_ENTRY_COST_SETTINGS"
 	SingletonsTemplateIDRaidLobbyCounterSettings                SingletonsTemplateID = "RAID_LOBBY_COUNTER_SETTINGS"
@@ -262,6 +263,7 @@ var SingletonsTemplateIDValues = [...]SingletonsTemplateID{
 	SingletonsTemplateIDPrimalEvoSettings,
 	SingletonsTemplateIDPtcOauthSettings,
 	SingletonsTemplateIDQuestDialogueInboxSettings,
+	SingletonsTemplateIDQuestSharedSettings,
 	SingletonsTemplateIDRaidClientSettings,
 	SingletonsTemplateIDRaidEntryCostSettings,
 	SingletonsTemplateIDRaidLobbyCounterSettings,

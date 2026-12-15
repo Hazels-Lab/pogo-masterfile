@@ -2160,7 +2160,7 @@ export type PokemonSettingsV0297PokemonHariyama = S<
 				diskRadiusM: 0.555;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["HEAVY_SLAM", "CLOSE_COMBAT", "DYNAMIC_PUNCH", "SUPER_POWER", "UPPER_HAND"];
+			cinematicMoves: ["HEAVY_SLAM", "CLOSE_COMBAT", "DYNAMIC_PUNCH", "SUPER_POWER", "UPPER_HAND", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.2;
 				attackTimerS: 20;
@@ -2236,7 +2236,7 @@ export type PokemonSettingsV0297PokemonHariyamaNormal = S<
 				diskRadiusM: 0.555;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["HEAVY_SLAM", "CLOSE_COMBAT", "DYNAMIC_PUNCH", "SUPER_POWER", "UPPER_HAND"];
+			cinematicMoves: ["HEAVY_SLAM", "CLOSE_COMBAT", "DYNAMIC_PUNCH", "SUPER_POWER", "UPPER_HAND", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.2;
 				attackTimerS: 20;

@@ -91,6 +91,8 @@ const (
 	ItemSettingsTemplateIDItemEventTicketS24Sep26Catch           ItemSettingsTemplateID = "ITEM_EVENT_TICKET_S24_SEP_26_CATCH"
 	ItemSettingsTemplateIDItemEventTicketS25202601               ItemSettingsTemplateID = "ITEM_EVENT_TICKET_S25_2026_01"
 	ItemSettingsTemplateIDItemEventTicketS25202602               ItemSettingsTemplateID = "ITEM_EVENT_TICKET_S25_2026_02"
+	ItemSettingsTemplateIDItemEventTicketS25202603               ItemSettingsTemplateID = "ITEM_EVENT_TICKET_S25_2026_03"
+	ItemSettingsTemplateIDItemEventTicketS25202604               ItemSettingsTemplateID = "ITEM_EVENT_TICKET_S25_2026_04"
 	ItemSettingsTemplateIDItemEventTicketS25202616               ItemSettingsTemplateID = "ITEM_EVENT_TICKET_S25_2026_16"
 	ItemSettingsTemplateIDItemEvergreenTicket                    ItemSettingsTemplateID = "ITEM_EVERGREEN_TICKET"
 	ItemSettingsTemplateIDItemEvergreenTicketToGift              ItemSettingsTemplateID = "ITEM_EVERGREEN_TICKET_TO_GIFT"
@@ -126,6 +128,23 @@ const (
 	ItemSettingsTemplateIDItemMaxBoost                           ItemSettingsTemplateID = "ITEM_MAX_BOOST"
 	ItemSettingsTemplateIDItemMaxPotion                          ItemSettingsTemplateID = "ITEM_MAX_POTION"
 	ItemSettingsTemplateIDItemMaxRevive                          ItemSettingsTemplateID = "ITEM_MAX_REVIVE"
+	ItemSettingsTemplateIDItemMemoryShardBug                     ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_BUG"
+	ItemSettingsTemplateIDItemMemoryShardDark                    ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_DARK"
+	ItemSettingsTemplateIDItemMemoryShardDragon                  ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_DRAGON"
+	ItemSettingsTemplateIDItemMemoryShardElectric                ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_ELECTRIC"
+	ItemSettingsTemplateIDItemMemoryShardFairy                   ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_FAIRY"
+	ItemSettingsTemplateIDItemMemoryShardFighting                ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_FIGHTING"
+	ItemSettingsTemplateIDItemMemoryShardFire                    ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_FIRE"
+	ItemSettingsTemplateIDItemMemoryShardFlying                  ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_FLYING"
+	ItemSettingsTemplateIDItemMemoryShardGhost                   ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_GHOST"
+	ItemSettingsTemplateIDItemMemoryShardGrass                   ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_GRASS"
+	ItemSettingsTemplateIDItemMemoryShardGround                  ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_GROUND"
+	ItemSettingsTemplateIDItemMemoryShardIce                     ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_ICE"
+	ItemSettingsTemplateIDItemMemoryShardPoison                  ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_POISON"
+	ItemSettingsTemplateIDItemMemoryShardPsychic                 ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_PSYCHIC"
+	ItemSettingsTemplateIDItemMemoryShardRock                    ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_ROCK"
+	ItemSettingsTemplateIDItemMemoryShardSteel                   ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_STEEL"
+	ItemSettingsTemplateIDItemMemoryShardWater                   ItemSettingsTemplateID = "ITEM_MEMORY_SHARD_WATER"
 	ItemSettingsTemplateIDItemMetalCoat                          ItemSettingsTemplateID = "ITEM_METAL_COAT"
 	ItemSettingsTemplateIDItemMoveRerollEliteFastAttack          ItemSettingsTemplateID = "ITEM_MOVE_REROLL_ELITE_FAST_ATTACK"
 	ItemSettingsTemplateIDItemMoveRerollEliteSpecialAttack       ItemSettingsTemplateID = "ITEM_MOVE_REROLL_ELITE_SPECIAL_ATTACK"
@@ -274,6 +293,8 @@ var ItemSettingsTemplateIDValues = [...]ItemSettingsTemplateID{
 	ItemSettingsTemplateIDItemEventTicketS24Sep26Catch,
 	ItemSettingsTemplateIDItemEventTicketS25202601,
 	ItemSettingsTemplateIDItemEventTicketS25202602,
+	ItemSettingsTemplateIDItemEventTicketS25202603,
+	ItemSettingsTemplateIDItemEventTicketS25202604,
 	ItemSettingsTemplateIDItemEventTicketS25202616,
 	ItemSettingsTemplateIDItemEvergreenTicket,
 	ItemSettingsTemplateIDItemEvergreenTicketToGift,
@@ -309,6 +330,23 @@ var ItemSettingsTemplateIDValues = [...]ItemSettingsTemplateID{
 	ItemSettingsTemplateIDItemMaxBoost,
 	ItemSettingsTemplateIDItemMaxPotion,
 	ItemSettingsTemplateIDItemMaxRevive,
+	ItemSettingsTemplateIDItemMemoryShardBug,
+	ItemSettingsTemplateIDItemMemoryShardDark,
+	ItemSettingsTemplateIDItemMemoryShardDragon,
+	ItemSettingsTemplateIDItemMemoryShardElectric,
+	ItemSettingsTemplateIDItemMemoryShardFairy,
+	ItemSettingsTemplateIDItemMemoryShardFighting,
+	ItemSettingsTemplateIDItemMemoryShardFire,
+	ItemSettingsTemplateIDItemMemoryShardFlying,
+	ItemSettingsTemplateIDItemMemoryShardGhost,
+	ItemSettingsTemplateIDItemMemoryShardGrass,
+	ItemSettingsTemplateIDItemMemoryShardGround,
+	ItemSettingsTemplateIDItemMemoryShardIce,
+	ItemSettingsTemplateIDItemMemoryShardPoison,
+	ItemSettingsTemplateIDItemMemoryShardPsychic,
+	ItemSettingsTemplateIDItemMemoryShardRock,
+	ItemSettingsTemplateIDItemMemoryShardSteel,
+	ItemSettingsTemplateIDItemMemoryShardWater,
 	ItemSettingsTemplateIDItemMetalCoat,
 	ItemSettingsTemplateIDItemMoveRerollEliteFastAttack,
 	ItemSettingsTemplateIDItemMoveRerollEliteSpecialAttack,

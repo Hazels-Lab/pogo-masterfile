@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "fire", 31 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "fire", 32 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -528,6 +528,23 @@ export type MoveSettingsV0493MovePyroball = S<
 		}
 	>
 >;
+export type MoveSettingsV0606MoveMultiAttackFire = S<
+	MoveSettings<
+		"V0606_MOVE_MULTI_ATTACK_FIRE",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: "MULTI_ATTACK_FIRE";
+			pokemonType: "POKEMON_TYPE_FIRE";
+			power: 125;
+			vfxName: "techno_blast_burn";
+		}
+	>
+>;
 export type MoveSettingsVmMoveTempEvolutionMegaV0655PokemonDelphox = S<
 	MoveSettings<
 		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0655_POKEMON_DELPHOX",
@@ -649,6 +666,7 @@ export type MoveSettingsFireMasterfileEntry =
 	| MoveSettingsV0468MoveTorchSong
 	| MoveSettingsV0491MoveMindBlown
 	| MoveSettingsV0493MovePyroball
+	| MoveSettingsV0606MoveMultiAttackFire
 	| MoveSettingsVmMoveTempEvolutionMegaV0655PokemonDelphox
 	| MoveSettingsVnBm001
 	| MoveSettingsVnBm019

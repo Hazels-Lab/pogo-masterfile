@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "megaEvoLevelSettings", 158 entries (structural types).
+// Generated from Pokémon GO masterfile — group "megaEvoLevelSettings", 159 entries (structural types).
 
 import type { W } from "../_utils";
 
