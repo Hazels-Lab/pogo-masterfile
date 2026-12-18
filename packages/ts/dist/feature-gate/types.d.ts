@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "featureGate", 159 entries (structural types).
+// Generated from Pokémon GO masterfile — group "featureGate", 224 entries (structural types).
 
 import type { W } from "../_utils";
 
@@ -6,15 +6,14 @@ export interface FeatureGate<TemplateID extends string = string, TData extends F
 	templateId: TemplateID;
 	data: {
 		templateId: TemplateID;
-		featureGate: TData & {
-			rolloutPercentage: 100;
-		};
+		featureGate: TData;
 	};
 }
 export type FeatureGateType = W<FeatureGate>;
 
 export interface FeatureGateData {
-	minClientVersion?: "0.429.0";
+	minClientVersion?: "0.429.0" | "0.437.0" | "0.439.0";
+	rolloutPercentage: number;
 	status: number;
 	subFeatureGateList?: Array<{
 		name:
@@ -39,15 +38,28 @@ export interface FeatureGateData {
 			| "BACKGROUNDS_RENDERER_SPECIAL_BACKGROUND_OWN_PROFILE_SUB_FEATURE_GATE"
 			| "BACKGROUNDS_SETTINGS_TOGGLE_SUB_FEATURE_GATE"
 			| "COMBAT"
+			| "CONSOLIDATE"
 			| "CUTSCENE_HIDDEN_POKEMON_RESTORE_SUB_FEATURE_GATE"
 			| "DESTROY_UI_WIDGET_GAMEOBJECTS_SUB_GATE"
 			| "DETAIL_RENDERER_DUPLICATE_MODELS_SUB_FEATURE_GATE"
 			| "FIELD_EFFECT_FTUE_DEFERRAL_SUB_FEATURE_GATE"
+			| "FORT_DETAILS_SUB_FEATURE_GATE"
+			| "GARBAGE_COLLECT_INCREMENTAL_ENCOUNTER"
+			| "GARBAGE_COLLECT_INCREMENTAL_MAX_FRAMES"
+			| "GARBAGE_COLLECT_INCREMENTAL_TODAY_VIEW"
+			| "GET_MAP_FORTS_SUB_FEATURE_GATE"
+			| "GET_MAP_OBJECTS_SUB_FEATURE_GATE"
+			| "GET_ROUTES_SUB_FEATURE_GATE"
+			| "GET_STATION_INFO_SUB_FEATURE_GATE"
 			| "GYM_DEFAULT"
 			| "GYM_RAID"
 			| "INVITE_BY_CODE"
 			| "INVITE_FRIENDS"
 			| "MAP_FOLLOWER_LEFTOVER_CHARACTER_SUB_FEATURE_GATE"
+			| "MEMORY_CLEANUP_ENCOUNTER"
+			| "MEMORY_CLEANUP_MAP"
+			| "MEMORY_CLEANUP_QUESTS"
+			| "MEP_RAID_BATTLE_SUB_GATE"
 			| "OVERLAY_CUTOUT_ON_SCREEN_SUB_FEATURE_GATE"
 			| "PLAY_POKEMON_STACKED_CHARACTER_SUB_FEATURE_GATE"
 			| "RAID_LOBBY_ALL_READY_CATCHUP_SUB_FEATURE_GATE"

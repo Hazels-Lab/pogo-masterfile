@@ -5,11 +5,11 @@ package event_pass_settings
 type EventPassSettingsTemplateID string
 
 const (
-	EventPassSettingsTemplateIDEventPassNovember2026Season       EventPassSettingsTemplateID = "EVENT_PASS_NOVEMBER2026_SEASON"
-	EventPassSettingsTemplateIDEventPassTwilightTrailsFinale2026 EventPassSettingsTemplateID = "EVENT_PASS_TWILIGHT_TRAILS_FINALE_2026"
+	EventPassSettingsTemplateIDEventPassDecember2026Season     EventPassSettingsTemplateID = "EVENT_PASS_DECEMBER2026_SEASON"
+	EventPassSettingsTemplateIDEventPassSynapseWinter2027Event EventPassSettingsTemplateID = "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT"
 )
 
 var EventPassSettingsTemplateIDValues = [...]EventPassSettingsTemplateID{
-	EventPassSettingsTemplateIDEventPassNovember2026Season,
-	EventPassSettingsTemplateIDEventPassTwilightTrailsFinale2026,
+	EventPassSettingsTemplateIDEventPassDecember2026Season,
+	EventPassSettingsTemplateIDEventPassSynapseWinter2027Event,
 }

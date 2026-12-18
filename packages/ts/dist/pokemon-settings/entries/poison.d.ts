@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "pokemonSettings", split "poison", 96 entries.
+// Generated from Pokémon GO masterfile — group "pokemonSettings", split "poison", 98 entries.
 
 import type { S } from "../../_utils";
 import type { PokemonSettings } from "../types";
@@ -3089,6 +3089,90 @@ export type PokemonSettingsV0194PokemonWooperPaldea = S<
 			evolutionPips: 1;
 			familyId: "FAMILY_WOOPER";
 			form: "WOOPER_PALDEA";
+			heightStdDev: 0.05125;
+			ibfc: object;
+			isDeployable: true;
+			isTradable: true;
+			isTransferable: true;
+			kmBuddyDistance: 3;
+			modelHeight: 0.4;
+			modelScale: 1.48;
+			modelScaleV2: 1.1;
+			pokedexHeightM: 0.41;
+			pokedexWeightKg: 11;
+			pokemonId: "WOOPER";
+			quickMoves: ["POISON_JAB_FAST", "MUD_SHOT_FAST"];
+			shadow: {
+				purificationCandyNeeded: 3;
+				purificationStardustNeeded: 3000;
+				purifiedChargeMove: "RETURN";
+				shadowChargeMove: "FRUSTRATION";
+			};
+			stats: {
+				baseAttack: 75;
+				baseDefense: 66;
+				baseStamina: 146;
+			};
+			thirdMove: {
+				candyToUnlock: 50;
+				stardustToUnlock: 50000;
+			};
+			type: "POKEMON_TYPE_POISON";
+			type2: "POKEMON_TYPE_GROUND";
+			weightStdDev: 1.375;
+		}
+	>
+>;
+export type PokemonSettingsV0194PokemonWooperPaldeaWinter202601 = S<
+	PokemonSettings<
+		"V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01",
+		{
+			animationTime: [1.3333, 0.6667, 1.6667, 2, 0, 2, 3, 3];
+			breadTierGroup: "GROUP_2";
+			buddyGroupNumber: 2;
+			buddyOffsetFemale: [0, 0, 0];
+			buddyOffsetMale: [0, 0, 0];
+			buddyScale: 19;
+			camera: {
+				cylinderHeightM: 0.4;
+				cylinderRadiusM: 0.3;
+				diskRadiusM: 0.555;
+				shoulderModeScale: 0.5;
+			};
+			candyToEvolve: 50;
+			cinematicMoves: ["SLUDGE_WAVE", "DIG", "BODY_SLAM"];
+			disableTransferToPokemonHome: true;
+			encounter: {
+				attackProbability: 0.05;
+				attackTimerS: 20;
+				cameraDistance: 3.375;
+				collisionHeadRadiusM: 0.2;
+				collisionHeightM: 0.5;
+				collisionRadiusM: 0.15;
+				dodgeDistance: 1;
+				dodgeDurationS: 1;
+				dodgeProbability: 0.1;
+				jumpTimeS: 1.2;
+				maxPokemonActionFrequencyS: 1.6;
+				minPokemonActionFrequencyS: 0.2;
+				movementTimerS: 11;
+				movementType: "MOVEMENT_JUMP";
+				shadowAttackProbability: 0.7;
+				shadowBaseCaptureRate: 0.4;
+				shadowDodgeProbability: 0.2;
+			};
+			evolutionBranch: [
+				{
+					candyCost: 50;
+					candyCostPurified: 45;
+					evolution: "CLODSIRE";
+					form: "CLODSIRE_WINTER_2026_01";
+				},
+			];
+			evolutionIds: ["CLODSIRE"];
+			evolutionPips: 1;
+			familyId: "FAMILY_WOOPER";
+			form: "WOOPER_PALDEA_WINTER_2026_01";
 			heightStdDev: 0.05125;
 			ibfc: object;
 			isDeployable: true;
@@ -6548,6 +6632,70 @@ export type PokemonSettingsV0980PokemonClodsireNormal = S<
 		}
 	>
 >;
+export type PokemonSettingsV0980PokemonClodsireWinter202601 = S<
+	PokemonSettings<
+		"V0980_POKEMON_CLODSIRE_WINTER_2026_01",
+		{
+			breadTierGroup: "GROUP_2";
+			buddyGroupNumber: 3;
+			buddyPortraitOffset: [-140, 0, 0];
+			buddyScale: 19;
+			buddySize: "BUDDY_BIG";
+			camera: {
+				cylinderHeightM: 0.8;
+				cylinderRadiusM: 1.6;
+			};
+			cinematicMoves: ["SLUDGE_BOMB", "EARTHQUAKE", "STONE_EDGE", "ACID_SPRAY", "WATER_PULSE"];
+			disableTransferToPokemonHome: true;
+			eliteCinematicMove: ["MEGAHORN"];
+			encounter: {
+				attackProbability: 0.05;
+				bonusCandyCaptureReward: 2;
+				bonusStardustCaptureReward: 200;
+				bonusXlCandyCaptureReward: 1;
+				cameraDistance: 4.5;
+				collisionHeadRadiusM: 0.6;
+				collisionHeightM: 0.4;
+				collisionRadiusM: 0.4;
+				dodgeDistance: 1;
+				dodgeDurationS: 1;
+				dodgeProbability: 0.1;
+				jumpTimeS: 1.2;
+				maxPokemonActionFrequencyS: 1.6;
+				minPokemonActionFrequencyS: 0.2;
+				movementType: "MOVEMENT_JUMP";
+			};
+			familyId: "FAMILY_WOOPER";
+			form: "CLODSIRE_WINTER_2026_01";
+			heightStdDev: 0.225;
+			ibfc: object;
+			isDeployable: true;
+			isTradable: true;
+			isTransferable: true;
+			kmBuddyDistance: 3;
+			modelHeight: 2;
+			modelScaleV2: 1;
+			parentPokemonId: "WOOPER";
+			pokedexHeightM: 1.8;
+			pokedexWeightKg: 223;
+			pokemonId: "CLODSIRE";
+			quickMoves: ["POISON_STING_FAST", "MUD_SHOT_FAST"];
+			raidBossDistanceOffset: 3;
+			stats: {
+				baseAttack: 127;
+				baseDefense: 151;
+				baseStamina: 277;
+			};
+			thirdMove: {
+				candyToUnlock: 50;
+				stardustToUnlock: 50000;
+			};
+			type: "POKEMON_TYPE_POISON";
+			type2: "POKEMON_TYPE_GROUND";
+			weightStdDev: 27.875;
+		}
+	>
+>;
 export type PokemonSettingsV1014PokemonOkidogi = S<
 	PokemonSettings<
 		"V1014_POKEMON_OKIDOGI",
@@ -6882,6 +7030,7 @@ export type PokemonSettingsPoisonMasterfileEntry =
 	| PokemonSettingsV0169PokemonCrobatHalloween202601
 	| PokemonSettingsV0169PokemonCrobatNormal
 	| PokemonSettingsV0194PokemonWooperPaldea
+	| PokemonSettingsV0194PokemonWooperPaldeaWinter202601
 	| PokemonSettingsV0199PokemonSlowkingGalarian
 	| PokemonSettingsV0316PokemonGulpin
 	| PokemonSettingsV0316PokemonGulpinNormal
@@ -6932,6 +7081,7 @@ export type PokemonSettingsPoisonMasterfileEntry =
 	| PokemonSettingsV0945PokemonGrafaiaiNormal
 	| PokemonSettingsV0980PokemonClodsire
 	| PokemonSettingsV0980PokemonClodsireNormal
+	| PokemonSettingsV0980PokemonClodsireWinter202601
 	| PokemonSettingsV1014PokemonOkidogi
 	| PokemonSettingsV1014PokemonOkidogiNormal
 	| PokemonSettingsV1015PokemonMunkidori

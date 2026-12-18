@@ -169,7 +169,7 @@ export type PokemonSettingsV0036PokemonClefable = S<
 				diskRadiusM: 1.1681;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["DAZZLING_GLEAM", "PSYCHIC", "MOONBLAST", "METEOR_MASH", "SWIFT", "DRAINING_KISS"];
+			cinematicMoves: ["DAZZLING_GLEAM", "PSYCHIC", "MOONBLAST", "METEOR_MASH", "SWIFT", "DRAINING_KISS", "MYSTICAL_FIRE"];
 			eliteQuickMove: ["POUND_FAST"];
 			encounter: {
 				attackProbability: 0.1;
@@ -268,7 +268,7 @@ export type PokemonSettingsV0036PokemonClefableNormal = S<
 				diskRadiusM: 1.1681;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["DAZZLING_GLEAM", "PSYCHIC", "MOONBLAST", "METEOR_MASH", "SWIFT", "DRAINING_KISS"];
+			cinematicMoves: ["DAZZLING_GLEAM", "PSYCHIC", "MOONBLAST", "METEOR_MASH", "SWIFT", "DRAINING_KISS", "MYSTICAL_FIRE"];
 			eliteQuickMove: ["POUND_FAST"];
 			encounter: {
 				attackProbability: 0.1;
