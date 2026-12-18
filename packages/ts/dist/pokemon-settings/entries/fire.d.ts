@@ -8426,7 +8426,7 @@ export type PokemonSettingsV0667PokemonLitleo = S<
 				cylinderHeightM: 0.67;
 				cylinderRadiusM: 0.275;
 			};
-			cinematicMoves: ["FLAME_CHARGE", "FLAMETHROWER", "CRUNCH"];
+			cinematicMoves: ["FLAME_CHARGE", "FLAMETHROWER", "CRUNCH", "SWIFT"];
 			encounter: {
 				attackProbability: 0.4;
 				attackTimerS: 29;
@@ -8500,7 +8500,7 @@ export type PokemonSettingsV0667PokemonLitleoNormal = S<
 				cylinderHeightM: 0.67;
 				cylinderRadiusM: 0.275;
 			};
-			cinematicMoves: ["FLAME_CHARGE", "FLAMETHROWER", "CRUNCH"];
+			cinematicMoves: ["FLAME_CHARGE", "FLAMETHROWER", "CRUNCH", "SWIFT"];
 			encounter: {
 				attackProbability: 0.4;
 				attackTimerS: 29;
@@ -8571,7 +8571,7 @@ export type PokemonSettingsV0668PokemonPyroar = S<
 				cylinderHeightM: 0.4;
 				cylinderRadiusM: 0.25;
 			};
-			cinematicMoves: ["FLAME_CHARGE", "SOLAR_BEAM", "DARK_PULSE", "OVERHEAT"];
+			cinematicMoves: ["FLAME_CHARGE", "SOLAR_BEAM", "DARK_PULSE", "OVERHEAT", "SWIFT"];
 			encounter: {
 				attackProbability: 0.4;
 				attackTimerS: 29;
@@ -8634,7 +8634,7 @@ export type PokemonSettingsV0668PokemonPyroarFemale = S<
 				cylinderHeightM: 1.7;
 				cylinderRadiusM: 0.35;
 			};
-			cinematicMoves: ["FLAME_CHARGE", "SOLAR_BEAM", "DARK_PULSE", "OVERHEAT"];
+			cinematicMoves: ["FLAME_CHARGE", "SOLAR_BEAM", "DARK_PULSE", "OVERHEAT", "SWIFT"];
 			encounter: {
 				attackProbability: 0.4;
 				attackTimerS: 29;
@@ -8700,7 +8700,7 @@ export type PokemonSettingsV0668PokemonPyroarNormal = S<
 				cylinderHeightM: 1.8;
 				cylinderRadiusM: 0.53;
 			};
-			cinematicMoves: ["FLAME_CHARGE", "SOLAR_BEAM", "DARK_PULSE", "OVERHEAT"];
+			cinematicMoves: ["FLAME_CHARGE", "SOLAR_BEAM", "DARK_PULSE", "OVERHEAT", "SWIFT"];
 			encounter: {
 				attackProbability: 0.4;
 				attackTimerS: 29;

@@ -52,6 +52,7 @@ import type {
 	EncounterSettings,
 	ErrorReportingSettings,
 	EventMapRefreshSettings,
+	EventPassSettings,
 	EventPlannerPopularNotificationSettings,
 	ExternalAddressableAssetsSettings,
 	FeatureUnlockLevelSettings,
@@ -110,6 +111,7 @@ import type {
 	PrimalEvoSettings,
 	PtcOauthSettings,
 	QuestDialogueInboxSettings,
+	QuestSharedSettings,
 	RaidEntryCostSettings,
 	RaidLobbyCounterSettings,
 	RaidSettings,
@@ -200,6 +202,7 @@ export interface SingletonsLookup {
 	EGG_HATCH_IMPROVEMENTS_SETTINGS: EggHatchImprovementsSettings;
 	ENCOUNTER_SETTINGS: EncounterSettings;
 	ERROR_REPORTING_SETTINGS_PRE_LOGIN: ErrorReportingSettings;
+	EVENT_PASS_DECEMBER2026_SEASON: EventPassSettings;
 	EVENT_PLANNER_POPULAR_RAID_RSVP_SETTINGS: EventPlannerPopularNotificationSettings;
 	EVENT_PLANNER_SETTINGS: PlannerSettings;
 	EVENT_SERVER_SETTINGS: EventMapRefreshSettings;
@@ -258,6 +261,7 @@ export interface SingletonsLookup {
 	PRIMAL_EVO_SETTINGS: PrimalEvoSettings;
 	PTC_OAUTH_SETTINGS: PtcOauthSettings;
 	QUEST_DIALOGUE_INBOX_SETTINGS: QuestDialogueInboxSettings;
+	QUEST_SHARED_SETTINGS: QuestSharedSettings;
 	RAID_CLIENT_SETTINGS: RaidSettings;
 	RAID_ENTRY_COST_SETTINGS: RaidEntryCostSettings;
 	RAID_LOBBY_COUNTER_SETTINGS: RaidLobbyCounterSettings;

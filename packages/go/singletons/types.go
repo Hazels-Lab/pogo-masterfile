@@ -828,6 +828,61 @@ type EventMapRefreshSettings struct {
 	EventServerSettingsHash string `json:"eventServerSettingsHash"`
 }
 
+type EventPassSettingsBonusBoxes struct {
+	IconType string `json:"iconType"`
+	Quantity uint64 `json:"quantity"`
+	Text     string `json:"text"`
+}
+
+type EventPassSettingsEventPassTrackUpgradeDescriptions struct {
+	DetailsLinkKey                    string    `json:"detailsLinkKey"`
+	EventDurationKey                  string    `json:"eventDurationKey"`
+	EventPassTrackToUpgradeTo         string    `json:"eventPassTrackToUpgradeTo"`
+	PassTrackUpgradeHeaderDescription string    `json:"passTrackUpgradeHeaderDescription"`
+	RanksToHighlightRewards           [3]uint64 `json:"ranksToHighlightRewards"`
+	TrackUnlockImageUrl               string    `json:"trackUnlockImageUrl"`
+	TrackUnlockPlusPointsImageUrl     string    `json:"trackUnlockPlusPointsImageUrl"`
+	TrackUnlockPlusPointsSkuId        string    `json:"trackUnlockPlusPointsSkuId"`
+	TrackUnlockSkuId                  string    `json:"trackUnlockSkuId"`
+	UpgradeDescriptionKey             string    `json:"upgradeDescriptionKey"`
+}
+
+type EventPassSettingsEventPassDisplaySettings struct {
+	BonusBoxes                        [3]EventPassSettingsBonusBoxes                        `json:"bonusBoxes"`
+	EventPassTitleKey                 string                                                `json:"eventPassTitleKey"`
+	EventPassTrackUpgradeDescriptions [1]EventPassSettingsEventPassTrackUpgradeDescriptions `json:"eventPassTrackUpgradeDescriptions"`
+	HeaderIconUrl                     string                                                `json:"headerIconUrl"`
+	PremiumRewardBannerBottom         string                                                `json:"premiumRewardBannerBottom"`
+	PremiumRewardBannerImageUrl       string                                                `json:"premiumRewardBannerImageUrl"`
+	PremiumRewardBannerMiddle         string                                                `json:"premiumRewardBannerMiddle"`
+	PremiumRewardBannerTop            string                                                `json:"premiumRewardBannerTop"`
+	PremiumRewardsDescription         string                                                `json:"premiumRewardsDescription"`
+	SectionDisplayPriority            uint64                                                `json:"sectionDisplayPriority"`
+	TodayViewSection                  string                                                `json:"todayViewSection"`
+}
+
+type EventPassSettingsTrackConditions struct {
+	Track         string `json:"track"`
+	TrackTitleKey string `json:"trackTitleKey"`
+}
+
+type EventPassSettingsTrackConditionsV2 struct {
+	Badge         string `json:"badge"`
+	Track         string `json:"track"`
+	TrackTitleKey string `json:"trackTitleKey"`
+}
+
+type EventPassSettings struct {
+	AdditionalBonusTiersLevel uint64                                    `json:"additionalBonusTiersLevel"`
+	EventPassDisplaySettings  EventPassSettingsEventPassDisplaySettings `json:"eventPassDisplaySettings"`
+	ExpirationTime            string                                    `json:"expirationTime"`
+	GracePeriodEndTime        string                                    `json:"gracePeriodEndTime"`
+	MaxTierLevel              uint64                                    `json:"maxTierLevel"`
+	PointsItemId              string                                    `json:"pointsItemId"`
+	Prefix                    string                                    `json:"prefix"`
+	TrackConditions           []any                                     `json:"trackConditions"`
+}
+
 type EventPlannerPopularNotificationSettings struct {
 	BattleLevels                [9]uint64 `json:"battleLevels"`
 	FirstScanOffsetSeconds      string    `json:"firstScanOffsetSeconds"`
@@ -1078,8 +1133,7 @@ type MainMenuChanges struct {
 }
 
 type MapDisplaySettings struct {
-	ShowEnhancedSky bool   `json:"showEnhancedSky"`
-	SkyEffectName   string `json:"skyEffectName"`
+	ShowEnhancedSky bool `json:"showEnhancedSky"`
 }
 
 type MapObjectCollisionAvoidanceSettings struct {
@@ -1163,10 +1217,7 @@ type NaturalArtDayNightFeatureSettings struct {
 	NightEndTime         string  `json:"nightEndTime"`
 }
 
-type NearbyPokemonSettings struct {
-	ObEnabled                    bool `json:"obEnabled"`
-	ObNearbyPokemonSettingsBool1 bool `json:"obNearbyPokemonSettingsBool1"`
-}
+type NearbyPokemonSettings struct{}
 
 type NeutralAvatarSettingsBustSlider struct {
 	MaxBounds float64 `json:"maxBounds"`
@@ -1598,11 +1649,7 @@ type PokemonTagSettings struct {
 	MinPlayerLevelForPokemonTagging uint64                            `json:"minPlayerLevelForPokemonTagging"`
 }
 
-type PopupControlSettings struct {
-	HideAwareOfYourSurroundingsPopup          bool `json:"hideAwareOfYourSurroundingsPopup"`
-	HideMedalEarnedPopupUnitAfterFirstPokemon bool `json:"hideMedalEarnedPopupUnitAfterFirstPokemon"`
-	HideWeatherWarningPopup                   bool `json:"hideWeatherWarningPopup"`
-}
+type PopupControlSettings struct{}
 
 type PostcardCollectionSettings struct {
 	Enabled bool `json:"enabled"`
@@ -2046,11 +2093,7 @@ type TimeBoxedSpawnEventsSettings struct {
 	TimeBoxedSpawnEvents [6]TimeBoxedSpawnEventsSettingsTimeBoxedSpawnEvents `json:"timeBoxedSpawnEvents"`
 }
 
-type TodayViewSettings struct {
-	FavoriteQuestEnabled            bool `json:"favoriteQuestEnabled"`
-	NotificationServerAuthoritative bool `json:"notificationServerAuthoritative"`
-	PinClaimableQuestEnabled        bool `json:"pinClaimableQuestEnabled"`
-}
+type TodayViewSettings struct{}
 
 type TutorialSettingsItem struct {
 	Count  uint64 `json:"count"`
@@ -2182,6 +2225,12 @@ type VsSeekerScheduleSettingsVsSeekerSchedulesV2 struct {
 	EndTimeMs                string    `json:"endTimeMs"`
 	StartTimeMs              string    `json:"startTimeMs"`
 	VsSeekerLeagueTempalteId [2]string `json:"vsSeekerLeagueTempalteId"`
+}
+
+type VsSeekerScheduleSettingsVsSeekerSchedulesV3 struct {
+	EndTimeMs                string    `json:"endTimeMs"`
+	StartTimeMs              string    `json:"startTimeMs"`
+	VsSeekerLeagueTempalteId [4]string `json:"vsSeekerLeagueTempalteId"`
 }
 
 type VsSeekerScheduleSettingsSeasonSchedules struct {
@@ -2847,6 +2896,18 @@ func (EventMapRefreshSettingsEntry) MasterfileEntry() {}
 type EventMapRefreshSettingsEntryData struct {
 	TemplateID              string                  `json:"templateId"`
 	EventMapRefreshSettings EventMapRefreshSettings `json:"eventMapRefreshSettings"`
+}
+
+type EventPassSettingsEntry struct {
+	TemplateID string                     `json:"templateId"`
+	Data       EventPassSettingsEntryData `json:"data"`
+}
+
+func (EventPassSettingsEntry) MasterfileEntry() {}
+
+type EventPassSettingsEntryData struct {
+	TemplateID        string            `json:"templateId"`
+	EventPassSettings EventPassSettings `json:"eventPassSettings"`
 }
 
 type EventPlannerPopularNotificationSettingsEntry struct {
@@ -3542,6 +3603,17 @@ func (QuestDialogueInboxSettingsEntry) MasterfileEntry() {}
 type QuestDialogueInboxSettingsEntryData struct {
 	TemplateID                 string                     `json:"templateId"`
 	QuestDialogueInboxSettings QuestDialogueInboxSettings `json:"questDialogueInboxSettings"`
+}
+
+type QuestSharedSettingsEntry struct {
+	TemplateID string                       `json:"templateId"`
+	Data       QuestSharedSettingsEntryData `json:"data"`
+}
+
+func (QuestSharedSettingsEntry) MasterfileEntry() {}
+
+type QuestSharedSettingsEntryData struct {
+	TemplateID string `json:"templateId"`
 }
 
 type RaidEntryCostSettingsEntry struct {

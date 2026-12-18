@@ -21,11 +21,12 @@ type ItemExpirationSettingsItemEnablementSettings struct {
 }
 
 type ItemExpirationSettings struct {
-	ConsolationItems        *ItemExpirationSettingsConsolationItems       `json:"consolationItems,omitempty"`
-	EmergencyExpirationTime *string                                       `json:"emergencyExpirationTime,omitempty"`
-	ExpirationTime          string                                        `json:"expirationTime"`
-	Item                    string                                        `json:"item"`
-	ItemEnablementSettings  *ItemExpirationSettingsItemEnablementSettings `json:"itemEnablementSettings,omitempty"`
+	ConsolationItems           *ItemExpirationSettingsConsolationItems       `json:"consolationItems,omitempty"`
+	EmergencyExpirationEnabled *bool                                         `json:"emergencyExpirationEnabled,omitempty"`
+	EmergencyExpirationTime    *string                                       `json:"emergencyExpirationTime,omitempty"`
+	ExpirationTime             string                                        `json:"expirationTime"`
+	Item                       string                                        `json:"item"`
+	ItemEnablementSettings     *ItemExpirationSettingsItemEnablementSettings `json:"itemEnablementSettings,omitempty"`
 }
 
 type ItemExpirationSettingsEntry struct {

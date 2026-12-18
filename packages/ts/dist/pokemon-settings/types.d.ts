@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "pokemonSettings", 2496 entries (structural types).
+// Generated from Pokémon GO masterfile — group "pokemonSettings", 2504 entries (structural types).
 
 import type { W } from "../_utils";
 import type { TypeEffectiveTemplateID } from "../type-effective/entries";
@@ -29,14 +29,14 @@ export interface PokemonSettingsData {
 	buddyWalkedMegaEnergyAwards?: [
 		{
 			megaEnergyAwardAmount: number;
-			megaPokemonId: "CHARIZARD" | "GARDEVOIR" | "MEWTWO" | "RAICHU";
-			tempEvoId?: "TEMP_EVOLUTION_MEGA_X";
+			megaPokemonId: "CHARIZARD" | "GARDEVOIR" | "GLALIE" | "MEWTWO" | "RAICHU";
+			tempEvoId?: "TEMP_EVOLUTION_MEGA" | "TEMP_EVOLUTION_MEGA_X";
 		},
 		{
-			genderRequirement?: "MALE";
+			genderRequirement?: "FEMALE" | "MALE";
 			megaEnergyAwardAmount: number;
-			megaPokemonId: "CHARIZARD" | "GALLADE" | "MEWTWO" | "RAICHU";
-			tempEvoId?: "TEMP_EVOLUTION_MEGA_Y";
+			megaPokemonId: "CHARIZARD" | "FROSLASS" | "GALLADE" | "MEWTWO" | "RAICHU";
+			tempEvoId?: "TEMP_EVOLUTION_MEGA" | "TEMP_EVOLUTION_MEGA_Y";
 		},
 	];
 	camera: {
@@ -176,6 +176,7 @@ export interface PokemonSettingsData {
 					| "PANCHAM_EVOLUTION_QUEST"
 					| "PAWMOT_EVOLUTION_QUEST"
 					| "RUNERIGUS_EVOLUTION_QUEST"
+					| "SILVALLY_EVOLUTION_QUEST"
 					| "SIRFETCHD_EVOLUTION_QUEST"
 					| "SLOWBRO_G_EVOLUTION_QUEST"
 					| "SLOWKING_G_EVOLUTION_QUEST"
@@ -325,7 +326,7 @@ export interface PokemonSettingsData {
 	}>;
 	heightStdDev: number;
 	ibfc: {
-		alternateForm?: "AEGISLASH_BLADE" | "MIMIKYU_BUSTED" | "MINIOR_METEOR" | "MORPEKO_HANGRY";
+		alternateForm?: "AEGISLASH_BLADE" | "MIMIKYU_BUSTED" | "MINIOR_METEOR" | "MORPEKO_HANGRY" | "WISHIWASHI_SCHOOL";
 		alternateForms?: ["CRAMORANT_GULPING", "CRAMORANT_GORGING"];
 		alternateToDefaultIbfcSettings?: {
 			animationDurationTurns: number;
@@ -335,7 +336,7 @@ export interface PokemonSettingsData {
 			replacementMove?: "AURA_WHEEL_ELECTRIC";
 		};
 		combatEnable?: boolean;
-		defaultForm?: "AEGISLASH_SHIELD" | "CRAMORANT_NORMAL" | "MIMIKYU_DISGUISED" | "MORPEKO_FULL_BELLY";
+		defaultForm?: "AEGISLASH_SHIELD" | "CRAMORANT_NORMAL" | "MIMIKYU_DISGUISED" | "MORPEKO_FULL_BELLY" | "WISHIWASHI_SOLO";
 		defaultForms?: ["MINIOR_BLUE", "MINIOR_GREEN", "MINIOR_INDIGO", "MINIOR_ORANGE", "MINIOR_RED", "MINIOR_VIOLET", "MINIOR_YELLOW"];
 		defaultToAlternateIbfcSettings?: {
 			animationDurationTurns: number;
@@ -408,6 +409,7 @@ export interface PokemonSettingsData {
 			| "TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL"
 			| "TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE"
 			| "TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL"
+			| "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO"
 			| "TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE"
 			| "TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE"
 			| "TEMP_EVOLUTION_MEGA_V0227_POKEMON_SKARMORY"
@@ -415,6 +417,7 @@ export interface PokemonSettingsData {
 			| "TEMP_EVOLUTION_MEGA_V0302_POKEMON_SABLEYE"
 			| "TEMP_EVOLUTION_MEGA_V0310_POKEMON_MANECTRIC"
 			| "TEMP_EVOLUTION_MEGA_V0398_POKEMON_STARAPTOR"
+			| "TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS"
 			| "TEMP_EVOLUTION_MEGA_V0609_POKEMON_CHANDELURE"
 			| "TEMP_EVOLUTION_MEGA_V0652_POKEMON_CHESNAUGHT"
 			| "TEMP_EVOLUTION_MEGA_V0655_POKEMON_DELPHOX"

@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "fairy", 10 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "fairy", 11 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -126,6 +126,18 @@ export type CombatMoveV0390MoveNaturesMadness = S<
 		}
 	>
 >;
+export type CombatMoveV0614MoveMultiAttackFairy = S<
+	CombatMove<
+		"COMBAT_V0614_MOVE_MULTI_ATTACK_FAIRY",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_FAIRY";
+			uniqueId: "MULTI_ATTACK_FAIRY";
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type CombatMoveVmMoveTempEvolutionMegaV0036PokemonClefable = S<
 	CombatMove<
 		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
@@ -153,4 +165,5 @@ export type CombatMoveFairyMasterfileEntry =
 	| CombatMoveV0350MoveFairyWindFast
 	| CombatMoveV0387MoveGeomancyFast
 	| CombatMoveV0390MoveNaturesMadness
+	| CombatMoveV0614MoveMultiAttackFairy
 	| CombatMoveVmMoveTempEvolutionMegaV0036PokemonClefable;
