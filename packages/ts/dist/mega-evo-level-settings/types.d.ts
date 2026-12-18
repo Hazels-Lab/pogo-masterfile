@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "megaEvoLevelSettings", 158 entries (structural types).
+// Generated from Pokémon GO masterfile — group "megaEvoLevelSettings", 164 entries (structural types).
 
 import type { W } from "../_utils";
 
@@ -49,6 +49,7 @@ export interface MegaEvoLevelSettingsData {
 		| "DIANCIE"
 		| "DRAGONITE"
 		| "FALINKS"
+		| "FROSLASS"
 		| "GARCHOMP"
 		| "GRENINJA"
 		| "GROUDON"

@@ -333,11 +333,32 @@ const (
 	MoveSettingsTemplateIDV0593MoveDive                                 MoveSettingsTemplateID = "V0593_MOVE_DIVE"
 	MoveSettingsTemplateIDV0594MoveGulpMissileGulping                   MoveSettingsTemplateID = "V0594_MOVE_GULP_MISSILE_GULPING"
 	MoveSettingsTemplateIDV0595MoveGulpMissileGorging                   MoveSettingsTemplateID = "V0595_MOVE_GULP_MISSILE_GORGING"
+	MoveSettingsTemplateIDV0597MoveMultiAttackNormal                    MoveSettingsTemplateID = "V0597_MOVE_MULTI_ATTACK_NORMAL"
+	MoveSettingsTemplateIDV0598MoveMultiAttackFighting                  MoveSettingsTemplateID = "V0598_MOVE_MULTI_ATTACK_FIGHTING"
+	MoveSettingsTemplateIDV0599MoveMultiAttackFlying                    MoveSettingsTemplateID = "V0599_MOVE_MULTI_ATTACK_FLYING"
+	MoveSettingsTemplateIDV0600MoveMultiAttackPoison                    MoveSettingsTemplateID = "V0600_MOVE_MULTI_ATTACK_POISON"
+	MoveSettingsTemplateIDV0601MoveMultiAttackGround                    MoveSettingsTemplateID = "V0601_MOVE_MULTI_ATTACK_GROUND"
+	MoveSettingsTemplateIDV0602MoveMultiAttackRock                      MoveSettingsTemplateID = "V0602_MOVE_MULTI_ATTACK_ROCK"
+	MoveSettingsTemplateIDV0603MoveMultiAttackBug                       MoveSettingsTemplateID = "V0603_MOVE_MULTI_ATTACK_BUG"
+	MoveSettingsTemplateIDV0604MoveMultiAttackGhost                     MoveSettingsTemplateID = "V0604_MOVE_MULTI_ATTACK_GHOST"
+	MoveSettingsTemplateIDV0605MoveMultiAttackSteel                     MoveSettingsTemplateID = "V0605_MOVE_MULTI_ATTACK_STEEL"
+	MoveSettingsTemplateIDV0606MoveMultiAttackFire                      MoveSettingsTemplateID = "V0606_MOVE_MULTI_ATTACK_FIRE"
+	MoveSettingsTemplateIDV0607MoveMultiAttackWater                     MoveSettingsTemplateID = "V0607_MOVE_MULTI_ATTACK_WATER"
+	MoveSettingsTemplateIDV0608MoveMultiAttackGrass                     MoveSettingsTemplateID = "V0608_MOVE_MULTI_ATTACK_GRASS"
+	MoveSettingsTemplateIDV0609MoveMultiAttackElectric                  MoveSettingsTemplateID = "V0609_MOVE_MULTI_ATTACK_ELECTRIC"
+	MoveSettingsTemplateIDV0610MoveMultiAttackPsychic                   MoveSettingsTemplateID = "V0610_MOVE_MULTI_ATTACK_PSYCHIC"
+	MoveSettingsTemplateIDV0611MoveMultiAttackIce                       MoveSettingsTemplateID = "V0611_MOVE_MULTI_ATTACK_ICE"
+	MoveSettingsTemplateIDV0612MoveMultiAttackDragon                    MoveSettingsTemplateID = "V0612_MOVE_MULTI_ATTACK_DRAGON"
+	MoveSettingsTemplateIDV0613MoveMultiAttackDark                      MoveSettingsTemplateID = "V0613_MOVE_MULTI_ATTACK_DARK"
+	MoveSettingsTemplateIDV0614MoveMultiAttackFairy                     MoveSettingsTemplateID = "V0614_MOVE_MULTI_ATTACK_FAIRY"
 	MoveSettingsTemplateIDV0615MoveKowtowCleave                         MoveSettingsTemplateID = "V0615_MOVE_KOWTOW_CLEAVE"
 	MoveSettingsTemplateIDV0616MoveSoakFast                             MoveSettingsTemplateID = "V0616_MOVE_SOAK_FAST"
+	MoveSettingsTemplateIDV0617MoveArmorCannon                          MoveSettingsTemplateID = "V0617_MOVE_ARMOR_CANNON"
+	MoveSettingsTemplateIDV0618MoveBitterBlade                          MoveSettingsTemplateID = "V0618_MOVE_BITTER_BLADE"
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0015PokemonBeedrill   MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL"
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0036PokemonClefable   MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE"
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0071PokemonVictreebel MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL"
+	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0080PokemonSlowbro    MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO"
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0121PokemonStarmie    MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE"
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0149PokemonDragonite  MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE"
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0227PokemonSkarmory   MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0227_POKEMON_SKARMORY"
@@ -345,6 +366,7 @@ const (
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0302PokemonSableye    MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0302_POKEMON_SABLEYE"
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0310PokemonManectric  MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0310_POKEMON_MANECTRIC"
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0398PokemonStaraptor  MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0398_POKEMON_STARAPTOR"
+	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0478PokemonFroslass   MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS"
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0609PokemonChandelure MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0609_POKEMON_CHANDELURE"
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0652PokemonChesnaught MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0652_POKEMON_CHESNAUGHT"
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0655PokemonDelphox    MoveSettingsTemplateID = "VM_MOVE_TEMP_EVOLUTION_MEGA_V0655_POKEMON_DELPHOX"
@@ -748,11 +770,32 @@ var MoveSettingsTemplateIDValues = [...]MoveSettingsTemplateID{
 	MoveSettingsTemplateIDV0593MoveDive,
 	MoveSettingsTemplateIDV0594MoveGulpMissileGulping,
 	MoveSettingsTemplateIDV0595MoveGulpMissileGorging,
+	MoveSettingsTemplateIDV0597MoveMultiAttackNormal,
+	MoveSettingsTemplateIDV0598MoveMultiAttackFighting,
+	MoveSettingsTemplateIDV0599MoveMultiAttackFlying,
+	MoveSettingsTemplateIDV0600MoveMultiAttackPoison,
+	MoveSettingsTemplateIDV0601MoveMultiAttackGround,
+	MoveSettingsTemplateIDV0602MoveMultiAttackRock,
+	MoveSettingsTemplateIDV0603MoveMultiAttackBug,
+	MoveSettingsTemplateIDV0604MoveMultiAttackGhost,
+	MoveSettingsTemplateIDV0605MoveMultiAttackSteel,
+	MoveSettingsTemplateIDV0606MoveMultiAttackFire,
+	MoveSettingsTemplateIDV0607MoveMultiAttackWater,
+	MoveSettingsTemplateIDV0608MoveMultiAttackGrass,
+	MoveSettingsTemplateIDV0609MoveMultiAttackElectric,
+	MoveSettingsTemplateIDV0610MoveMultiAttackPsychic,
+	MoveSettingsTemplateIDV0611MoveMultiAttackIce,
+	MoveSettingsTemplateIDV0612MoveMultiAttackDragon,
+	MoveSettingsTemplateIDV0613MoveMultiAttackDark,
+	MoveSettingsTemplateIDV0614MoveMultiAttackFairy,
 	MoveSettingsTemplateIDV0615MoveKowtowCleave,
 	MoveSettingsTemplateIDV0616MoveSoakFast,
+	MoveSettingsTemplateIDV0617MoveArmorCannon,
+	MoveSettingsTemplateIDV0618MoveBitterBlade,
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0015PokemonBeedrill,
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0036PokemonClefable,
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0071PokemonVictreebel,
+	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0080PokemonSlowbro,
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0121PokemonStarmie,
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0149PokemonDragonite,
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0227PokemonSkarmory,
@@ -760,6 +803,7 @@ var MoveSettingsTemplateIDValues = [...]MoveSettingsTemplateID{
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0302PokemonSableye,
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0310PokemonManectric,
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0398PokemonStaraptor,
+	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0478PokemonFroslass,
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0609PokemonChandelure,
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0652PokemonChesnaught,
 	MoveSettingsTemplateIDVmMoveTempEvolutionMegaV0655PokemonDelphox,

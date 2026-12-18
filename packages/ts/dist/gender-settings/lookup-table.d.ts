@@ -108,6 +108,10 @@ import type {
 	GenderSettingsV0025PokemonPikachuGotour2026B02,
 	GenderSettingsV0025PokemonPikachuGotour2026C,
 	GenderSettingsV0025PokemonPikachuGotour2026C02,
+	GenderSettingsV0025PokemonPikachuGotour2027A,
+	GenderSettingsV0025PokemonPikachuGotour2027A02,
+	GenderSettingsV0025PokemonPikachuGotour2027B,
+	GenderSettingsV0025PokemonPikachuGotour2027B02,
 	GenderSettingsV0025PokemonPikachuHalloween2026,
 	GenderSettingsV0025PokemonPikachuHorizons,
 	GenderSettingsV0025PokemonPikachuJeju,
@@ -346,6 +350,7 @@ import type {
 	GenderSettingsV0113PokemonChanseyNormal,
 	GenderSettingsV0114PokemonTangela,
 	GenderSettingsV0114PokemonTangelaNormal,
+	GenderSettingsV0114PokemonTangelaWinter202601,
 	GenderSettingsV0115PokemonKangaskhan,
 	GenderSettingsV0115PokemonKangaskhanNormal,
 	GenderSettingsV0116PokemonHorsea,
@@ -525,6 +530,7 @@ import type {
 	GenderSettingsV0194PokemonWooper,
 	GenderSettingsV0194PokemonWooperNormal,
 	GenderSettingsV0194PokemonWooperPaldea,
+	GenderSettingsV0194PokemonWooperPaldeaWinter202601,
 	GenderSettingsV0195PokemonQuagsire,
 	GenderSettingsV0195PokemonQuagsireNormal,
 	GenderSettingsV0196PokemonEspeon,
@@ -1145,6 +1151,7 @@ import type {
 	GenderSettingsV0464PokemonRhyperiorNormal,
 	GenderSettingsV0465PokemonTangrowth,
 	GenderSettingsV0465PokemonTangrowthNormal,
+	GenderSettingsV0465PokemonTangrowthWinter202601,
 	GenderSettingsV0466PokemonElectivire,
 	GenderSettingsV0466PokemonElectivireNormal,
 	GenderSettingsV0467PokemonMagmortar,
@@ -2406,6 +2413,7 @@ import type {
 	GenderSettingsV0979PokemonAnnihilapeNormal,
 	GenderSettingsV0980PokemonClodsire,
 	GenderSettingsV0980PokemonClodsireNormal,
+	GenderSettingsV0980PokemonClodsireWinter202601,
 	GenderSettingsV0981PokemonFarigiraf,
 	GenderSettingsV0981PokemonFarigirafNormal,
 	GenderSettingsV0982PokemonDudunsparce,
@@ -2610,6 +2618,10 @@ export interface GenderSettingsLookup {
 	SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2026_B_02: GenderSettingsV0025PokemonPikachuGotour2026B02;
 	SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2026_C: GenderSettingsV0025PokemonPikachuGotour2026C;
 	SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2026_C_02: GenderSettingsV0025PokemonPikachuGotour2026C02;
+	SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_A: GenderSettingsV0025PokemonPikachuGotour2027A;
+	SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_A_02: GenderSettingsV0025PokemonPikachuGotour2027A02;
+	SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_B: GenderSettingsV0025PokemonPikachuGotour2027B;
+	SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_B_02: GenderSettingsV0025PokemonPikachuGotour2027B02;
 	SPAWN_V0025_POKEMON_PIKACHU_HALLOWEEN_2026: GenderSettingsV0025PokemonPikachuHalloween2026;
 	SPAWN_V0025_POKEMON_PIKACHU_HORIZONS: GenderSettingsV0025PokemonPikachuHorizons;
 	SPAWN_V0025_POKEMON_PIKACHU_JEJU: GenderSettingsV0025PokemonPikachuJeju;
@@ -2848,6 +2860,7 @@ export interface GenderSettingsLookup {
 	SPAWN_V0113_POKEMON_CHANSEY_NORMAL: GenderSettingsV0113PokemonChanseyNormal;
 	SPAWN_V0114_POKEMON_TANGELA: GenderSettingsV0114PokemonTangela;
 	SPAWN_V0114_POKEMON_TANGELA_NORMAL: GenderSettingsV0114PokemonTangelaNormal;
+	SPAWN_V0114_POKEMON_TANGELA_WINTER_2026_01: GenderSettingsV0114PokemonTangelaWinter202601;
 	SPAWN_V0115_POKEMON_KANGASKHAN: GenderSettingsV0115PokemonKangaskhan;
 	SPAWN_V0115_POKEMON_KANGASKHAN_NORMAL: GenderSettingsV0115PokemonKangaskhanNormal;
 	SPAWN_V0116_POKEMON_HORSEA: GenderSettingsV0116PokemonHorsea;
@@ -3027,6 +3040,7 @@ export interface GenderSettingsLookup {
 	SPAWN_V0194_POKEMON_WOOPER: GenderSettingsV0194PokemonWooper;
 	SPAWN_V0194_POKEMON_WOOPER_NORMAL: GenderSettingsV0194PokemonWooperNormal;
 	SPAWN_V0194_POKEMON_WOOPER_PALDEA: GenderSettingsV0194PokemonWooperPaldea;
+	SPAWN_V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01: GenderSettingsV0194PokemonWooperPaldeaWinter202601;
 	SPAWN_V0195_POKEMON_QUAGSIRE: GenderSettingsV0195PokemonQuagsire;
 	SPAWN_V0195_POKEMON_QUAGSIRE_NORMAL: GenderSettingsV0195PokemonQuagsireNormal;
 	SPAWN_V0196_POKEMON_ESPEON: GenderSettingsV0196PokemonEspeon;
@@ -3647,6 +3661,7 @@ export interface GenderSettingsLookup {
 	SPAWN_V0464_POKEMON_RHYPERIOR_NORMAL: GenderSettingsV0464PokemonRhyperiorNormal;
 	SPAWN_V0465_POKEMON_TANGROWTH: GenderSettingsV0465PokemonTangrowth;
 	SPAWN_V0465_POKEMON_TANGROWTH_NORMAL: GenderSettingsV0465PokemonTangrowthNormal;
+	SPAWN_V0465_POKEMON_TANGROWTH_WINTER_2026_01: GenderSettingsV0465PokemonTangrowthWinter202601;
 	SPAWN_V0466_POKEMON_ELECTIVIRE: GenderSettingsV0466PokemonElectivire;
 	SPAWN_V0466_POKEMON_ELECTIVIRE_NORMAL: GenderSettingsV0466PokemonElectivireNormal;
 	SPAWN_V0467_POKEMON_MAGMORTAR: GenderSettingsV0467PokemonMagmortar;
@@ -4908,6 +4923,7 @@ export interface GenderSettingsLookup {
 	SPAWN_V0979_POKEMON_ANNIHILAPE_NORMAL: GenderSettingsV0979PokemonAnnihilapeNormal;
 	SPAWN_V0980_POKEMON_CLODSIRE: GenderSettingsV0980PokemonClodsire;
 	SPAWN_V0980_POKEMON_CLODSIRE_NORMAL: GenderSettingsV0980PokemonClodsireNormal;
+	SPAWN_V0980_POKEMON_CLODSIRE_WINTER_2026_01: GenderSettingsV0980PokemonClodsireWinter202601;
 	SPAWN_V0981_POKEMON_FARIGIRAF: GenderSettingsV0981PokemonFarigiraf;
 	SPAWN_V0981_POKEMON_FARIGIRAF_NORMAL: GenderSettingsV0981PokemonFarigirafNormal;
 	SPAWN_V0982_POKEMON_DUDUNSPARCE: GenderSettingsV0982PokemonDudunsparce;
