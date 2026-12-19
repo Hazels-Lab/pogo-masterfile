@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "pokemonFamily", split "mega-evolvable-pokemon-id", 56 entries.
+// Generated from Pokémon GO masterfile — group "pokemonFamily", split "mega-evolvable-pokemon-id", 55 entries.
 
 import type { S } from "../../_utils";
 import type { PokemonFamily } from "../types";
@@ -318,15 +318,6 @@ export type PokemonFamilyV0359FamilyAbsol = S<
 		}
 	>
 >;
-export type PokemonFamilyV0361FamilySnorunt = S<
-	PokemonFamily<
-		"V0361_FAMILY_SNORUNT",
-		{
-			familyId: "FAMILY_SNORUNT";
-			megaEvolvablePokemonId: "GLALIE";
-		}
-	>
->;
 export type PokemonFamilyV0371FamilyBagon = S<
 	PokemonFamily<
 		"V0371_FAMILY_BAGON",
@@ -544,7 +535,6 @@ export type PokemonFamilyMegaEvolvablePokemonIdMasterfileEntry =
 	| PokemonFamilyV0333FamilySwablu
 	| PokemonFamilyV0353FamilyShuppet
 	| PokemonFamilyV0359FamilyAbsol
-	| PokemonFamilyV0361FamilySnorunt
 	| PokemonFamilyV0371FamilyBagon
 	| PokemonFamilyV0374FamilyBeldum
 	| PokemonFamilyV0380FamilyLatias

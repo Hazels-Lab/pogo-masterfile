@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "pokemonExtendedSettings", split "misc", 821 entries.
+// Generated from Pokémon GO masterfile — group "pokemonExtendedSettings", split "misc", 820 entries.
 
 import type { S } from "../../_utils";
 import type { PokemonExtendedSettings } from "../types";
@@ -5474,22 +5474,6 @@ export type PokemonExtendedSettingsV0477PokemonDusknoir = S<
 				xxsLowerBound: 1.078;
 			};
 			uniqueId: "DUSKNOIR";
-		}
-	>
->;
-export type PokemonExtendedSettingsV0478PokemonFroslass = S<
-	PokemonExtendedSettings<
-		"EXTENDED_V0478_POKEMON_FROSLASS",
-		{
-			sizeSettings: {
-				mLowerBound: 0.975;
-				mUpperBound: 1.625;
-				xlUpperBound: 1.95;
-				xsLowerBound: 0.65;
-				xxlUpperBound: 2.015;
-				xxsLowerBound: 0.637;
-			};
-			uniqueId: "FROSLASS";
 		}
 	>
 >;
@@ -13498,7 +13482,6 @@ export type PokemonExtendedSettingsMiscMasterfileEntry =
 	| PokemonExtendedSettingsV0474PokemonPorygonZ
 	| PokemonExtendedSettingsV0476PokemonProbopass
 	| PokemonExtendedSettingsV0477PokemonDusknoir
-	| PokemonExtendedSettingsV0478PokemonFroslass
 	| PokemonExtendedSettingsV0479PokemonRotom
 	| PokemonExtendedSettingsV0485PokemonHeatran
 	| PokemonExtendedSettingsV0486PokemonRegigigas

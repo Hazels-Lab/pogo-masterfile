@@ -1,21 +1,4 @@
-//! Generated from Pokémon GO masterfile — ItemExpirationSettings.
-
 use serde::{Deserialize, Serialize};
-
-#[derive(Debug, Clone, Serialize, Deserialize)]
-#[serde(rename_all = "camelCase")]
-pub struct EmergencyExpirationTime {
-    pub emergency_expiration_time: String,
-    pub expiration_time: String,
-    pub item: String,
-}
-
-#[derive(Debug, Clone, Serialize, Deserialize)]
-#[serde(rename_all = "camelCase")]
-pub struct Misc {
-    pub expiration_time: String,
-    pub item: String,
-}
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
@@ -26,16 +9,8 @@ pub struct LootItem {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct ConsolationItemsV2 {
-    pub loot_item: [LootItem; 1],
-}
-
-#[derive(Debug, Clone, Serialize, Deserialize)]
-#[serde(rename_all = "camelCase")]
 pub struct ConsolationItems {
-    pub consolation_items: ConsolationItemsV2,
-    pub expiration_time: String,
-    pub item: String,
+    pub loot_item: [LootItem; 1],
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -53,20 +28,13 @@ pub struct ItemEnablementSettings {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct EmergencyExpirationTimeItemEnablementSettings {
-    pub emergency_expiration_time: String,
+pub struct ItemExpirationSettings {
+    pub consolation_items: Option<ConsolationItems>,
+    pub emergency_expiration_enabled: Option<bool>,
+    pub emergency_expiration_time: Option<String>,
     pub expiration_time: String,
     pub item: String,
-    pub item_enablement_settings: ItemEnablementSettings,
-}
-
-#[derive(Debug, Clone, Serialize, Deserialize)]
-#[serde(untagged)]
-pub enum ItemExpirationSettings {
-    EmergencyExpirationTime(EmergencyExpirationTime),
-    Misc(Misc),
-    ConsolationItems(ConsolationItems),
-    EmergencyExpirationTimeItemEnablementSettings(EmergencyExpirationTimeItemEnablementSettings),
+    pub item_enablement_settings: Option<ItemEnablementSettings>,
 }
 
 crate::masterfile_entry!(ItemExpirationSettingsEntry, ItemExpirationSettingsEntryData, item_expiration_settings: ItemExpirationSettings);

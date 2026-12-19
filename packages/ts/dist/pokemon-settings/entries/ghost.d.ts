@@ -4985,7 +4985,7 @@ export type PokemonSettingsV0770PokemonPalossand = S<
 				cylinderHeightM: 1.2;
 				cylinderRadiusM: 1;
 			};
-			cinematicMoves: ["SAND_TOMB", "SHADOW_BALL", "EARTH_POWER", "SCORCHING_SANDS"];
+			cinematicMoves: ["SAND_TOMB", "SHADOW_BALL", "EARTH_POWER", "SCORCHING_SANDS", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.1;
 				bonusCandyCaptureReward: 2;
@@ -5054,7 +5054,7 @@ export type PokemonSettingsV0770PokemonPalossandNormal = S<
 				cylinderHeightM: 1.2;
 				cylinderRadiusM: 1;
 			};
-			cinematicMoves: ["SAND_TOMB", "SHADOW_BALL", "EARTH_POWER", "SCORCHING_SANDS"];
+			cinematicMoves: ["SAND_TOMB", "SHADOW_BALL", "EARTH_POWER", "SCORCHING_SANDS", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.1;
 				bonusCandyCaptureReward: 2;
