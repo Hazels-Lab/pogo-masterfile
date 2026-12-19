@@ -316,6 +316,7 @@ import type {
 	AvatarItemDisplayNHatCasket0,
 	AvatarItemDisplayNHatCetoddlehat0,
 	AvatarItemDisplayNHatClay0,
+	AvatarItemDisplayNHatClodsiresanta,
 	AvatarItemDisplayNHatCofagrigusitems0,
 	AvatarItemDisplayNHatCommunityambassador0,
 	AvatarItemDisplayNHatCosmog0,
@@ -1118,6 +1119,7 @@ import type {
 	AvatarItemDisplayNShirtSsB0,
 	AvatarItemDisplayNShirtSteven0,
 	AvatarItemDisplayNShirtStevenfirst0,
+	AvatarItemDisplayNShirtStunfiskcardigan,
 	AvatarItemDisplayNShirtSukajanblastoise0,
 	AvatarItemDisplayNShirtSukajancharizard0,
 	AvatarItemDisplayNShirtSukajanhouou0,
@@ -1212,6 +1214,7 @@ import type {
 	AvatarItemDisplayNShirtTurtleneck303,
 	AvatarItemDisplayNShirtTurtwigonesie0,
 	AvatarItemDisplayNShirtUglysweatersudowoodo0,
+	AvatarItemDisplayNShirtUglysweatertangrowth,
 	AvatarItemDisplayNShirtUltraA0,
 	AvatarItemDisplayNShirtUltraB0,
 	AvatarItemDisplayNShirtUltrareconsquad0,
@@ -2036,6 +2039,7 @@ export interface AvatarItemDisplayLookup {
 	N_DISPLAY_n_hat_casket_0: AvatarItemDisplayNHatCasket0;
 	N_DISPLAY_n_hat_cetoddlehat_0: AvatarItemDisplayNHatCetoddlehat0;
 	N_DISPLAY_n_hat_clay_0: AvatarItemDisplayNHatClay0;
+	N_DISPLAY_n_hat_clodsiresanta: AvatarItemDisplayNHatClodsiresanta;
 	N_DISPLAY_n_hat_cofagrigusitems_0: AvatarItemDisplayNHatCofagrigusitems0;
 	N_DISPLAY_n_hat_communityambassador_0: AvatarItemDisplayNHatCommunityambassador0;
 	N_DISPLAY_n_hat_cosmog_0: AvatarItemDisplayNHatCosmog0;
@@ -2838,6 +2842,7 @@ export interface AvatarItemDisplayLookup {
 	N_DISPLAY_n_shirt_ss_b_0: AvatarItemDisplayNShirtSsB0;
 	N_DISPLAY_n_shirt_steven_0: AvatarItemDisplayNShirtSteven0;
 	N_DISPLAY_n_shirt_stevenfirst_0: AvatarItemDisplayNShirtStevenfirst0;
+	N_DISPLAY_n_shirt_stunfiskcardigan: AvatarItemDisplayNShirtStunfiskcardigan;
 	N_DISPLAY_n_shirt_sukajanblastoise_0: AvatarItemDisplayNShirtSukajanblastoise0;
 	N_DISPLAY_n_shirt_sukajancharizard_0: AvatarItemDisplayNShirtSukajancharizard0;
 	N_DISPLAY_n_shirt_sukajanhouou_0: AvatarItemDisplayNShirtSukajanhouou0;
@@ -2932,6 +2937,7 @@ export interface AvatarItemDisplayLookup {
 	"N_DISPLAY_n_shirt_turtleneck-30_3": AvatarItemDisplayNShirtTurtleneck303;
 	N_DISPLAY_n_shirt_turtwigonesie_0: AvatarItemDisplayNShirtTurtwigonesie0;
 	N_DISPLAY_n_shirt_uglysweatersudowoodo_0: AvatarItemDisplayNShirtUglysweatersudowoodo0;
+	N_DISPLAY_n_shirt_uglysweatertangrowth: AvatarItemDisplayNShirtUglysweatertangrowth;
 	N_DISPLAY_n_shirt_ultra_a_0: AvatarItemDisplayNShirtUltraA0;
 	N_DISPLAY_n_shirt_ultra_b_0: AvatarItemDisplayNShirtUltraB0;
 	N_DISPLAY_n_shirt_ultrareconsquad_0: AvatarItemDisplayNShirtUltrareconsquad0;
