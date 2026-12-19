@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "fire", 27 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "fire", 30 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -32,7 +32,7 @@ export type CombatMoveV0042MoveHeatWave = S<
 		"COMBAT_V0042_MOVE_HEAT_WAVE",
 		{
 			energyDelta: -45;
-			power: 75;
+			power: 85;
 			type: "POKEMON_TYPE_FIRE";
 			uniqueId: "HEAT_WAVE";
 			vfxName: "heat_wave";
@@ -355,6 +355,50 @@ export type CombatMoveV0493MovePyroball = S<
 		}
 	>
 >;
+export type CombatMoveV0606MoveMultiAttackFire = S<
+	CombatMove<
+		"COMBAT_V0606_MOVE_MULTI_ATTACK_FIRE",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_FIRE";
+			uniqueId: "MULTI_ATTACK_FIRE";
+			vfxName: "techno_blast_burn";
+		}
+	>
+>;
+export type CombatMoveV0617MoveArmorCannon = S<
+	CombatMove<
+		"COMBAT_V0617_MOVE_ARMOR_CANNON",
+		{
+			buffs: {
+				attackerDefenseStatStageChange: -2;
+				buffActivationChance: 1;
+			};
+			energyDelta: -40;
+			power: 90;
+			type: "POKEMON_TYPE_FIRE";
+			uniqueId: 617;
+			vfxName: "armor_cannon";
+		}
+	>
+>;
+export type CombatMoveV0618MoveBitterBlade = S<
+	CombatMove<
+		"COMBAT_V0618_MOVE_BITTER_BLADE",
+		{
+			buffs: {
+				attackerDefenseStatStageChange: 1;
+				buffActivationChance: 1;
+			};
+			energyDelta: -40;
+			power: 60;
+			type: "POKEMON_TYPE_FIRE";
+			uniqueId: 618;
+			vfxName: "bitter_blade";
+		}
+	>
+>;
 export type CombatMoveVmMoveTempEvolutionMegaV0655PokemonDelphox = S<
 	CombatMove<
 		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0655_POKEMON_DELPHOX",
@@ -399,4 +443,7 @@ export type CombatMoveFireMasterfileEntry =
 	| CombatMoveV0468MoveTorchSong
 	| CombatMoveV0491MoveMindBlown
 	| CombatMoveV0493MovePyroball
+	| CombatMoveV0606MoveMultiAttackFire
+	| CombatMoveV0617MoveArmorCannon
+	| CombatMoveV0618MoveBitterBlade
 	| CombatMoveVmMoveTempEvolutionMegaV0655PokemonDelphox;

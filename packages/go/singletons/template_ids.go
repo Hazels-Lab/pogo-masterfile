@@ -55,6 +55,7 @@ const (
 	SingletonsTemplateIDEggHatchImprovementsSettings            SingletonsTemplateID = "EGG_HATCH_IMPROVEMENTS_SETTINGS"
 	SingletonsTemplateIDEncounterSettings                       SingletonsTemplateID = "ENCOUNTER_SETTINGS"
 	SingletonsTemplateIDErrorReportingSettingsPreLogin          SingletonsTemplateID = "ERROR_REPORTING_SETTINGS_PRE_LOGIN"
+	SingletonsTemplateIDEventPassDecember2026Season             SingletonsTemplateID = "EVENT_PASS_DECEMBER2026_SEASON"
 	SingletonsTemplateIDEventPlannerPopularRaidRsvpSettings     SingletonsTemplateID = "EVENT_PLANNER_POPULAR_RAID_RSVP_SETTINGS"
 	SingletonsTemplateIDEventPlannerSettings                    SingletonsTemplateID = "EVENT_PLANNER_SETTINGS"
 	SingletonsTemplateIDEventServerSettings                     SingletonsTemplateID = "EVENT_SERVER_SETTINGS"
@@ -113,6 +114,7 @@ const (
 	SingletonsTemplateIDPrimalEvoSettings                       SingletonsTemplateID = "PRIMAL_EVO_SETTINGS"
 	SingletonsTemplateIDPtcOauthSettings                        SingletonsTemplateID = "PTC_OAUTH_SETTINGS"
 	SingletonsTemplateIDQuestDialogueInboxSettings              SingletonsTemplateID = "QUEST_DIALOGUE_INBOX_SETTINGS"
+	SingletonsTemplateIDQuestSharedSettings                     SingletonsTemplateID = "QUEST_SHARED_SETTINGS"
 	SingletonsTemplateIDRaidClientSettings                      SingletonsTemplateID = "RAID_CLIENT_SETTINGS"
 	SingletonsTemplateIDRaidEntryCostSettings                   SingletonsTemplateID = "RAID_ENTRY_COST_SETTINGS"
 	SingletonsTemplateIDRaidLobbyCounterSettings                SingletonsTemplateID = "RAID_LOBBY_COUNTER_SETTINGS"
@@ -204,6 +206,7 @@ var SingletonsTemplateIDValues = [...]SingletonsTemplateID{
 	SingletonsTemplateIDEggHatchImprovementsSettings,
 	SingletonsTemplateIDEncounterSettings,
 	SingletonsTemplateIDErrorReportingSettingsPreLogin,
+	SingletonsTemplateIDEventPassDecember2026Season,
 	SingletonsTemplateIDEventPlannerPopularRaidRsvpSettings,
 	SingletonsTemplateIDEventPlannerSettings,
 	SingletonsTemplateIDEventServerSettings,
@@ -262,6 +265,7 @@ var SingletonsTemplateIDValues = [...]SingletonsTemplateID{
 	SingletonsTemplateIDPrimalEvoSettings,
 	SingletonsTemplateIDPtcOauthSettings,
 	SingletonsTemplateIDQuestDialogueInboxSettings,
+	SingletonsTemplateIDQuestSharedSettings,
 	SingletonsTemplateIDRaidClientSettings,
 	SingletonsTemplateIDRaidEntryCostSettings,
 	SingletonsTemplateIDRaidLobbyCounterSettings,

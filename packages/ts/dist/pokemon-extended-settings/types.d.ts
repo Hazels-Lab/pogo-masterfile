@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "pokemonExtendedSettings", 2492 entries (structural types).
+// Generated from Pokémon GO masterfile — group "pokemonExtendedSettings", 2500 entries (structural types).
 
 import type { W } from "../_utils";
 
