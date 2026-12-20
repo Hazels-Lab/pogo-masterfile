@@ -6,6 +6,7 @@ import type {
 	IapItemDisplayBundleAdventurebrazil2001,
 	IapItemDisplayBundleAnniversary20231,
 	IapItemDisplayBundleApacmar20251,
+	IapItemDisplayBundleArmoredmewtwo202612171,
 	IapItemDisplayBundleArraia20251,
 	IapItemDisplayBundleArraia20252,
 	IapItemDisplayBundleAtlanticav2box1,
@@ -231,6 +232,8 @@ import type {
 	IapItemDisplayBundleSteelMettle20221,
 	IapItemDisplayBundleSteelMettle20222,
 	IapItemDisplayBundleSteelMettle20223,
+	IapItemDisplayBundleSummerSplash1,
+	IapItemDisplayBundleSummerSplash2,
 	IapItemDisplayBundleTakeover20221,
 	IapItemDisplayBundleTakeover20222,
 	IapItemDisplayBundleTakeover20223,
@@ -285,18 +288,15 @@ import type {
 	IapItemDisplayMaxpotion10,
 	IapItemDisplayMaxrevive3,
 	IapItemDisplayMaxrevive6,
-	IapItemDisplayMonth1DeluxeEventPassTrackUnlock,
-	IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints,
-	IapItemDisplayMonth3DeluxeEventPassTrackRedirect,
-	IapItemDisplayMonth3DeluxeEventPassTrackUnlock,
-	IapItemDisplayMonth3DeluxeEventPassTrackUnlockPlusPoints,
+	IapItemDisplayMonth1DeluxeEventPassTrackRedirect,
+	IapItemDisplayMonth1DeluxeEventPassTrackUnlock0,
+	IapItemDisplayMonth1DeluxeEventPassTrackUnlock1,
+	IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints0,
+	IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints1,
 	IapItemDisplayMpReplenish1,
 	IapItemDisplayMpReplenish3,
 	IapItemDisplayMpReplenishRrp1,
 	IapItemDisplayMpReplenishRrp3,
-	IapItemDisplayNovember12026DeluxeEventPassTrackUnlock,
-	IapItemDisplayNovember12026DeluxeEventPassTrackUnlockPlusPoints,
-	IapItemDisplayNovember12026DeluxeEventPassTrackUnlockRedirect,
 	IapItemDisplayOctober12026DeluxeEventPassTrackUnlock,
 	IapItemDisplayOctober12026DeluxeEventPassTrackUnlockPlusPoints,
 	IapItemDisplayOctober12026DeluxeEventPassTrackUnlockRedirect,
@@ -710,6 +710,8 @@ import type {
 	IapItemDisplayStickerMankey35,
 	IapItemDisplayStickerMankey43,
 	IapItemDisplayStickerMankey45,
+	IapItemDisplayStickerNagano083,
+	IapItemDisplayStickerNagano085,
 	IapItemDisplayStickerNagano113,
 	IapItemDisplayStickerNagano115,
 	IapItemDisplayStickerNagano063123,
@@ -854,6 +856,8 @@ import type {
 	IapItemDisplayStickerRowletcd35,
 	IapItemDisplayStickerRowletcd43,
 	IapItemDisplayStickerRowletcd45,
+	IapItemDisplayStickerSecretsofthejungle53,
+	IapItemDisplayStickerSecretsofthejungle55,
 	IapItemDisplayStickerSewaddlecd13,
 	IapItemDisplayStickerSewaddlecd15,
 	IapItemDisplayStickerSewaddlecd23,
@@ -1080,6 +1084,10 @@ import type {
 	IapItemDisplayStickerWinter202535,
 	IapItemDisplayStickerWinter202543,
 	IapItemDisplayStickerWinter202545,
+	IapItemDisplayStickerWinter202613,
+	IapItemDisplayStickerWinter202615,
+	IapItemDisplayStickerWinter202623,
+	IapItemDisplayStickerWinter202625,
 	IapItemDisplayStickerWinterAmaura3,
 	IapItemDisplayStickerWinterAmaura5,
 	IapItemDisplayStickerWinterDarumaka3,
@@ -1110,6 +1118,7 @@ export interface IapItemDisplayLookup {
 	"bundle.adventurebrazil200.1": IapItemDisplayBundleAdventurebrazil2001;
 	"bundle.anniversary2023.1": IapItemDisplayBundleAnniversary20231;
 	"bundle.apacmar2025.1": IapItemDisplayBundleApacmar20251;
+	"bundle.armoredmewtwo.20261217.1": IapItemDisplayBundleArmoredmewtwo202612171;
 	"bundle.arraia2025.1": IapItemDisplayBundleArraia20251;
 	"bundle.arraia2025.2": IapItemDisplayBundleArraia20252;
 	"bundle.atlanticav2box.1": IapItemDisplayBundleAtlanticav2box1;
@@ -1333,6 +1342,8 @@ export interface IapItemDisplayLookup {
 	"bundle.steel_mettle2022.1": IapItemDisplayBundleSteelMettle20221;
 	"bundle.steel_mettle2022.2": IapItemDisplayBundleSteelMettle20222;
 	"bundle.steel_mettle2022.3": IapItemDisplayBundleSteelMettle20223;
+	"bundle.summer_splash.1": IapItemDisplayBundleSummerSplash1;
+	"bundle.summer_splash.2": IapItemDisplayBundleSummerSplash2;
 	"bundle.takeover2022.1": IapItemDisplayBundleTakeover20221;
 	"bundle.takeover2022.2": IapItemDisplayBundleTakeover20222;
 	"bundle.takeover2022.3": IapItemDisplayBundleTakeover20223;
@@ -1387,18 +1398,15 @@ export interface IapItemDisplayLookup {
 	"maxpotion.10": IapItemDisplayMaxpotion10;
 	"maxrevive.3": IapItemDisplayMaxrevive3;
 	"maxrevive.6": IapItemDisplayMaxrevive6;
-	MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK: IapItemDisplayMonth1DeluxeEventPassTrackUnlock;
-	MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS: IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints;
-	month3_deluxe_event_pass_track_redirect: IapItemDisplayMonth3DeluxeEventPassTrackRedirect;
-	month3_deluxe_event_pass_track_unlock: IapItemDisplayMonth3DeluxeEventPassTrackUnlock;
-	month3_deluxe_event_pass_track_unlock_plus_points: IapItemDisplayMonth3DeluxeEventPassTrackUnlockPlusPoints;
+	month1_deluxe_event_pass_track_redirect: IapItemDisplayMonth1DeluxeEventPassTrackRedirect;
+	month1_deluxe_event_pass_track_unlock: IapItemDisplayMonth1DeluxeEventPassTrackUnlock0;
+	MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK: IapItemDisplayMonth1DeluxeEventPassTrackUnlock1;
+	month1_deluxe_event_pass_track_unlock_plus_points: IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints0;
+	MONTH1_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS: IapItemDisplayMonth1DeluxeEventPassTrackUnlockPlusPoints1;
 	"mp_replenish_rrp.1": IapItemDisplayMpReplenishRrp1;
 	"mp_replenish_rrp.3": IapItemDisplayMpReplenishRrp3;
 	"mp_replenish.1": IapItemDisplayMpReplenish1;
 	"mp_replenish.3": IapItemDisplayMpReplenish3;
-	november1_2026_deluxe_event_pass_track_unlock: IapItemDisplayNovember12026DeluxeEventPassTrackUnlock;
-	november1_2026_deluxe_event_pass_track_unlock_plus_points: IapItemDisplayNovember12026DeluxeEventPassTrackUnlockPlusPoints;
-	november1_2026_deluxe_event_pass_track_unlock_redirect: IapItemDisplayNovember12026DeluxeEventPassTrackUnlockRedirect;
 	OCTOBER1_2026_DELUXE_EVENT_PASS_TRACK_UNLOCK: IapItemDisplayOctober12026DeluxeEventPassTrackUnlock;
 	OCTOBER1_2026_DELUXE_EVENT_PASS_TRACK_UNLOCK_PLUS_POINTS: IapItemDisplayOctober12026DeluxeEventPassTrackUnlockPlusPoints;
 	OCTOBER1_2026_DELUXE_EVENT_PASS_TRACK_UNLOCK_REDIRECT: IapItemDisplayOctober12026DeluxeEventPassTrackUnlockRedirect;
@@ -1814,6 +1822,8 @@ export interface IapItemDisplayLookup {
 	"STICKER_MANKEY_4.5": IapItemDisplayStickerMankey45;
 	"STICKER_NAGANO_06_312.3": IapItemDisplayStickerNagano063123;
 	"STICKER_NAGANO_06_312.5": IapItemDisplayStickerNagano063125;
+	"STICKER_NAGANO_08.3": IapItemDisplayStickerNagano083;
+	"STICKER_NAGANO_08.5": IapItemDisplayStickerNagano085;
 	"STICKER_NAGANO_11.3": IapItemDisplayStickerNagano113;
 	"STICKER_NAGANO_11.5": IapItemDisplayStickerNagano115;
 	"STICKER_NAGANO_15_312.3": IapItemDisplayStickerNagano153123;
@@ -1956,6 +1966,8 @@ export interface IapItemDisplayLookup {
 	"STICKER_ROWLETCD_3.5": IapItemDisplayStickerRowletcd35;
 	"STICKER_ROWLETCD_4.3": IapItemDisplayStickerRowletcd43;
 	"STICKER_ROWLETCD_4.5": IapItemDisplayStickerRowletcd45;
+	"STICKER_SECRETSOFTHEJUNGLE_5.3": IapItemDisplayStickerSecretsofthejungle53;
+	"STICKER_SECRETSOFTHEJUNGLE_5.5": IapItemDisplayStickerSecretsofthejungle55;
 	"STICKER_SEWADDLECD_1.3": IapItemDisplayStickerSewaddlecd13;
 	"STICKER_SEWADDLECD_1.5": IapItemDisplayStickerSewaddlecd15;
 	"STICKER_SEWADDLECD_2.3": IapItemDisplayStickerSewaddlecd23;
@@ -2162,6 +2174,10 @@ export interface IapItemDisplayLookup {
 	"STICKER_WINTER_2024_5.5": IapItemDisplayStickerWinter202455;
 	"STICKER_WINTER_2024_6.3": IapItemDisplayStickerWinter202463;
 	"STICKER_WINTER_2024_6.5": IapItemDisplayStickerWinter202465;
+	"STICKER_WINTER_2026_1.3": IapItemDisplayStickerWinter202613;
+	"STICKER_WINTER_2026_1.5": IapItemDisplayStickerWinter202615;
+	"STICKER_WINTER_2026_2.3": IapItemDisplayStickerWinter202623;
+	"STICKER_WINTER_2026_2.5": IapItemDisplayStickerWinter202625;
 	"STICKER_WINTER_AMAURA.3": IapItemDisplayStickerWinterAmaura3;
 	"STICKER_WINTER_AMAURA.5": IapItemDisplayStickerWinterAmaura5;
 	"STICKER_WINTER_DARUMAKA.3": IapItemDisplayStickerWinterDarumaka3;

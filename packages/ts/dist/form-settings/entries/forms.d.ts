@@ -668,6 +668,22 @@ export type FormSettingsV0025PokemonPikachu = S<
 					form: "PIKACHU_HALLOWEEN_2026";
 					isCostume: true;
 				},
+				{
+					form: "PIKACHU_GOTOUR_2027_A";
+					isCostume: true;
+				},
+				{
+					form: "PIKACHU_GOTOUR_2027_B";
+					isCostume: true;
+				},
+				{
+					form: "PIKACHU_GOTOUR_2027_A_02";
+					isCostume: true;
+				},
+				{
+					form: "PIKACHU_GOTOUR_2027_B_02";
+					isCostume: true;
+				},
 			];
 			pokemon: "PIKACHU";
 		}
@@ -1959,6 +1975,10 @@ export type FormSettingsV0114PokemonTangela = S<
 				{
 					form: "TANGELA_NORMAL";
 				},
+				{
+					form: "TANGELA_WINTER_2026_01";
+					isCostume: true;
+				},
 			];
 			pokemon: "TANGELA";
 		}
@@ -3071,6 +3091,10 @@ export type FormSettingsV0194PokemonWooper = S<
 				},
 				{
 					form: "WOOPER_PALDEA";
+				},
+				{
+					form: "WOOPER_PALDEA_WINTER_2026_01";
+					isCostume: true;
 				},
 			];
 			pokemon: "WOOPER";
@@ -6907,6 +6931,10 @@ export type FormSettingsV0465PokemonTangrowth = S<
 			forms: [
 				{
 					form: "TANGROWTH_NORMAL";
+				},
+				{
+					form: "TANGROWTH_WINTER_2026_01";
+					isCostume: true;
 				},
 			];
 			pokemon: "TANGROWTH";
@@ -14432,6 +14460,10 @@ export type FormSettingsV0980PokemonClodsire = S<
 			forms: [
 				{
 					form: "CLODSIRE_NORMAL";
+				},
+				{
+					form: "CLODSIRE_WINTER_2026_01";
+					isCostume: true;
 				},
 			];
 			pokemon: "CLODSIRE";

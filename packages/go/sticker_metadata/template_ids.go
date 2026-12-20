@@ -621,6 +621,8 @@ const (
 	StickerMetadataTemplateIDStickerWinter20244                  StickerMetadataTemplateID = "STICKER_WINTER_2024_4"
 	StickerMetadataTemplateIDStickerWinter20245                  StickerMetadataTemplateID = "STICKER_WINTER_2024_5"
 	StickerMetadataTemplateIDStickerWinter20246                  StickerMetadataTemplateID = "STICKER_WINTER_2024_6"
+	StickerMetadataTemplateIDStickerWinter20261                  StickerMetadataTemplateID = "STICKER_WINTER_2026_1"
+	StickerMetadataTemplateIDStickerWinter20262                  StickerMetadataTemplateID = "STICKER_WINTER_2026_2"
 	StickerMetadataTemplateIDStickerWinterAmaura                 StickerMetadataTemplateID = "STICKER_WINTER_AMAURA"
 	StickerMetadataTemplateIDStickerWinterDarumaka               StickerMetadataTemplateID = "STICKER_WINTER_DARUMAKA"
 	StickerMetadataTemplateIDStickerWinterGlaceon                StickerMetadataTemplateID = "STICKER_WINTER_GLACEON"
@@ -1267,6 +1269,8 @@ var StickerMetadataTemplateIDValues = [...]StickerMetadataTemplateID{
 	StickerMetadataTemplateIDStickerWinter20244,
 	StickerMetadataTemplateIDStickerWinter20245,
 	StickerMetadataTemplateIDStickerWinter20246,
+	StickerMetadataTemplateIDStickerWinter20261,
+	StickerMetadataTemplateIDStickerWinter20262,
 	StickerMetadataTemplateIDStickerWinterAmaura,
 	StickerMetadataTemplateIDStickerWinterDarumaka,
 	StickerMetadataTemplateIDStickerWinterGlaceon,
