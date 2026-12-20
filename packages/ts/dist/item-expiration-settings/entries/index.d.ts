@@ -65,8 +65,8 @@ export type ItemExpirationSettingsEventPassPointLiveOps02 = S<
 	ItemExpirationSettings<
 		"ITEM_EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_02",
 		{
-			emergencyExpirationTime: "2026-09-27T10:00:00";
-			expirationTime: "2026-09-26T20:00:00";
+			emergencyExpirationTime: "2026-12-17T10:00:00";
+			expirationTime: "2026-12-16T20:00:00";
 		}
 	>
 >;
@@ -74,8 +74,8 @@ export type ItemExpirationSettingsEventPassPointLiveOps03 = S<
 	ItemExpirationSettings<
 		"ITEM_EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_03",
 		{
-			emergencyExpirationTime: "2026-10-10T10:00:00";
-			expirationTime: "2026-10-09T20:00:00";
+			emergencyExpirationTime: "2027-01-01T20:00:00";
+			expirationTime: "2026-12-30T20:00:00";
 		}
 	>
 >;
@@ -83,8 +83,8 @@ export type ItemExpirationSettingsEventPassPointLiveOps04 = S<
 	ItemExpirationSettings<
 		"ITEM_EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_04",
 		{
-			emergencyExpirationTime: "2026-10-24T10:00:00";
-			expirationTime: "2026-10-23T20:00:00";
+			emergencyExpirationTime: "2027-01-15T20:00:00";
+			expirationTime: "2027-01-13T20:00:00";
 		}
 	>
 >;
@@ -154,8 +154,8 @@ export type ItemExpirationSettingsEventPassPointMonthly02 = S<
 	ItemExpirationSettings<
 		"ITEM_EXPIRATION_ITEM_EVENT_PASS_POINT_MONTHLY_02",
 		{
-			emergencyExpirationTime: "2026-11-07T10:00:00";
-			expirationTime: "2026-11-05T10:00:00";
+			emergencyExpirationTime: "2027-02-06T10:00:00";
+			expirationTime: "2027-02-04T10:00:00";
 		}
 	>
 >;

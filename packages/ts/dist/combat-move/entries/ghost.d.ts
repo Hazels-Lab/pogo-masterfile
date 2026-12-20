@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "ghost", 17 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "ghost", 18 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -203,6 +203,18 @@ export type CombatMoveV0464MoveRageFist = S<
 		}
 	>
 >;
+export type CombatMoveV0604MoveMultiAttackGhost = S<
+	CombatMove<
+		"COMBAT_V0604_MOVE_MULTI_ATTACK_GHOST",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_GHOST";
+			uniqueId: "MULTI_ATTACK_GHOST";
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type CombatMoveVmMoveTempEvolutionMegaV0302PokemonSableye = S<
 	CombatMove<
 		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0302_POKEMON_SABLEYE",
@@ -249,5 +261,6 @@ export type CombatMoveGhostMasterfileEntry =
 	| CombatMoveV0398MoveSpiritShackle
 	| CombatMoveV0405MoveMoongeistBeam
 	| CombatMoveV0464MoveRageFist
+	| CombatMoveV0604MoveMultiAttackGhost
 	| CombatMoveVmMoveTempEvolutionMegaV0302PokemonSableye
 	| CombatMoveVmMoveTempEvolutionMegaV0609PokemonChandelure;

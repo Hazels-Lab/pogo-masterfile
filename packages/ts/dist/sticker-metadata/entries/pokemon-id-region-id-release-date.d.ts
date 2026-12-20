@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "stickerMetadata", split "pokemon-id-region-id-release-date", 272 entries.
+// Generated from Pokémon GO masterfile — group "stickerMetadata", split "pokemon-id-region-id-release-date", 274 entries.
 
 import type { S } from "../../_utils";
 import type { StickerMetadata } from "../types";
@@ -2786,6 +2786,28 @@ export type StickerMetadataWinter20246 = S<
 		}
 	>
 >;
+export type StickerMetadataWinter20261 = S<
+	StickerMetadata<
+		"STICKER_WINTER_2026_1",
+		{
+			category: ["Pokemon"];
+			pokemonId: "TANGROWTH";
+			regionId: 3;
+			releaseDate: 20261222;
+		}
+	>
+>;
+export type StickerMetadataWinter20262 = S<
+	StickerMetadata<
+		"STICKER_WINTER_2026_2",
+		{
+			category: ["Pokemon"];
+			pokemonId: "CLODSIRE";
+			regionId: 2000;
+			releaseDate: 20261222;
+		}
+	>
+>;
 export type StickerMetadataWinterAmaura = S<
 	StickerMetadata<
 		"STICKER_WINTER_AMAURA",
@@ -3250,6 +3272,8 @@ export type StickerMetadataPokemonIdRegionIdReleaseDateMasterfileEntry =
 	| StickerMetadataWinter20244
 	| StickerMetadataWinter20245
 	| StickerMetadataWinter20246
+	| StickerMetadataWinter20261
+	| StickerMetadataWinter20262
 	| StickerMetadataWinterAmaura
 	| StickerMetadataWinterDarumaka
 	| StickerMetadataWinterGlaceon
