@@ -23,7 +23,6 @@ import (
 	"github.com/Hazels-Lab/pogo-masterfile/packages/go/combat_npc_trainer"
 	"github.com/Hazels-Lab/pogo-masterfile/packages/go/combat_ranking_proto_settings"
 	"github.com/Hazels-Lab/pogo-masterfile/packages/go/combat_type"
-	"github.com/Hazels-Lab/pogo-masterfile/packages/go/event_pass_settings"
 	"github.com/Hazels-Lab/pogo-masterfile/packages/go/event_pass_tier_settings"
 	"github.com/Hazels-Lab/pogo-masterfile/packages/go/evolution_chain_display_settings"
 	"github.com/Hazels-Lab/pogo-masterfile/packages/go/evolution_quest_template"
@@ -181,14 +180,14 @@ func parseEntry(data json.RawMessage) (MasterfileEntry, error) {
 			return nil, err
 		}
 		return e, nil
-	case "eventPassTierSettings":
-		var e event_pass_tier_settings.EventPassTierSettingsEntry
+	case "moveSettings":
+		var e move_settings.MoveSettingsEntry
 		if err := json.Unmarshal(data, &e); err != nil {
 			return nil, err
 		}
 		return e, nil
-	case "moveSettings":
-		var e move_settings.MoveSettingsEntry
+	case "eventPassTierSettings":
+		var e event_pass_tier_settings.EventPassTierSettingsEntry
 		if err := json.Unmarshal(data, &e); err != nil {
 			return nil, err
 		}
@@ -217,14 +216,14 @@ func parseEntry(data json.RawMessage) (MasterfileEntry, error) {
 			return nil, err
 		}
 		return e, nil
-	case "itemSettings":
-		var e item_settings.ItemSettingsEntry
+	case "featureGate":
+		var e feature_gate.FeatureGateEntry
 		if err := json.Unmarshal(data, &e); err != nil {
 			return nil, err
 		}
 		return e, nil
-	case "featureGate":
-		var e feature_gate.FeatureGateEntry
+	case "itemSettings":
+		var e item_settings.ItemSettingsEntry
 		if err := json.Unmarshal(data, &e); err != nil {
 			return nil, err
 		}
@@ -295,6 +294,12 @@ func parseEntry(data json.RawMessage) (MasterfileEntry, error) {
 			return nil, err
 		}
 		return e, nil
+	case "nonCombatMoveSettings":
+		var e non_combat_move_settings.NonCombatMoveSettingsEntry
+		if err := json.Unmarshal(data, &e); err != nil {
+			return nil, err
+		}
+		return e, nil
 	case "itemExpirationSettings":
 		var e item_expiration_settings.ItemExpirationSettingsEntry
 		if err := json.Unmarshal(data, &e); err != nil {
@@ -321,12 +326,6 @@ func parseEntry(data json.RawMessage) (MasterfileEntry, error) {
 		return e, nil
 	case "iapCategoryDisplay":
 		var e iap_category_display.IapCategoryDisplayEntry
-		if err := json.Unmarshal(data, &e); err != nil {
-			return nil, err
-		}
-		return e, nil
-	case "nonCombatMoveSettings":
-		var e non_combat_move_settings.NonCombatMoveSettingsEntry
 		if err := json.Unmarshal(data, &e); err != nil {
 			return nil, err
 		}
@@ -409,12 +408,6 @@ func parseEntry(data json.RawMessage) (MasterfileEntry, error) {
 			return nil, err
 		}
 		return e, nil
-	case "rollBack":
-		var e roll_back.RollBackEntry
-		if err := json.Unmarshal(data, &e); err != nil {
-			return nil, err
-		}
-		return e, nil
 	case "codeGateProto":
 		var e code_gate_proto.CodeGateProtoEntry
 		if err := json.Unmarshal(data, &e); err != nil {
@@ -429,6 +422,12 @@ func parseEntry(data json.RawMessage) (MasterfileEntry, error) {
 		return e, nil
 	case "pokemonHomeEnergyCosts":
 		var e pokemon_home_energy_costs.PokemonHomeEnergyCostsEntry
+		if err := json.Unmarshal(data, &e); err != nil {
+			return nil, err
+		}
+		return e, nil
+	case "rollBack":
+		var e roll_back.RollBackEntry
 		if err := json.Unmarshal(data, &e); err != nil {
 			return nil, err
 		}
@@ -453,12 +452,6 @@ func parseEntry(data json.RawMessage) (MasterfileEntry, error) {
 		return e, nil
 	case "avatarGroupOrderSettings":
 		var e avatar_group_order_settings.AvatarGroupOrderSettingsEntry
-		if err := json.Unmarshal(data, &e); err != nil {
-			return nil, err
-		}
-		return e, nil
-	case "eventPassSettings":
-		var e event_pass_settings.EventPassSettingsEntry
 		if err := json.Unmarshal(data, &e); err != nil {
 			return nil, err
 		}
@@ -789,6 +782,12 @@ func parseEntry(data json.RawMessage) (MasterfileEntry, error) {
 		return e, nil
 	case "eventMapRefreshSettings":
 		var e singletons.EventMapRefreshSettingsEntry
+		if err := json.Unmarshal(data, &e); err != nil {
+			return nil, err
+		}
+		return e, nil
+	case "eventPassSettings":
+		var e singletons.EventPassSettingsEntry
 		if err := json.Unmarshal(data, &e); err != nil {
 			return nil, err
 		}
@@ -1361,6 +1360,12 @@ func parseEntry(data json.RawMessage) (MasterfileEntry, error) {
 		switch probe.TemplateID {
 		case "LOCATION_CARD_FEATURE_SETTINGS":
 			var e singletons.LocationCardFeatureSettingsEntry
+			if err := json.Unmarshal(data, &e); err != nil {
+				return nil, err
+			}
+			return e, nil
+		case "QUEST_SHARED_SETTINGS":
+			var e singletons.QuestSharedSettingsEntry
 			if err := json.Unmarshal(data, &e); err != nil {
 				return nil, err
 			}

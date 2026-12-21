@@ -53,6 +53,7 @@ import type {
 	EncounterSettings,
 	ErrorReportingSettings,
 	EventMapRefreshSettings,
+	EventPassSettings,
 	EventPlannerPopularNotificationSettings,
 	ExternalAddressableAssetsSettings,
 	FeatureUnlockLevelSettings,
@@ -111,6 +112,7 @@ import type {
 	PrimalEvoSettings,
 	PtcOauthSettings,
 	QuestDialogueInboxSettings,
+	QuestSharedSettings,
 	RaidEntryCostSettings,
 	RaidLobbyCounterSettings,
 	RaidSettings,
@@ -201,6 +203,7 @@ export type EggHatchImprovementsSettingsType = W<EggHatchImprovementsSettings>;
 export type EncounterSettingsType = W<EncounterSettings>;
 export type ErrorReportingSettingsType = W<ErrorReportingSettings>;
 export type EventMapRefreshSettingsType = W<EventMapRefreshSettings>;
+export type EventPassSettingsType = W<EventPassSettings>;
 export type EventPlannerPopularNotificationSettingsType = W<EventPlannerPopularNotificationSettings>;
 export type ExternalAddressableAssetsSettingsType = W<ExternalAddressableAssetsSettings>;
 export type FeatureUnlockLevelSettingsType = W<FeatureUnlockLevelSettings>;
@@ -259,6 +262,7 @@ export type PowerUpPokestopsSettingsType = W<PowerUpPokestopsSettings>;
 export type PrimalEvoSettingsType = W<PrimalEvoSettings>;
 export type PtcOauthSettingsType = W<PtcOauthSettings>;
 export type QuestDialogueInboxSettingsType = W<QuestDialogueInboxSettings>;
+export type QuestSharedSettingsType = W<QuestSharedSettings>;
 export type RaidEntryCostSettingsType = W<RaidEntryCostSettings>;
 export type RaidLobbyCounterSettingsType = W<RaidLobbyCounterSettings>;
 export type RaidSettingsType = W<RaidSettings>;
@@ -349,6 +353,7 @@ export type Singletons =
 	| EncounterSettingsType
 	| ErrorReportingSettingsType
 	| EventMapRefreshSettingsType
+	| EventPassSettingsType
 	| EventPlannerPopularNotificationSettingsType
 	| ExternalAddressableAssetsSettingsType
 	| FeatureUnlockLevelSettingsType
@@ -407,6 +412,7 @@ export type Singletons =
 	| PrimalEvoSettingsType
 	| PtcOauthSettingsType
 	| QuestDialogueInboxSettingsType
+	| QuestSharedSettingsType
 	| RaidEntryCostSettingsType
 	| RaidLobbyCounterSettingsType
 	| RaidSettingsType

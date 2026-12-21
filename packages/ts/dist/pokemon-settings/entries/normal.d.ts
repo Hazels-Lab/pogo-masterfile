@@ -10444,7 +10444,7 @@ export type PokemonSettingsV0398PokemonStaraptor = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["BRAVE_BIRD", "HEAT_WAVE", "CLOSE_COMBAT", "FLY"];
+			cinematicMoves: ["BRAVE_BIRD", "HEAT_WAVE", "CLOSE_COMBAT", "FLY", "BLAZE_KICK"];
 			eliteQuickMove: ["GUST_FAST"];
 			encounter: {
 				attackProbability: 0.2;
@@ -10555,7 +10555,7 @@ export type PokemonSettingsV0398PokemonStaraptorNormal = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["BRAVE_BIRD", "HEAT_WAVE", "CLOSE_COMBAT", "FLY"];
+			cinematicMoves: ["BRAVE_BIRD", "HEAT_WAVE", "CLOSE_COMBAT", "FLY", "BLAZE_KICK"];
 			eliteQuickMove: ["GUST_FAST"];
 			encounter: {
 				attackProbability: 0.2;
@@ -18251,9 +18251,14 @@ export type PokemonSettingsV0772PokemonTypeNull = S<
 			};
 			evolutionBranch: [
 				{
-					candyCost: 200;
+					candyCost: 50;
 					evolution: "SILVALLY";
 					form: "SILVALLY_NORMAL";
+					questDisplay: [
+						{
+							questRequirementTemplateId: "SILVALLY_EVOLUTION_QUEST";
+						},
+					];
 				},
 			];
 			familyId: "FAMILY_TYPE_NULL";
@@ -18307,9 +18312,14 @@ export type PokemonSettingsV0772PokemonTypeNullNormal = S<
 			};
 			evolutionBranch: [
 				{
-					candyCost: 200;
+					candyCost: 50;
 					evolution: "SILVALLY";
 					form: "SILVALLY_NORMAL";
+					questDisplay: [
+						{
+							questRequirementTemplateId: "SILVALLY_EVOLUTION_QUEST";
+						},
+					];
 				},
 			];
 			familyId: "FAMILY_TYPE_NULL";
@@ -18365,6 +18375,229 @@ export type PokemonSettingsV0773PokemonSilvally = S<
 				movementType: "MOVEMENT_JUMP";
 			};
 			familyId: "FAMILY_TYPE_NULL";
+			formChange: [
+				{
+					availableForm: ["SILVALLY_FIGHTING"];
+					item: "ITEM_MEMORY_SHARD_FIGHTING";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_FIGHTING"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FLYING"];
+					item: "ITEM_MEMORY_SHARD_FLYING";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_FLYING"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_POISON"];
+					item: "ITEM_MEMORY_SHARD_POISON";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_POISON"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GROUND"];
+					item: "ITEM_MEMORY_SHARD_GROUND";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_GROUND"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ROCK"];
+					item: "ITEM_MEMORY_SHARD_ROCK";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_ROCK"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_BUG"];
+					item: "ITEM_MEMORY_SHARD_BUG";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_BUG"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GHOST"];
+					item: "ITEM_MEMORY_SHARD_GHOST";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_GHOST"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_STEEL"];
+					item: "ITEM_MEMORY_SHARD_STEEL";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_STEEL"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FIRE"];
+					item: "ITEM_MEMORY_SHARD_FIRE";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_FIRE"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_WATER"];
+					item: "ITEM_MEMORY_SHARD_WATER";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_WATER"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GRASS"];
+					item: "ITEM_MEMORY_SHARD_GRASS";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_GRASS"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ELECTRIC"];
+					item: "ITEM_MEMORY_SHARD_ELECTRIC";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_ELECTRIC"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_PSYCHIC"];
+					item: "ITEM_MEMORY_SHARD_PSYCHIC";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_PSYCHIC"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ICE"];
+					item: "ITEM_MEMORY_SHARD_ICE";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_ICE"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_DRAGON"];
+					item: "ITEM_MEMORY_SHARD_DRAGON";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_DRAGON"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_DARK"];
+					item: "ITEM_MEMORY_SHARD_DARK";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_DARK"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FAIRY"];
+					item: "ITEM_MEMORY_SHARD_FAIRY";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_FAIRY"];
+							},
+						];
+					};
+				},
+			];
 			heightStdDev: 0.2875;
 			ibfc: object;
 			isTradable: true;
@@ -18418,6 +18651,229 @@ export type PokemonSettingsV0773PokemonSilvallyNormal = S<
 			};
 			familyId: "FAMILY_TYPE_NULL";
 			form: "SILVALLY_NORMAL";
+			formChange: [
+				{
+					availableForm: ["SILVALLY_FIGHTING"];
+					item: "ITEM_MEMORY_SHARD_FIGHTING";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_FIGHTING"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FLYING"];
+					item: "ITEM_MEMORY_SHARD_FLYING";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_FLYING"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_POISON"];
+					item: "ITEM_MEMORY_SHARD_POISON";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_POISON"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GROUND"];
+					item: "ITEM_MEMORY_SHARD_GROUND";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_GROUND"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ROCK"];
+					item: "ITEM_MEMORY_SHARD_ROCK";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_ROCK"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_BUG"];
+					item: "ITEM_MEMORY_SHARD_BUG";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_BUG"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GHOST"];
+					item: "ITEM_MEMORY_SHARD_GHOST";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_GHOST"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_STEEL"];
+					item: "ITEM_MEMORY_SHARD_STEEL";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_STEEL"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FIRE"];
+					item: "ITEM_MEMORY_SHARD_FIRE";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_FIRE"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_WATER"];
+					item: "ITEM_MEMORY_SHARD_WATER";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_WATER"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GRASS"];
+					item: "ITEM_MEMORY_SHARD_GRASS";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_GRASS"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ELECTRIC"];
+					item: "ITEM_MEMORY_SHARD_ELECTRIC";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_ELECTRIC"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_PSYCHIC"];
+					item: "ITEM_MEMORY_SHARD_PSYCHIC";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_PSYCHIC"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ICE"];
+					item: "ITEM_MEMORY_SHARD_ICE";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_ICE"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_DRAGON"];
+					item: "ITEM_MEMORY_SHARD_DRAGON";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_DRAGON"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_DARK"];
+					item: "ITEM_MEMORY_SHARD_DARK";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_DARK"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FAIRY"];
+					item: "ITEM_MEMORY_SHARD_FAIRY";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_NORMAL"];
+								replacementMoves: ["MULTI_ATTACK_FAIRY"];
+							},
+						];
+					};
+				},
+			];
 			heightStdDev: 0.2875;
 			ibfc: object;
 			isTradable: true;
@@ -18425,6 +18881,7 @@ export type PokemonSettingsV0773PokemonSilvallyNormal = S<
 			kmBuddyDistance: 20;
 			modelHeight: 1;
 			modelScaleV2: 1;
+			parentPokemonId: "TYPE_NULL";
 			pokedexHeightM: 2.3;
 			pokedexWeightKg: 100.5;
 			pokemonClass: "POKEMON_CLASS_LEGENDARY";
@@ -18570,7 +19027,7 @@ export type PokemonSettingsV0780PokemonDrampa = S<
 				cylinderHeightM: 1.4;
 				cylinderRadiusM: 1.3;
 			};
-			cinematicMoves: ["OUTRAGE", "DRAGON_PULSE", "FLY", "SWIFT"];
+			cinematicMoves: ["OUTRAGE", "DRAGON_PULSE", "FLY", "SWIFT", "HEAT_WAVE"];
 			encounter: {
 				attackProbability: 0.1;
 				cameraDistance: 4;
@@ -18627,7 +19084,7 @@ export type PokemonSettingsV0780PokemonDrampaNormal = S<
 				cylinderHeightM: 1.4;
 				cylinderRadiusM: 1.3;
 			};
-			cinematicMoves: ["OUTRAGE", "DRAGON_PULSE", "FLY", "SWIFT"];
+			cinematicMoves: ["OUTRAGE", "DRAGON_PULSE", "FLY", "SWIFT", "HEAT_WAVE"];
 			encounter: {
 				attackProbability: 0.1;
 				cameraDistance: 4;

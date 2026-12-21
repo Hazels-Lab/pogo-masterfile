@@ -55,6 +55,8 @@ pub enum EvolutionQuestTemplateTemplateId {
     PawmotEvolutionQuest,
     #[serde(rename = "RUNERIGUS_EVOLUTION_QUEST")]
     RunerigusEvolutionQuest,
+    #[serde(rename = "SILVALLY_EVOLUTION_QUEST")]
+    SilvallyEvolutionQuest,
     #[serde(rename = "SIRFETCHD_EVOLUTION_QUEST")]
     SirfetchdEvolutionQuest,
     #[serde(rename = "SLOWBRO_G_EVOLUTION_QUEST")]

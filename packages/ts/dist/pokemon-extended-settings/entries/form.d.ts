@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "pokemonExtendedSettings", split "form", 1168 entries.
+// Generated from Pokémon GO masterfile — group "pokemonExtendedSettings", split "form", 1171 entries.
 
 import type { S } from "../../_utils";
 import type { PokemonExtendedSettings } from "../types";
@@ -1941,6 +1941,23 @@ export type PokemonExtendedSettingsV0114PokemonTangelaNormal = S<
 		}
 	>
 >;
+export type PokemonExtendedSettingsV0114PokemonTangelaWinter202601 = S<
+	PokemonExtendedSettings<
+		"EXTENDED_V0114_POKEMON_TANGELA_WINTER_2026_01",
+		{
+			form: "TANGELA_WINTER_2026_01";
+			sizeSettings: {
+				mLowerBound: 0.75;
+				mUpperBound: 1.25;
+				xlUpperBound: 1.5;
+				xsLowerBound: 0.5;
+				xxlUpperBound: 2;
+				xxsLowerBound: 0.49;
+			};
+			uniqueId: "TANGELA";
+		}
+	>
+>;
 export type PokemonExtendedSettingsV0116PokemonHorseaNormal = S<
 	PokemonExtendedSettings<
 		"EXTENDED_V0116_POKEMON_HORSEA_NORMAL",
@@ -3153,6 +3170,23 @@ export type PokemonExtendedSettingsV0194PokemonWooperPaldea = S<
 		"EXTENDED_V0194_POKEMON_WOOPER_PALDEA",
 		{
 			form: "WOOPER_PALDEA";
+			sizeSettings: {
+				mLowerBound: 0.3075;
+				mUpperBound: 0.5125;
+				xlUpperBound: 0.615;
+				xsLowerBound: 0.205;
+				xxlUpperBound: 0.7175;
+				xxsLowerBound: 0.2009;
+			};
+			uniqueId: "WOOPER";
+		}
+	>
+>;
+export type PokemonExtendedSettingsV0194PokemonWooperPaldeaWinter202601 = S<
+	PokemonExtendedSettings<
+		"EXTENDED_V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01",
+		{
+			form: "WOOPER_PALDEA_WINTER_2026_01";
 			sizeSettings: {
 				mLowerBound: 0.3075;
 				mUpperBound: 0.5125;
@@ -7956,6 +7990,23 @@ export type PokemonExtendedSettingsV0465PokemonTangrowthNormal = S<
 		}
 	>
 >;
+export type PokemonExtendedSettingsV0465PokemonTangrowthWinter202601 = S<
+	PokemonExtendedSettings<
+		"EXTENDED_V0465_POKEMON_TANGROWTH_WINTER_2026_01",
+		{
+			form: "TANGROWTH_WINTER_2026_01";
+			sizeSettings: {
+				mLowerBound: 1.5;
+				mUpperBound: 2.5;
+				xlUpperBound: 3;
+				xsLowerBound: 1;
+				xxlUpperBound: 3.5;
+				xxsLowerBound: 0.98;
+			};
+			uniqueId: "TANGROWTH";
+		}
+	>
+>;
 export type PokemonExtendedSettingsV0468PokemonTogekissNormal = S<
 	PokemonExtendedSettings<
 		"EXTENDED_V0468_POKEMON_TOGEKISS_NORMAL",
@@ -8072,23 +8123,6 @@ export type PokemonExtendedSettingsV0477PokemonDusknoirNormal = S<
 				xxsLowerBound: 1.078;
 			};
 			uniqueId: "DUSKNOIR";
-		}
-	>
->;
-export type PokemonExtendedSettingsV0478PokemonFroslassNormal = S<
-	PokemonExtendedSettings<
-		"EXTENDED_V0478_POKEMON_FROSLASS_NORMAL",
-		{
-			form: "FROSLASS_NORMAL";
-			sizeSettings: {
-				mLowerBound: 0.975;
-				mUpperBound: 1.625;
-				xlUpperBound: 1.95;
-				xsLowerBound: 0.65;
-				xxlUpperBound: 2.015;
-				xxsLowerBound: 0.637;
-			};
-			uniqueId: "FROSLASS";
 		}
 	>
 >;
@@ -19176,6 +19210,23 @@ export type PokemonExtendedSettingsV0980PokemonClodsireNormal = S<
 		}
 	>
 >;
+export type PokemonExtendedSettingsV0980PokemonClodsireWinter202601 = S<
+	PokemonExtendedSettings<
+		"EXTENDED_V0980_POKEMON_CLODSIRE_WINTER_2026_01",
+		{
+			form: "CLODSIRE_WINTER_2026_01";
+			sizeSettings: {
+				mLowerBound: 1.35;
+				mUpperBound: 2.25;
+				xlUpperBound: 2.7;
+				xsLowerBound: 0.9;
+				xxlUpperBound: 2.79;
+				xxsLowerBound: 0.882;
+			};
+			uniqueId: "CLODSIRE";
+		}
+	>
+>;
 export type PokemonExtendedSettingsV0981PokemonFarigirafNormal = S<
 	PokemonExtendedSettings<
 		"EXTENDED_V0981_POKEMON_FARIGIRAF_NORMAL",
@@ -20125,6 +20176,7 @@ export type PokemonExtendedSettingsFormMasterfileEntry =
 	| PokemonExtendedSettingsV0110PokemonWeezingGalarian
 	| PokemonExtendedSettingsV0110PokemonWeezingNormal
 	| PokemonExtendedSettingsV0114PokemonTangelaNormal
+	| PokemonExtendedSettingsV0114PokemonTangelaWinter202601
 	| PokemonExtendedSettingsV0116PokemonHorseaNormal
 	| PokemonExtendedSettingsV0117PokemonSeadraNormal
 	| PokemonExtendedSettingsV0118PokemonGoldeenNormal
@@ -20197,6 +20249,7 @@ export type PokemonExtendedSettingsFormMasterfileEntry =
 	| PokemonExtendedSettingsV0193PokemonYanmaNormal
 	| PokemonExtendedSettingsV0194PokemonWooperNormal
 	| PokemonExtendedSettingsV0194PokemonWooperPaldea
+	| PokemonExtendedSettingsV0194PokemonWooperPaldeaWinter202601
 	| PokemonExtendedSettingsV0195PokemonQuagsireNormal
 	| PokemonExtendedSettingsV0196PokemonEspeonGofest2024Sscarf
 	| PokemonExtendedSettingsV0197PokemonUmbreonGofest2024Mscarf
@@ -20476,6 +20529,7 @@ export type PokemonExtendedSettingsFormMasterfileEntry =
 	| PokemonExtendedSettingsV0462PokemonMagnezoneNormal
 	| PokemonExtendedSettingsV0463PokemonLickilickyNormal
 	| PokemonExtendedSettingsV0465PokemonTangrowthNormal
+	| PokemonExtendedSettingsV0465PokemonTangrowthWinter202601
 	| PokemonExtendedSettingsV0468PokemonTogekissNormal
 	| PokemonExtendedSettingsV0469PokemonYanmegaNormal
 	| PokemonExtendedSettingsV0472PokemonGliscorNormal
@@ -20483,7 +20537,6 @@ export type PokemonExtendedSettingsFormMasterfileEntry =
 	| PokemonExtendedSettingsV0474PokemonPorygonZNormal
 	| PokemonExtendedSettingsV0476PokemonProbopassNormal
 	| PokemonExtendedSettingsV0477PokemonDusknoirNormal
-	| PokemonExtendedSettingsV0478PokemonFroslassNormal
 	| PokemonExtendedSettingsV0479PokemonRotomFan
 	| PokemonExtendedSettingsV0479PokemonRotomFrost
 	| PokemonExtendedSettingsV0479PokemonRotomHeat
@@ -21130,6 +21183,7 @@ export type PokemonExtendedSettingsFormMasterfileEntry =
 	| PokemonExtendedSettingsV0978PokemonTatsugiriStretchy
 	| PokemonExtendedSettingsV0979PokemonAnnihilapeNormal
 	| PokemonExtendedSettingsV0980PokemonClodsireNormal
+	| PokemonExtendedSettingsV0980PokemonClodsireWinter202601
 	| PokemonExtendedSettingsV0981PokemonFarigirafNormal
 	| PokemonExtendedSettingsV0982PokemonDudunsparceThree
 	| PokemonExtendedSettingsV0982PokemonDudunsparceTwo

@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "electric", 25 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "electric", 26 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -388,6 +388,23 @@ export type MoveSettingsV0497MovePlasmaFists = S<
 		}
 	>
 >;
+export type MoveSettingsV0609MoveMultiAttackElectric = S<
+	MoveSettings<
+		"V0609_MOVE_MULTI_ATTACK_ELECTRIC",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: "MULTI_ATTACK_ELECTRIC";
+			pokemonType: "POKEMON_TYPE_ELECTRIC";
+			power: 125;
+			vfxName: "techno_blast_shock";
+		}
+	>
+>;
 export type MoveSettingsVmMoveTempEvolutionMegaV0310PokemonManectric = S<
 	MoveSettings<
 		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0310_POKEMON_MANECTRIC",
@@ -528,6 +545,7 @@ export type MoveSettingsElectricMasterfileEntry =
 	| MoveSettingsV0406MoveAuraWheelElectric
 	| MoveSettingsV0472MoveThunderCage
 	| MoveSettingsV0497MovePlasmaFists
+	| MoveSettingsV0609MoveMultiAttackElectric
 	| MoveSettingsVmMoveTempEvolutionMegaV0310PokemonManectric
 	| MoveSettingsVmMoveTempEvolutionMegaXV0026PokemonRaichu
 	| MoveSettingsVmMoveTempEvolutionMegaYV0026PokemonRaichu
