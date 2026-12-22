@@ -107,6 +107,8 @@ pub enum SingletonsTemplateId {
     EncounterSettings,
     #[serde(rename = "ERROR_REPORTING_SETTINGS_PRE_LOGIN")]
     ErrorReportingSettingsPreLogin,
+    #[serde(rename = "EVENT_PASS_DECEMBER2026_SEASON")]
+    EventPassDecember2026Season,
     #[serde(rename = "EVENT_PLANNER_POPULAR_RAID_RSVP_SETTINGS")]
     EventPlannerPopularRaidRsvpSettings,
     #[serde(rename = "EVENT_PLANNER_SETTINGS")]
@@ -223,6 +225,8 @@ pub enum SingletonsTemplateId {
     PtcOauthSettings,
     #[serde(rename = "QUEST_DIALOGUE_INBOX_SETTINGS")]
     QuestDialogueInboxSettings,
+    #[serde(rename = "QUEST_SHARED_SETTINGS")]
+    QuestSharedSettings,
     #[serde(rename = "RAID_CLIENT_SETTINGS")]
     RaidClientSettings,
     #[serde(rename = "RAID_ENTRY_COST_SETTINGS")]

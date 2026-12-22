@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "ground", 15 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "ground", 16 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -7,7 +7,7 @@ export type CombatMoveV0026MoveDig = S<
 	CombatMove<
 		"COMBAT_V0026_MOVE_DIG",
 		{
-			energyDelta: -50;
+			energyDelta: -45;
 			power: 70;
 			type: "POKEMON_TYPE_GROUND";
 			uniqueId: "DIG";
@@ -71,8 +71,8 @@ export type CombatMoveV0096MoveMudBomb = S<
 	CombatMove<
 		"COMBAT_V0096_MOVE_MUD_BOMB",
 		{
-			energyDelta: -45;
-			power: 65;
+			energyDelta: -50;
+			power: 75;
 			type: "POKEMON_TYPE_GROUND";
 			uniqueId: "MUD_BOMB";
 			vfxName: "mud_bomb";
@@ -186,7 +186,7 @@ export type CombatMoveV0396MoveSandsearStorm = S<
 				targetAttackStatStageChange: -1;
 			};
 			energyDelta: -45;
-			power: 60;
+			power: 70;
 			type: "POKEMON_TYPE_GROUND";
 			uniqueId: "SANDSEAR_STORM";
 			vfxName: "sandsear_storm";
@@ -202,6 +202,18 @@ export type CombatMoveV0403MoveSandAttackFast = S<
 			type: "POKEMON_TYPE_GROUND";
 			uniqueId: "SAND_ATTACK_FAST";
 			vfxName: "sand_attack";
+		}
+	>
+>;
+export type CombatMoveV0601MoveMultiAttackGround = S<
+	CombatMove<
+		"COMBAT_V0601_MOVE_MULTI_ATTACK_GROUND",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_GROUND";
+			uniqueId: "MULTI_ATTACK_GROUND";
+			vfxName: "techno_blast_normal";
 		}
 	>
 >;
@@ -221,4 +233,5 @@ export type CombatMoveGroundMasterfileEntry =
 	| CombatMoveV0377MoveHighHorsepower
 	| CombatMoveV0393MoveScorchingSands
 	| CombatMoveV0396MoveSandsearStorm
-	| CombatMoveV0403MoveSandAttackFast;
+	| CombatMoveV0403MoveSandAttackFast
+	| CombatMoveV0601MoveMultiAttackGround;

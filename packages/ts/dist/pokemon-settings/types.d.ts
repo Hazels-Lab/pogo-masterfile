@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "pokemonSettings", 2496 entries (structural types).
+// Generated from Pokémon GO masterfile — group "pokemonSettings", 2504 entries (structural types).
 
 import type { W } from "../_utils";
 import type { TypeEffectiveTemplateID } from "../type-effective/entries";
@@ -29,14 +29,14 @@ export interface PokemonSettingsData {
 	buddyWalkedMegaEnergyAwards?: [
 		{
 			megaEnergyAwardAmount: number;
-			megaPokemonId: "CHARIZARD" | "GARDEVOIR" | "MEWTWO" | "RAICHU";
-			tempEvoId?: "TEMP_EVOLUTION_MEGA_X";
+			megaPokemonId: "CHARIZARD" | "GARDEVOIR" | "GLALIE" | "MEWTWO" | "RAICHU";
+			tempEvoId?: "TEMP_EVOLUTION_MEGA" | "TEMP_EVOLUTION_MEGA_X";
 		},
 		{
-			genderRequirement?: "MALE";
+			genderRequirement?: "FEMALE" | "MALE";
 			megaEnergyAwardAmount: number;
-			megaPokemonId: "CHARIZARD" | "GALLADE" | "MEWTWO" | "RAICHU";
-			tempEvoId?: "TEMP_EVOLUTION_MEGA_Y";
+			megaPokemonId: "CHARIZARD" | "FROSLASS" | "GALLADE" | "MEWTWO" | "RAICHU";
+			tempEvoId?: "TEMP_EVOLUTION_MEGA" | "TEMP_EVOLUTION_MEGA_Y";
 		},
 	];
 	camera: {
@@ -176,6 +176,7 @@ export interface PokemonSettingsData {
 					| "PANCHAM_EVOLUTION_QUEST"
 					| "PAWMOT_EVOLUTION_QUEST"
 					| "RUNERIGUS_EVOLUTION_QUEST"
+					| "SILVALLY_EVOLUTION_QUEST"
 					| "SIRFETCHD_EVOLUTION_QUEST"
 					| "SLOWBRO_G_EVOLUTION_QUEST"
 					| "SLOWKING_G_EVOLUTION_QUEST"
@@ -219,6 +220,24 @@ export interface PokemonSettingsData {
 			| "NECROZMA_NORMAL"
 			| "SHAYMIN_LAND"
 			| "SHAYMIN_SKY"
+			| "SILVALLY_BUG"
+			| "SILVALLY_DARK"
+			| "SILVALLY_DRAGON"
+			| "SILVALLY_ELECTRIC"
+			| "SILVALLY_FAIRY"
+			| "SILVALLY_FIGHTING"
+			| "SILVALLY_FIRE"
+			| "SILVALLY_FLYING"
+			| "SILVALLY_GHOST"
+			| "SILVALLY_GRASS"
+			| "SILVALLY_GROUND"
+			| "SILVALLY_ICE"
+			| "SILVALLY_NORMAL"
+			| "SILVALLY_POISON"
+			| "SILVALLY_PSYCHIC"
+			| "SILVALLY_ROCK"
+			| "SILVALLY_STEEL"
+			| "SILVALLY_WATER"
 			| "ZACIAN_CROWNED_SWORD"
 			| "ZACIAN_HERO"
 			| "ZAMAZENTA_CROWNED_SHIELD"
@@ -270,6 +289,23 @@ export interface PokemonSettingsData {
 			| "FUSION_RESOURCE_DUSKMANE_NECROZMA"
 			| "FUSION_RESOURCE_WHITE_KYUREM"
 			| "ITEM_BEANS"
+			| "ITEM_MEMORY_SHARD_BUG"
+			| "ITEM_MEMORY_SHARD_DARK"
+			| "ITEM_MEMORY_SHARD_DRAGON"
+			| "ITEM_MEMORY_SHARD_ELECTRIC"
+			| "ITEM_MEMORY_SHARD_FAIRY"
+			| "ITEM_MEMORY_SHARD_FIGHTING"
+			| "ITEM_MEMORY_SHARD_FIRE"
+			| "ITEM_MEMORY_SHARD_FLYING"
+			| "ITEM_MEMORY_SHARD_GHOST"
+			| "ITEM_MEMORY_SHARD_GRASS"
+			| "ITEM_MEMORY_SHARD_GROUND"
+			| "ITEM_MEMORY_SHARD_ICE"
+			| "ITEM_MEMORY_SHARD_POISON"
+			| "ITEM_MEMORY_SHARD_PSYCHIC"
+			| "ITEM_MEMORY_SHARD_ROCK"
+			| "ITEM_MEMORY_SHARD_STEEL"
+			| "ITEM_MEMORY_SHARD_WATER"
 			| "ITEM_RESOURCE_CROWNED_ZACIAN"
 			| "ITEM_RESOURCE_CROWNED_ZAMAZENTA";
 		itemCostCount?: number;
@@ -290,7 +326,31 @@ export interface PokemonSettingsData {
 		moveReassignment?: {
 			cinematicMoves: [
 				{
-					existingMoves?: ["BEHEMOTH_BASH" | "BEHEMOTH_BLADE" | "GLACIATE" | "IRON_HEAD" | "SECRET_SWORD"];
+					existingMoves?: [
+						| "BEHEMOTH_BASH"
+						| "BEHEMOTH_BLADE"
+						| "GLACIATE"
+						| "IRON_HEAD"
+						| "MULTI_ATTACK_BUG"
+						| "MULTI_ATTACK_DARK"
+						| "MULTI_ATTACK_DRAGON"
+						| "MULTI_ATTACK_ELECTRIC"
+						| "MULTI_ATTACK_FAIRY"
+						| "MULTI_ATTACK_FIGHTING"
+						| "MULTI_ATTACK_FIRE"
+						| "MULTI_ATTACK_FLYING"
+						| "MULTI_ATTACK_GHOST"
+						| "MULTI_ATTACK_GRASS"
+						| "MULTI_ATTACK_GROUND"
+						| "MULTI_ATTACK_ICE"
+						| "MULTI_ATTACK_NORMAL"
+						| "MULTI_ATTACK_POISON"
+						| "MULTI_ATTACK_PSYCHIC"
+						| "MULTI_ATTACK_ROCK"
+						| "MULTI_ATTACK_STEEL"
+						| "MULTI_ATTACK_WATER"
+						| "SECRET_SWORD",
+					];
 					replacementMoves: Array<
 						| "AQUA_JET"
 						| "BEHEMOTH_BASH"
@@ -301,6 +361,24 @@ export interface PokemonSettingsData {
 						| "ICE_BURN"
 						| "IRON_HEAD"
 						| "MOONGEIST_BEAM"
+						| "MULTI_ATTACK_BUG"
+						| "MULTI_ATTACK_DARK"
+						| "MULTI_ATTACK_DRAGON"
+						| "MULTI_ATTACK_ELECTRIC"
+						| "MULTI_ATTACK_FAIRY"
+						| "MULTI_ATTACK_FIGHTING"
+						| "MULTI_ATTACK_FIRE"
+						| "MULTI_ATTACK_FLYING"
+						| "MULTI_ATTACK_GHOST"
+						| "MULTI_ATTACK_GRASS"
+						| "MULTI_ATTACK_GROUND"
+						| "MULTI_ATTACK_ICE"
+						| "MULTI_ATTACK_NORMAL"
+						| "MULTI_ATTACK_POISON"
+						| "MULTI_ATTACK_PSYCHIC"
+						| "MULTI_ATTACK_ROCK"
+						| "MULTI_ATTACK_STEEL"
+						| "MULTI_ATTACK_WATER"
 						| "SACRED_SWORD"
 						| "SECRET_SWORD"
 						| "SUNSTEEL_STRIKE"
@@ -325,7 +403,7 @@ export interface PokemonSettingsData {
 	}>;
 	heightStdDev: number;
 	ibfc: {
-		alternateForm?: "AEGISLASH_BLADE" | "MIMIKYU_BUSTED" | "MINIOR_METEOR" | "MORPEKO_HANGRY";
+		alternateForm?: "AEGISLASH_BLADE" | "MIMIKYU_BUSTED" | "MINIOR_METEOR" | "MORPEKO_HANGRY" | "WISHIWASHI_SCHOOL";
 		alternateForms?: ["CRAMORANT_GULPING", "CRAMORANT_GORGING"];
 		alternateToDefaultIbfcSettings?: {
 			animationDurationTurns: number;
@@ -335,7 +413,7 @@ export interface PokemonSettingsData {
 			replacementMove?: "AURA_WHEEL_ELECTRIC";
 		};
 		combatEnable?: boolean;
-		defaultForm?: "AEGISLASH_SHIELD" | "CRAMORANT_NORMAL" | "MIMIKYU_DISGUISED" | "MORPEKO_FULL_BELLY";
+		defaultForm?: "AEGISLASH_SHIELD" | "CRAMORANT_NORMAL" | "MIMIKYU_DISGUISED" | "MORPEKO_FULL_BELLY" | "WISHIWASHI_SOLO";
 		defaultForms?: ["MINIOR_BLUE", "MINIOR_GREEN", "MINIOR_INDIGO", "MINIOR_ORANGE", "MINIOR_RED", "MINIOR_VIOLET", "MINIOR_YELLOW"];
 		defaultToAlternateIbfcSettings?: {
 			animationDurationTurns: number;
@@ -408,6 +486,7 @@ export interface PokemonSettingsData {
 			| "TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL"
 			| "TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE"
 			| "TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL"
+			| "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO"
 			| "TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE"
 			| "TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE"
 			| "TEMP_EVOLUTION_MEGA_V0227_POKEMON_SKARMORY"
@@ -415,6 +494,7 @@ export interface PokemonSettingsData {
 			| "TEMP_EVOLUTION_MEGA_V0302_POKEMON_SABLEYE"
 			| "TEMP_EVOLUTION_MEGA_V0310_POKEMON_MANECTRIC"
 			| "TEMP_EVOLUTION_MEGA_V0398_POKEMON_STARAPTOR"
+			| "TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS"
 			| "TEMP_EVOLUTION_MEGA_V0609_POKEMON_CHANDELURE"
 			| "TEMP_EVOLUTION_MEGA_V0652_POKEMON_CHESNAUGHT"
 			| "TEMP_EVOLUTION_MEGA_V0655_POKEMON_DELPHOX"
