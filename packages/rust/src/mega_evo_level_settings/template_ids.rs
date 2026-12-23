@@ -63,6 +63,8 @@ pub enum MegaEvoLevelSettingsTemplateId {
     MegaEvolutionLevel0V0398PokemonStaraptor,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_0_V0445_POKEMON_GARCHOMP")]
     MegaEvolutionLevel0V0445PokemonGarchomp,
+    #[serde(rename = "MEGA_EVOLUTION_LEVEL_0_V0478_POKEMON_FROSLASS")]
+    MegaEvolutionLevel0V0478PokemonFroslass,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_0_V0609_POKEMON_CHANDELURE")]
     MegaEvolutionLevel0V0609PokemonChandelure,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_0_V0652_POKEMON_CHESNAUGHT")]
@@ -133,6 +135,8 @@ pub enum MegaEvoLevelSettingsTemplateId {
     MegaEvolutionLevel1V0398PokemonStaraptor,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_1_V0445_POKEMON_GARCHOMP")]
     MegaEvolutionLevel1V0445PokemonGarchomp,
+    #[serde(rename = "MEGA_EVOLUTION_LEVEL_1_V0478_POKEMON_FROSLASS")]
+    MegaEvolutionLevel1V0478PokemonFroslass,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_1_V0609_POKEMON_CHANDELURE")]
     MegaEvolutionLevel1V0609PokemonChandelure,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_1_V0652_POKEMON_CHESNAUGHT")]
@@ -203,6 +207,8 @@ pub enum MegaEvoLevelSettingsTemplateId {
     MegaEvolutionLevel2V0398PokemonStaraptor,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_2_V0445_POKEMON_GARCHOMP")]
     MegaEvolutionLevel2V0445PokemonGarchomp,
+    #[serde(rename = "MEGA_EVOLUTION_LEVEL_2_V0478_POKEMON_FROSLASS")]
+    MegaEvolutionLevel2V0478PokemonFroslass,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_2_V0609_POKEMON_CHANDELURE")]
     MegaEvolutionLevel2V0609PokemonChandelure,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_2_V0652_POKEMON_CHESNAUGHT")]
@@ -273,6 +279,8 @@ pub enum MegaEvoLevelSettingsTemplateId {
     MegaEvolutionLevel3V0398PokemonStaraptor,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_3_V0445_POKEMON_GARCHOMP")]
     MegaEvolutionLevel3V0445PokemonGarchomp,
+    #[serde(rename = "MEGA_EVOLUTION_LEVEL_3_V0478_POKEMON_FROSLASS")]
+    MegaEvolutionLevel3V0478PokemonFroslass,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_3_V0609_POKEMON_CHANDELURE")]
     MegaEvolutionLevel3V0609PokemonChandelure,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_3_V0652_POKEMON_CHESNAUGHT")]
@@ -295,6 +303,8 @@ pub enum MegaEvoLevelSettingsTemplateId {
     MegaEvolutionLevel4V0036PokemonClefable,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0071_POKEMON_VICTREEBEL")]
     MegaEvolutionLevel4V0071PokemonVictreebel,
+    #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0080_POKEMON_SLOWBRO")]
+    MegaEvolutionLevel4V0080PokemonSlowbro,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0121_POKEMON_STARMIE")]
     MegaEvolutionLevel4V0121PokemonStarmie,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0149_POKEMON_DRAGONITE")]
@@ -309,8 +319,12 @@ pub enum MegaEvoLevelSettingsTemplateId {
     MegaEvolutionLevel4V0302PokemonSableye,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0310_POKEMON_MANECTRIC")]
     MegaEvolutionLevel4V0310PokemonManectric,
+    #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0362_POKEMON_GLALIE")]
+    MegaEvolutionLevel4V0362PokemonGlalie,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0398_POKEMON_STARAPTOR")]
     MegaEvolutionLevel4V0398PokemonStaraptor,
+    #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0478_POKEMON_FROSLASS")]
+    MegaEvolutionLevel4V0478PokemonFroslass,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0609_POKEMON_CHANDELURE")]
     MegaEvolutionLevel4V0609PokemonChandelure,
     #[serde(rename = "MEGA_EVOLUTION_LEVEL_4_V0652_POKEMON_CHESNAUGHT")]

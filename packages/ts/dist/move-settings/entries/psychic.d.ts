@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "psychic", 21 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "psychic", 22 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -350,6 +350,23 @@ export type MoveSettingsV0401MovePsywaveFast = S<
 		}
 	>
 >;
+export type MoveSettingsV0610MoveMultiAttackPsychic = S<
+	MoveSettings<
+		"V0610_MOVE_MULTI_ATTACK_PSYCHIC",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: "MULTI_ATTACK_PSYCHIC";
+			pokemonType: "POKEMON_TYPE_PSYCHIC";
+			power: 125;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsVmMoveTempEvolutionMegaV0687PokemonMalamar = S<
 	MoveSettings<
 		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0687_POKEMON_MALAMAR",
@@ -449,6 +466,7 @@ export type MoveSettingsPsychicMasterfileEntry =
 	| MoveSettingsV0365MoveLusterPurge
 	| MoveSettingsV0366MoveMistBall
 	| MoveSettingsV0401MovePsywaveFast
+	| MoveSettingsV0610MoveMultiAttackPsychic
 	| MoveSettingsVmMoveTempEvolutionMegaV0687PokemonMalamar
 	| MoveSettingsVmMoveTempEvolutionMegaYV0150PokemonMewtwo
 	| MoveSettingsVnBm013

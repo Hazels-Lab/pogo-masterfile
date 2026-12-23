@@ -40,6 +40,7 @@ pub struct NeutralAvatarItemTemplate {
 pub struct PlayerAttribute {
     pub duration_mins: u64,
     pub key: String,
+    pub value: Option<String>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -75,7 +76,6 @@ pub struct Rewards {
     pub mega_resource: Option<Candy>,
     pub neutral_avatar_item_template: Option<NeutralAvatarItemTemplate>,
     pub player_attribute: Option<PlayerAttribute>,
-    pub pokecoin: Option<u64>,
     pub pokemon_encounter: Option<PokemonEncounter>,
     pub stardust: Option<u64>,
     pub r#type: String,

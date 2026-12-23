@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "genderSettings", split "form", 96 entries.
+// Generated from Pokémon GO masterfile — group "genderSettings", split "form", 104 entries.
 
 import type { S } from "../../_utils";
 import type { GenderSettings } from "../types";
@@ -289,6 +289,58 @@ export type GenderSettingsV0025PokemonPikachuGotour2026C02 = S<
 		}
 	>
 >;
+export type GenderSettingsV0025PokemonPikachuGotour2027A = S<
+	GenderSettings<
+		"SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_A",
+		{
+			form: "PIKACHU_GOTOUR_2027_A";
+			gender: {
+				femalePercent: 0.5;
+				malePercent: 0.5;
+			};
+			pokemon: "PIKACHU";
+		}
+	>
+>;
+export type GenderSettingsV0025PokemonPikachuGotour2027A02 = S<
+	GenderSettings<
+		"SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_A_02",
+		{
+			form: "PIKACHU_GOTOUR_2027_A_02";
+			gender: {
+				femalePercent: 0.5;
+				malePercent: 0.5;
+			};
+			pokemon: "PIKACHU";
+		}
+	>
+>;
+export type GenderSettingsV0025PokemonPikachuGotour2027B = S<
+	GenderSettings<
+		"SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_B",
+		{
+			form: "PIKACHU_GOTOUR_2027_B";
+			gender: {
+				femalePercent: 0.5;
+				malePercent: 0.5;
+			};
+			pokemon: "PIKACHU";
+		}
+	>
+>;
+export type GenderSettingsV0025PokemonPikachuGotour2027B02 = S<
+	GenderSettings<
+		"SPAWN_V0025_POKEMON_PIKACHU_GOTOUR_2027_B_02",
+		{
+			form: "PIKACHU_GOTOUR_2027_B_02";
+			gender: {
+				femalePercent: 0.5;
+				malePercent: 0.5;
+			};
+			pokemon: "PIKACHU";
+		}
+	>
+>;
 export type GenderSettingsV0025PokemonPikachuPopStar = S<
 	GenderSettings<
 		"SPAWN_V0025_POKEMON_PIKACHU_POP_STAR",
@@ -364,6 +416,19 @@ export type GenderSettingsV0113PokemonChanseyNormal = S<
 		}
 	>
 >;
+export type GenderSettingsV0114PokemonTangelaWinter202601 = S<
+	GenderSettings<
+		"SPAWN_V0114_POKEMON_TANGELA_WINTER_2026_01",
+		{
+			form: "TANGELA_WINTER_2026_01";
+			gender: {
+				femalePercent: 0.5;
+				malePercent: 0.5;
+			};
+			pokemon: "TANGELA";
+		}
+	>
+>;
 export type GenderSettingsV0128PokemonTaurosNormal = S<
 	GenderSettings<
 		"SPAWN_V0128_POKEMON_TAUROS_NORMAL",
@@ -422,6 +487,19 @@ export type GenderSettingsV0143PokemonSnorlaxWildarea2024 = S<
 				malePercent: 0.875;
 			};
 			pokemon: "SNORLAX";
+		}
+	>
+>;
+export type GenderSettingsV0194PokemonWooperPaldeaWinter202601 = S<
+	GenderSettings<
+		"SPAWN_V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01",
+		{
+			form: "WOOPER_PALDEA_WINTER_2026_01";
+			gender: {
+				femalePercent: 0.5;
+				malePercent: 0.5;
+			};
+			pokemon: "WOOPER";
 		}
 	>
 >;
@@ -1071,6 +1149,19 @@ export type GenderSettingsV0440PokemonHappinyNormal = S<
 		}
 	>
 >;
+export type GenderSettingsV0465PokemonTangrowthWinter202601 = S<
+	GenderSettings<
+		"SPAWN_V0465_POKEMON_TANGROWTH_WINTER_2026_01",
+		{
+			form: "TANGROWTH_WINTER_2026_01";
+			gender: {
+				femalePercent: 0.5;
+				malePercent: 0.5;
+			};
+			pokemon: "TANGROWTH";
+		}
+	>
+>;
 export type GenderSettingsV0529PokemonDrilburNormal = S<
 	GenderSettings<
 		"SPAWN_V0529_POKEMON_DRILBUR_NORMAL",
@@ -1197,6 +1288,19 @@ export type GenderSettingsV0916PokemonOinkologneNormal = S<
 		}
 	>
 >;
+export type GenderSettingsV0980PokemonClodsireWinter202601 = S<
+	GenderSettings<
+		"SPAWN_V0980_POKEMON_CLODSIRE_WINTER_2026_01",
+		{
+			form: "CLODSIRE_WINTER_2026_01";
+			gender: {
+				femalePercent: 0.5;
+				malePercent: 0.5;
+			};
+			pokemon: "CLODSIRE";
+		}
+	>
+>;
 export type GenderSettingsV0999PokemonGimmighoulCoinA22026 = S<
 	GenderSettings<
 		"SPAWN_V0999_POKEMON_GIMMIGHOUL_COIN_A2_2026",
@@ -1233,17 +1337,23 @@ export type GenderSettingsFormMasterfileEntry =
 	| GenderSettingsV0025PokemonPikachuGotour2026B02
 	| GenderSettingsV0025PokemonPikachuGotour2026C
 	| GenderSettingsV0025PokemonPikachuGotour2026C02
+	| GenderSettingsV0025PokemonPikachuGotour2027A
+	| GenderSettingsV0025PokemonPikachuGotour2027A02
+	| GenderSettingsV0025PokemonPikachuGotour2027B
+	| GenderSettingsV0025PokemonPikachuGotour2027B02
 	| GenderSettingsV0025PokemonPikachuPopStar
 	| GenderSettingsV0025PokemonPikachuRockStar
 	| GenderSettingsV0068PokemonMachampWildarea202601
 	| GenderSettingsV0092PokemonGastlyNormal
 	| GenderSettingsV0093PokemonHaunterNormal
 	| GenderSettingsV0113PokemonChanseyNormal
+	| GenderSettingsV0114PokemonTangelaWinter202601
 	| GenderSettingsV0128PokemonTaurosNormal
 	| GenderSettingsV0128PokemonTaurosPaldeaAqua
 	| GenderSettingsV0128PokemonTaurosPaldeaBlaze
 	| GenderSettingsV0128PokemonTaurosPaldeaCombat
 	| GenderSettingsV0143PokemonSnorlaxWildarea2024
+	| GenderSettingsV0194PokemonWooperPaldeaWinter202601
 	| GenderSettingsV0201PokemonUnownA
 	| GenderSettingsV0201PokemonUnownB
 	| GenderSettingsV0201PokemonUnownC
@@ -1296,6 +1406,7 @@ export type GenderSettingsFormMasterfileEntry =
 	| GenderSettingsV0327PokemonSpinda18
 	| GenderSettingsV0327PokemonSpinda19
 	| GenderSettingsV0440PokemonHappinyNormal
+	| GenderSettingsV0465PokemonTangrowthWinter202601
 	| GenderSettingsV0529PokemonDrilburNormal
 	| GenderSettingsV0530PokemonExcadrillNormal
 	| GenderSettingsV0615PokemonCryogonalNormal
@@ -1306,4 +1417,5 @@ export type GenderSettingsFormMasterfileEntry =
 	| GenderSettingsV0774PokemonMiniorMeteor
 	| GenderSettingsV0916PokemonOinkologneFemale
 	| GenderSettingsV0916PokemonOinkologneNormal
+	| GenderSettingsV0980PokemonClodsireWinter202601
 	| GenderSettingsV0999PokemonGimmighoulCoinA22026;

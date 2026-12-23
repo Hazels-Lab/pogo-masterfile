@@ -1482,7 +1482,19 @@ export type PokemonSettingsV0361PokemonSnorunt = S<
 			buddyOffsetFemale: [0, 0, 20];
 			buddyOffsetMale: [0, 0, 20];
 			buddyScale: 19;
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAwards: [
+				{
+					megaEnergyAwardAmount: 15;
+					megaPokemonId: "GLALIE";
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+				},
+				{
+					genderRequirement: "FEMALE";
+					megaEnergyAwardAmount: 15;
+					megaPokemonId: "FROSLASS";
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+				},
+			];
 			camera: {
 				cylinderHeightM: 0.8;
 				cylinderRadiusM: 0.5;
@@ -1568,7 +1580,19 @@ export type PokemonSettingsV0361PokemonSnoruntNormal = S<
 			buddyOffsetFemale: [0, 0, 20];
 			buddyOffsetMale: [0, 0, 20];
 			buddyScale: 19;
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAwards: [
+				{
+					megaEnergyAwardAmount: 15;
+					megaPokemonId: "GLALIE";
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+				},
+				{
+					genderRequirement: "FEMALE";
+					megaEnergyAwardAmount: 15;
+					megaPokemonId: "FROSLASS";
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+				},
+			];
 			camera: {
 				cylinderHeightM: 0.8;
 				cylinderRadiusM: 0.5;
@@ -1658,7 +1682,19 @@ export type PokemonSettingsV0362PokemonGlalie = S<
 			buddyOffsetMale: [10, 0, 50];
 			buddyScale: 19;
 			buddySize: "BUDDY_BIG";
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAwards: [
+				{
+					megaEnergyAwardAmount: 15;
+					megaPokemonId: "GLALIE";
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+				},
+				{
+					genderRequirement: "FEMALE";
+					megaEnergyAwardAmount: 15;
+					megaPokemonId: "FROSLASS";
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+				},
+			];
 			camera: {
 				cylinderGroundM: 0.5;
 				cylinderHeightM: 1.7;
@@ -1737,6 +1773,7 @@ export type PokemonSettingsV0362PokemonGlalie = S<
 					};
 					modelHeight: 2.1;
 					modelScaleV2: 0.98;
+					specialMove: "TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE";
 					stats: {
 						baseAttack: 252;
 						baseDefense: 168;
@@ -1767,7 +1804,19 @@ export type PokemonSettingsV0362PokemonGlalieNormal = S<
 			buddyOffsetMale: [10, 0, 50];
 			buddyScale: 19;
 			buddySize: "BUDDY_BIG";
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAwards: [
+				{
+					megaEnergyAwardAmount: 15;
+					megaPokemonId: "GLALIE";
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+				},
+				{
+					genderRequirement: "FEMALE";
+					megaEnergyAwardAmount: 15;
+					megaPokemonId: "FROSLASS";
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+				},
+			];
 			camera: {
 				cylinderGroundM: 0.5;
 				cylinderHeightM: 1.7;
@@ -1847,6 +1896,7 @@ export type PokemonSettingsV0362PokemonGlalieNormal = S<
 					};
 					modelHeight: 2.1;
 					modelScaleV2: 0.98;
+					specialMove: "TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE";
 					stats: {
 						baseAttack: 252;
 						baseDefense: 168;
@@ -2377,7 +2427,7 @@ export type PokemonSettingsV0378PokemonRegice = S<
 				diskRadiusM: 0.555;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["BLIZZARD", "EARTHQUAKE", "FOCUS_BLAST"];
+			cinematicMoves: ["BLIZZARD", "EARTHQUAKE", "FOCUS_BLAST", "ICE_BEAM"];
 			eliteCinematicMove: ["THUNDER"];
 			encounter: {
 				attackProbability: 0.2;
@@ -2452,7 +2502,7 @@ export type PokemonSettingsV0378PokemonRegiceNormal = S<
 				diskRadiusM: 0.555;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["BLIZZARD", "EARTHQUAKE", "FOCUS_BLAST"];
+			cinematicMoves: ["BLIZZARD", "EARTHQUAKE", "FOCUS_BLAST", "ICE_BEAM"];
 			eliteCinematicMove: ["THUNDER"];
 			encounter: {
 				attackProbability: 0.2;
@@ -2817,7 +2867,19 @@ export type PokemonSettingsV0478PokemonFroslass = S<
 			buddyOffsetMale: [0, 0, -36.95];
 			buddyPortraitOffset: [0, -210, 650];
 			buddyScale: 19;
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAwards: [
+				{
+					megaEnergyAwardAmount: 15;
+					megaPokemonId: "GLALIE";
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+				},
+				{
+					genderRequirement: "FEMALE";
+					megaEnergyAwardAmount: 15;
+					megaPokemonId: "FROSLASS";
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+				},
+			];
 			camera: {
 				cylinderGroundM: 0.3;
 				cylinderHeightM: 1.4;
@@ -2833,7 +2895,7 @@ export type PokemonSettingsV0478PokemonFroslass = S<
 				bonusCandyCaptureReward: 2;
 				bonusStardustCaptureReward: 200;
 				bonusXlCandyCaptureReward: 1;
-				cameraDistance: 2.25;
+				cameraDistance: 3.25;
 				collisionHeadRadiusM: 0.25;
 				collisionHeightM: 0.1;
 				collisionRadiusM: 0.1;
@@ -2849,6 +2911,13 @@ export type PokemonSettingsV0478PokemonFroslass = S<
 				shadowBaseCaptureRate: 0.2;
 				shadowDodgeProbability: 0.2;
 			};
+			evolutionBranch: [
+				{
+					temporaryEvolution: "TEMP_EVOLUTION_MEGA";
+					temporaryEvolutionEnergyCost: 300;
+					temporaryEvolutionEnergyCostSubsequent: 60;
+				},
+			];
 			evolutionPips: 1;
 			familyId: "FAMILY_SNORUNT";
 			heightStdDev: 0.1625;
@@ -2877,6 +2946,27 @@ export type PokemonSettingsV0478PokemonFroslass = S<
 				baseDefense: 150;
 				baseStamina: 172;
 			};
+			tempEvoOverrides: [
+				{
+					averageHeightM: 2.6;
+					averageWeightKg: 29.6;
+					camera: {
+						cylinderHeightM: 2.6;
+						cylinderRadiusM: 1;
+					};
+					modelHeight: 2.6;
+					modelScaleV2: 0.75;
+					specialMove: "TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS";
+					stats: {
+						baseAttack: 289;
+						baseDefense: 194;
+						baseStamina: 172;
+					};
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+					typeOverride1: "POKEMON_TYPE_ICE";
+					typeOverride2: "POKEMON_TYPE_GHOST";
+				},
+			];
 			thirdMove: {
 				candyToUnlock: 50;
 				stardustToUnlock: 50000;
@@ -2899,7 +2989,19 @@ export type PokemonSettingsV0478PokemonFroslassNormal = S<
 			buddyOffsetMale: [0, 0, -36.95];
 			buddyPortraitOffset: [0, -210, 650];
 			buddyScale: 19;
-			buddyWalkedMegaEnergyAward: 15;
+			buddyWalkedMegaEnergyAwards: [
+				{
+					megaEnergyAwardAmount: 15;
+					megaPokemonId: "GLALIE";
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+				},
+				{
+					genderRequirement: "FEMALE";
+					megaEnergyAwardAmount: 15;
+					megaPokemonId: "FROSLASS";
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+				},
+			];
 			camera: {
 				cylinderGroundM: 0.3;
 				cylinderHeightM: 1.4;
@@ -2915,7 +3017,7 @@ export type PokemonSettingsV0478PokemonFroslassNormal = S<
 				bonusCandyCaptureReward: 2;
 				bonusStardustCaptureReward: 200;
 				bonusXlCandyCaptureReward: 1;
-				cameraDistance: 2.25;
+				cameraDistance: 3.25;
 				collisionHeadRadiusM: 0.25;
 				collisionHeightM: 0.1;
 				collisionRadiusM: 0.1;
@@ -2931,6 +3033,13 @@ export type PokemonSettingsV0478PokemonFroslassNormal = S<
 				shadowBaseCaptureRate: 0.2;
 				shadowDodgeProbability: 0.2;
 			};
+			evolutionBranch: [
+				{
+					temporaryEvolution: "TEMP_EVOLUTION_MEGA";
+					temporaryEvolutionEnergyCost: 300;
+					temporaryEvolutionEnergyCostSubsequent: 60;
+				},
+			];
 			evolutionPips: 1;
 			familyId: "FAMILY_SNORUNT";
 			form: "FROSLASS_NORMAL";
@@ -2960,6 +3069,27 @@ export type PokemonSettingsV0478PokemonFroslassNormal = S<
 				baseDefense: 150;
 				baseStamina: 172;
 			};
+			tempEvoOverrides: [
+				{
+					averageHeightM: 2.6;
+					averageWeightKg: 29.6;
+					camera: {
+						cylinderHeightM: 2.6;
+						cylinderRadiusM: 1;
+					};
+					modelHeight: 2.6;
+					modelScaleV2: 0.75;
+					specialMove: "TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS";
+					stats: {
+						baseAttack: 289;
+						baseDefense: 194;
+						baseStamina: 172;
+					};
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+					typeOverride1: "POKEMON_TYPE_ICE";
+					typeOverride2: "POKEMON_TYPE_GHOST";
+				},
+			];
 			thirdMove: {
 				candyToUnlock: 50;
 				stardustToUnlock: 50000;
@@ -3941,7 +4071,7 @@ export type PokemonSettingsV0614PokemonBeartic = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["ICE_PUNCH", "SURF", "PLAY_ROUGH", "LIQUIDATION"];
+			cinematicMoves: ["ICE_PUNCH", "SURF", "PLAY_ROUGH", "LIQUIDATION", "BRICK_BREAK"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -4009,7 +4139,7 @@ export type PokemonSettingsV0614PokemonBearticNormal = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["ICE_PUNCH", "SURF", "PLAY_ROUGH", "LIQUIDATION"];
+			cinematicMoves: ["ICE_PUNCH", "SURF", "PLAY_ROUGH", "LIQUIDATION", "BRICK_BREAK"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -4078,7 +4208,7 @@ export type PokemonSettingsV0614PokemonBearticWinter2020 = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["ICE_PUNCH", "SURF", "PLAY_ROUGH", "LIQUIDATION"];
+			cinematicMoves: ["ICE_PUNCH", "SURF", "PLAY_ROUGH", "LIQUIDATION", "BRICK_BREAK"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -4407,7 +4537,7 @@ export type PokemonSettingsV0713PokemonAvalugg = S<
 				cylinderHeightM: 2.05;
 				cylinderRadiusM: 2.05;
 			};
-			cinematicMoves: ["CRUNCH", "AVALANCHE", "EARTHQUAKE", "BODY_SLAM", "MIRROR_COAT", "ICY_WIND"];
+			cinematicMoves: ["CRUNCH", "AVALANCHE", "EARTHQUAKE", "BODY_SLAM", "MIRROR_COAT", "ICY_WIND", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -4536,7 +4666,7 @@ export type PokemonSettingsV0713PokemonAvaluggNormal = S<
 				cylinderHeightM: 2.05;
 				cylinderRadiusM: 2.05;
 			};
-			cinematicMoves: ["CRUNCH", "AVALANCHE", "EARTHQUAKE", "BODY_SLAM", "MIRROR_COAT", "ICY_WIND"];
+			cinematicMoves: ["CRUNCH", "AVALANCHE", "EARTHQUAKE", "BODY_SLAM", "MIRROR_COAT", "ICY_WIND", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -4593,7 +4723,23 @@ export type PokemonSettingsV0773PokemonSilvallyIce = S<
 			buddyOffsetMale: [0, 0, 0];
 			buddyScale: 19;
 			camera: object;
-			cinematicMoves: ["TRI_ATTACK", "IRON_HEAD", "AERIAL_ACE", "X_SCISSOR"];
+			cinematicMoves: [
+				"FLAMETHROWER",
+				"SURF",
+				"ICE_BEAM",
+				"THUNDERBOLT",
+				"PSYCHIC_FANGS",
+				"POISON_FANG",
+				"ROCK_SLIDE",
+				"DRAGON_CLAW",
+				"IRON_HEAD",
+				"X_SCISSOR",
+				"SHADOW_BALL",
+				"TRI_ATTACK",
+				"CRUNCH",
+				"AERIAL_ACE",
+				"MULTI_ATTACK_ICE",
+			];
 			encounter: {
 				attackProbability: 0.1;
 				bonusCandyCaptureReward: 2;
@@ -4609,6 +4755,228 @@ export type PokemonSettingsV0773PokemonSilvallyIce = S<
 			};
 			familyId: "FAMILY_TYPE_NULL";
 			form: "SILVALLY_ICE";
+			formChange: [
+				{
+					availableForm: ["SILVALLY_NORMAL"];
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_NORMAL"];
+							},
+						];
+					};
+					stardustCost: 3000;
+				},
+				{
+					availableForm: ["SILVALLY_FIGHTING"];
+					item: "ITEM_MEMORY_SHARD_FIGHTING";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_FIGHTING"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FLYING"];
+					item: "ITEM_MEMORY_SHARD_FLYING";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_FLYING"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_POISON"];
+					item: "ITEM_MEMORY_SHARD_POISON";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_POISON"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GROUND"];
+					item: "ITEM_MEMORY_SHARD_GROUND";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_GROUND"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ROCK"];
+					item: "ITEM_MEMORY_SHARD_ROCK";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_ROCK"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_BUG"];
+					item: "ITEM_MEMORY_SHARD_BUG";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_BUG"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GHOST"];
+					item: "ITEM_MEMORY_SHARD_GHOST";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_GHOST"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_STEEL"];
+					item: "ITEM_MEMORY_SHARD_STEEL";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_STEEL"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FIRE"];
+					item: "ITEM_MEMORY_SHARD_FIRE";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_FIRE"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_WATER"];
+					item: "ITEM_MEMORY_SHARD_WATER";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_WATER"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GRASS"];
+					item: "ITEM_MEMORY_SHARD_GRASS";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_GRASS"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ELECTRIC"];
+					item: "ITEM_MEMORY_SHARD_ELECTRIC";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_ELECTRIC"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_PSYCHIC"];
+					item: "ITEM_MEMORY_SHARD_PSYCHIC";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_PSYCHIC"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_DRAGON"];
+					item: "ITEM_MEMORY_SHARD_DRAGON";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_DRAGON"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_DARK"];
+					item: "ITEM_MEMORY_SHARD_DARK";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_DARK"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FAIRY"];
+					item: "ITEM_MEMORY_SHARD_FAIRY";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_ICE"];
+								replacementMoves: ["MULTI_ATTACK_FAIRY"];
+							},
+						];
+					};
+				},
+			];
 			heightStdDev: 0.2875;
 			ibfc: object;
 			isTradable: true;
@@ -4620,7 +4988,17 @@ export type PokemonSettingsV0773PokemonSilvallyIce = S<
 			pokedexWeightKg: 100.5;
 			pokemonClass: "POKEMON_CLASS_LEGENDARY";
 			pokemonId: "SILVALLY";
-			quickMoves: ["TACKLE_FAST", "TAKE_DOWN_FAST", "BITE_FAST"];
+			quickMoves: [
+				"SHADOW_CLAW_FAST",
+				"BITE_FAST",
+				"AIR_SLASH_FAST",
+				"SNARL_FAST",
+				"ICE_FANG_FAST",
+				"THUNDER_FANG_FAST",
+				"FIRE_FANG_FAST",
+				"TAKE_DOWN_FAST",
+				"METAL_SOUND_FAST",
+			];
 			stats: {
 				baseAttack: 198;
 				baseDefense: 198;

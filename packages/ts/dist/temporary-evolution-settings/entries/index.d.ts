@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "temporaryEvolutionSettings", 62 entries (variant aliases).
+// Generated from Pokémon GO masterfile — group "temporaryEvolutionSettings", 63 entries (variant aliases).
 
 import type { S } from "../../_utils";
 import type { TemporaryEvolutionSettings } from "../types";
@@ -771,6 +771,20 @@ export type TemporaryEvolutionSettingsV0475PokemonGallade = S<
 		}
 	>
 >;
+export type TemporaryEvolutionSettingsV0478PokemonFroslass = S<
+	TemporaryEvolutionSettings<
+		"TEMPORARY_EVOLUTION_V0478_POKEMON_FROSLASS",
+		{
+			pokemonId: "FROSLASS";
+			temporaryEvolutions: [
+				{
+					assetBundleValue: 51;
+					temporaryEvolutionId: "TEMP_EVOLUTION_MEGA";
+				},
+			];
+		}
+	>
+>;
 export type TemporaryEvolutionSettingsV0531PokemonAudino = S<
 	TemporaryEvolutionSettings<
 		"TEMPORARY_EVOLUTION_V0531_POKEMON_AUDINO",
@@ -939,6 +953,7 @@ export type TemporaryEvolutionSettingsMasterfileEntry =
 	| TemporaryEvolutionSettingsV0448PokemonLucario
 	| TemporaryEvolutionSettingsV0460PokemonAbomasnow
 	| TemporaryEvolutionSettingsV0475PokemonGallade
+	| TemporaryEvolutionSettingsV0478PokemonFroslass
 	| TemporaryEvolutionSettingsV0531PokemonAudino
 	| TemporaryEvolutionSettingsV0609PokemonChandelure
 	| TemporaryEvolutionSettingsV0652PokemonChesnaught
