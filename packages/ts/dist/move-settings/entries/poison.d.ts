@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "poison", 13 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "poison", 14 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -209,6 +209,23 @@ export type MoveSettingsV0303MoveAcidSpray = S<
 		}
 	>
 >;
+export type MoveSettingsV0600MoveMultiAttackPoison = S<
+	MoveSettings<
+		"V0600_MOVE_MULTI_ATTACK_POISON",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: "MULTI_ATTACK_POISON";
+			pokemonType: "POKEMON_TYPE_POISON";
+			power: 125;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsVmMoveTempEvolutionMegaV0071PokemonVictreebel = S<
 	MoveSettings<
 		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL",
@@ -278,6 +295,7 @@ export type MoveSettingsPoisonMasterfileEntry =
 	| MoveSettingsV0225MoveAcidFast
 	| MoveSettingsV0236MovePoisonStingFast
 	| MoveSettingsV0303MoveAcidSpray
+	| MoveSettingsV0600MoveMultiAttackPoison
 	| MoveSettingsVmMoveTempEvolutionMegaV0071PokemonVictreebel
 	| MoveSettingsVnBm008
 	| MoveSettingsVnBm029;

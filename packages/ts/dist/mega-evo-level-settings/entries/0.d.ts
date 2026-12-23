@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "megaEvoLevelSettings", split "0", 35 entries.
+// Generated from Pokémon GO masterfile — group "megaEvoLevelSettings", split "0", 36 entries.
 
 import type { S } from "../../_utils";
 import type { MegaEvoLevelSettings } from "../types";
@@ -14,7 +14,9 @@ export type MegaEvoLevelSettings0 = S<
 			effects: {
 				sameTypeExtraCatchCandy: 1;
 			};
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -30,7 +32,9 @@ export type MegaEvoLevelSettings0V0015PokemonBeedrill = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "BEEDRILL";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -46,7 +50,9 @@ export type MegaEvoLevelSettings0V0018PokemonPidgeot = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "PIDGEOT";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -62,7 +68,9 @@ export type MegaEvoLevelSettings0V0026PokemonRaichu = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "RAICHU";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -78,7 +86,9 @@ export type MegaEvoLevelSettings0V0036PokemonClefable = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "CLEFABLE";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -94,7 +104,9 @@ export type MegaEvoLevelSettings0V0071PokemonVictreebel = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "VICTREEBEL";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -110,7 +122,9 @@ export type MegaEvoLevelSettings0V0080PokemonSlowbro = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "SLOWBRO";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -126,7 +140,9 @@ export type MegaEvoLevelSettings0V0121PokemonStarmie = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "STARMIE";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -142,7 +158,9 @@ export type MegaEvoLevelSettings0V0130PokemonGyarados = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "GYARADOS";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -158,7 +176,9 @@ export type MegaEvoLevelSettings0V0149PokemonDragonite = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "DRAGONITE";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -174,7 +194,9 @@ export type MegaEvoLevelSettings0V0150PokemonMewtwo = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "MEWTWO";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -190,7 +212,9 @@ export type MegaEvoLevelSettings0V0227PokemonSkarmory = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "SKARMORY";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -206,7 +230,9 @@ export type MegaEvoLevelSettings0V0229PokemonHoundoom = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "HOUNDOOM";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -222,7 +248,9 @@ export type MegaEvoLevelSettings0V0248PokemonTyranitar = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "TYRANITAR";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -238,7 +266,9 @@ export type MegaEvoLevelSettings0V0302PokemonSableye = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "SABLEYE";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -254,7 +284,9 @@ export type MegaEvoLevelSettings0V0308PokemonMedicham = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "MEDICHAM";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -270,7 +302,9 @@ export type MegaEvoLevelSettings0V0310PokemonManectric = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "MANECTRIC";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -286,7 +320,9 @@ export type MegaEvoLevelSettings0V0334PokemonAltaria = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "ALTARIA";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -302,7 +338,9 @@ export type MegaEvoLevelSettings0V0354PokemonBanette = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "BANETTE";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -318,7 +356,9 @@ export type MegaEvoLevelSettings0V0373PokemonSalamence = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "SALAMENCE";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -334,7 +374,9 @@ export type MegaEvoLevelSettings0V0376PokemonMetagross = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "METAGROSS";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -350,7 +392,9 @@ export type MegaEvoLevelSettings0V0380PokemonLatias = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "LATIAS";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -366,7 +410,9 @@ export type MegaEvoLevelSettings0V0381PokemonLatios = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "LATIOS";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -382,7 +428,9 @@ export type MegaEvoLevelSettings0V0382PokemonKyogre = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "KYOGRE";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -398,7 +446,9 @@ export type MegaEvoLevelSettings0V0383PokemonGroudon = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "GROUDON";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -414,7 +464,9 @@ export type MegaEvoLevelSettings0V0384PokemonRayquaza = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "RAYQUAZA";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -430,7 +482,9 @@ export type MegaEvoLevelSettings0V0398PokemonStaraptor = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "STARAPTOR";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -446,7 +500,27 @@ export type MegaEvoLevelSettings0V0445PokemonGarchomp = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "GARCHOMP";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
+		}
+	>
+>;
+export type MegaEvoLevelSettings0V0478PokemonFroslass = S<
+	MegaEvoLevelSettings<
+		"MEGA_EVOLUTION_LEVEL_0_V0478_POKEMON_FROSLASS",
+		{
+			cooldown: {
+				bypassCostInitial: 300;
+				durationMs: "1209600000";
+			};
+			effects: {
+				sameTypeExtraCatchCandy: 1;
+			};
+			pokemonId: "FROSLASS";
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -462,7 +536,9 @@ export type MegaEvoLevelSettings0V0609PokemonChandelure = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "CHANDELURE";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -478,7 +554,9 @@ export type MegaEvoLevelSettings0V0652PokemonChesnaught = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "CHESNAUGHT";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -494,7 +572,9 @@ export type MegaEvoLevelSettings0V0655PokemonDelphox = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "DELPHOX";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -510,7 +590,9 @@ export type MegaEvoLevelSettings0V0658PokemonGreninja = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "GRENINJA";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -526,7 +608,9 @@ export type MegaEvoLevelSettings0V0687PokemonMalamar = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "MALAMAR";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -542,7 +626,9 @@ export type MegaEvoLevelSettings0V0719PokemonDiancie = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "DIANCIE";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -558,7 +644,9 @@ export type MegaEvoLevelSettings0V0870PokemonFalinks = S<
 				sameTypeExtraCatchCandy: 1;
 			};
 			pokemonId: "FALINKS";
-			progression: object;
+			progression: {
+				pointsLimitPerPeriod: 1;
+			};
 		}
 	>
 >;
@@ -592,6 +680,7 @@ export type MegaEvoLevelSettings0MasterfileEntry =
 	| MegaEvoLevelSettings0V0384PokemonRayquaza
 	| MegaEvoLevelSettings0V0398PokemonStaraptor
 	| MegaEvoLevelSettings0V0445PokemonGarchomp
+	| MegaEvoLevelSettings0V0478PokemonFroslass
 	| MegaEvoLevelSettings0V0609PokemonChandelure
 	| MegaEvoLevelSettings0V0652PokemonChesnaught
 	| MegaEvoLevelSettings0V0655PokemonDelphox

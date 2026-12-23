@@ -13517,9 +13517,6 @@ export type CombatLeagueVsSeekerGreatFighting = S<
 				"COBALION",
 				"TERRAKION",
 				"VIRIZION",
-				"LANDORUS",
-				"RESHIRAM",
-				"ZEKROM",
 				"KYUREM",
 				"TAPU_KOKO",
 				"TAPU_LELE",
@@ -13531,7 +13528,6 @@ export type CombatLeagueVsSeekerGreatFighting = S<
 				"ENAMORUS",
 				"XERNEAS",
 				"YVELTAL",
-				"MIMIKYU",
 				"ZAPDOS",
 				"HAWLUCHA",
 				"FLAMIGO",
@@ -15035,9 +15031,6 @@ export type CombatLeagueVsSeekerGreatHoliday = S<
 				"COBALION",
 				"TERRAKION",
 				"VIRIZION",
-				"LANDORUS",
-				"RESHIRAM",
-				"ZEKROM",
 				"KYUREM",
 				"TAPU_KOKO",
 				"TAPU_LELE",
@@ -15049,7 +15042,6 @@ export type CombatLeagueVsSeekerGreatHoliday = S<
 				"ENAMORUS",
 				"XERNEAS",
 				"YVELTAL",
-				"MIMIKYU",
 			];
 			battlePartyCombatLeagueTemplateId: "COMBAT_LEAGUE_DEFAULT_GREAT";
 			iconUrl: "https://storage.googleapis.com/prod-public-images/LeagueIcons/holiday_league_icon.png";
@@ -23306,9 +23298,6 @@ export type CombatLeagueVsSeekerMountainGreat = S<
 				"COBALION",
 				"TERRAKION",
 				"VIRIZION",
-				"LANDORUS",
-				"RESHIRAM",
-				"ZEKROM",
 				"KYUREM",
 				"TAPU_KOKO",
 				"TAPU_LELE",
@@ -23320,7 +23309,6 @@ export type CombatLeagueVsSeekerMountainGreat = S<
 				"ENAMORUS",
 				"XERNEAS",
 				"YVELTAL",
-				"MIMIKYU",
 			];
 			battlePartyCombatLeagueTemplateId: "COMBAT_LEAGUE_DEFAULT_GREAT";
 			iconUrl: "https://storage.googleapis.com/prod-public-images/LeagueIcons/mountainCup_icon.png";

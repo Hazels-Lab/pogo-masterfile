@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "fire", 31 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "fire", 34 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -528,6 +528,62 @@ export type MoveSettingsV0493MovePyroball = S<
 		}
 	>
 >;
+export type MoveSettingsV0606MoveMultiAttackFire = S<
+	MoveSettings<
+		"V0606_MOVE_MULTI_ATTACK_FIRE",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: "MULTI_ATTACK_FIRE";
+			pokemonType: "POKEMON_TYPE_FIRE";
+			power: 125;
+			vfxName: "techno_blast_burn";
+		}
+	>
+>;
+export type MoveSettingsV0617MoveArmorCannon = S<
+	MoveSettings<
+		"V0617_MOVE_ARMOR_CANNON",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 1500;
+			damageWindowStartMs: 1500;
+			durationMs: 1500;
+			energyDelta: -100;
+			movementId: 617;
+			pokemonType: "POKEMON_TYPE_FIRE";
+			power: 160;
+			staminaLossScalar: 0.01;
+			trainerLevelMax: 100;
+			trainerLevelMin: 1;
+			vfxName: "armor_cannon";
+		}
+	>
+>;
+export type MoveSettingsV0618MoveBitterBlade = S<
+	MoveSettings<
+		"V0618_MOVE_BITTER_BLADE",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2400;
+			damageWindowStartMs: 1800;
+			durationMs: 2000;
+			energyDelta: -33;
+			movementId: 618;
+			pokemonType: "POKEMON_TYPE_FIRE";
+			power: 75;
+			staminaLossScalar: 0.01;
+			trainerLevelMax: 100;
+			vfxName: "bitter_blade";
+		}
+	>
+>;
 export type MoveSettingsVmMoveTempEvolutionMegaV0655PokemonDelphox = S<
 	MoveSettings<
 		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0655_POKEMON_DELPHOX",
@@ -649,6 +705,9 @@ export type MoveSettingsFireMasterfileEntry =
 	| MoveSettingsV0468MoveTorchSong
 	| MoveSettingsV0491MoveMindBlown
 	| MoveSettingsV0493MovePyroball
+	| MoveSettingsV0606MoveMultiAttackFire
+	| MoveSettingsV0617MoveArmorCannon
+	| MoveSettingsV0618MoveBitterBlade
 	| MoveSettingsVmMoveTempEvolutionMegaV0655PokemonDelphox
 	| MoveSettingsVnBm001
 	| MoveSettingsVnBm019

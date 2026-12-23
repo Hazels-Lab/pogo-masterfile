@@ -31,7 +31,7 @@ export interface IapCategoryDisplayData {
 	displayRows?: number;
 	hidden?: boolean;
 	imageUrl?:
-		| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fc72d29ae_pgo_gowa_avatar_512x288_nologo.jpg"
+		| "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa4de2815_Winter_Holiday_2026-Holiday_Sweater_Cardigan-512x288.jpg"
 		| "https://storage.googleapis.com/prod-public-images/GOFestFinaleTicket.jpg";
 	name?: "REWARDED_SPEND_MONTHLY_REWARD_ROAD_KEY" | "shop_category_global_events" | "shop_sticker";
 	sortOrder?: number;
