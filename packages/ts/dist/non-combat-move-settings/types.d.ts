@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "nonCombatMoveSettings", 11 entries (structural types).
+// Generated from Pokémon GO masterfile — group "nonCombatMoveSettings", 29 entries (structural types).
 
 import type { W } from "../_utils";
 
@@ -9,7 +9,6 @@ export interface NonCombatMoveSettings<TemplateID extends string = string, TData
 		nonCombatMoveSettings: TData & {
 			enableMultiUse: true;
 			enableNonCombatMove: true;
-			extraDurationMs: "4000";
 		};
 	};
 }
@@ -54,6 +53,7 @@ export interface NonCombatMoveSettingsData {
 		};
 	};
 	bonusType:
+		| number
 		| "ATTACK_BONUS"
 		| "DAY_BONUS"
 		| "DEFENSE_BONUS"
@@ -77,6 +77,7 @@ export interface NonCombatMoveSettingsData {
 		};
 	};
 	durationMs: "360000" | "600000" | "720000";
+	extraDurationMs?: "4000";
 	innLobbyActivationSettings?: {
 		enableActivationInMaxLobby?: boolean;
 		enableActivationInMegaRaidLobby?: boolean;
@@ -89,6 +90,24 @@ export interface NonCombatMoveSettingsData {
 		| "FREEZE_SHOCK"
 		| "ICE_BURN"
 		| "MOONGEIST_BEAM"
+		| "MULTI_ATTACK_BUG"
+		| "MULTI_ATTACK_DARK"
+		| "MULTI_ATTACK_DRAGON"
+		| "MULTI_ATTACK_ELECTRIC"
+		| "MULTI_ATTACK_FAIRY"
+		| "MULTI_ATTACK_FIGHTING"
+		| "MULTI_ATTACK_FIRE"
+		| "MULTI_ATTACK_FLYING"
+		| "MULTI_ATTACK_GHOST"
+		| "MULTI_ATTACK_GRASS"
+		| "MULTI_ATTACK_GROUND"
+		| "MULTI_ATTACK_ICE"
+		| "MULTI_ATTACK_NORMAL"
+		| "MULTI_ATTACK_POISON"
+		| "MULTI_ATTACK_PSYCHIC"
+		| "MULTI_ATTACK_ROCK"
+		| "MULTI_ATTACK_STEEL"
+		| "MULTI_ATTACK_WATER"
 		| "ROAR_OF_TIME"
 		| "SPACIAL_REND"
 		| "SUNSTEEL_STRIKE"

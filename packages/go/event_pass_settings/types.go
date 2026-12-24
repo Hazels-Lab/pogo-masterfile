@@ -32,7 +32,7 @@ type EventPassSettingsEventPassDisplaySettings struct {
 	PremiumRewardBannerTop            string                                                `json:"premiumRewardBannerTop"`
 	PremiumRewardsDescription         string                                                `json:"premiumRewardsDescription"`
 	SectionDisplayPriority            uint64                                                `json:"sectionDisplayPriority"`
-	TodayViewSection                  string                                                `json:"todayViewSection"`
+	TodayViewSection                  *string                                               `json:"todayViewSection,omitempty"`
 }
 
 type EventPassSettingsTrackConditions struct {

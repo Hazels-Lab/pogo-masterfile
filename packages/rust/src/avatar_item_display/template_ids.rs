@@ -637,6 +637,8 @@ pub enum AvatarItemDisplayTemplateId {
     NDisplayNHatCetoddlehat0,
     #[serde(rename = "N_DISPLAY_n_hat_clay_0")]
     NDisplayNHatClay0,
+    #[serde(rename = "N_DISPLAY_n_hat_clodsiresanta")]
+    NDisplayNHatClodsiresanta,
     #[serde(rename = "N_DISPLAY_n_hat_cofagrigusitems_0")]
     NDisplayNHatCofagrigusitems0,
     #[serde(rename = "N_DISPLAY_n_hat_communityambassador_0")]
@@ -883,6 +885,8 @@ pub enum AvatarItemDisplayTemplateId {
     NDisplayNHatNewyearhat20230,
     #[serde(rename = "N_DISPLAY_n_hat_nflhelmet-arizonacardinals")]
     NDisplayNHatNflhelmetArizonacardinals,
+    #[serde(rename = "N_DISPLAY_n_hat_nflhelmet-indianapoliscolts")]
+    NDisplayNHatNflhelmetIndianapoliscolts,
     #[serde(rename = "N_DISPLAY_n_hat_nihilegoitems_0")]
     NDisplayNHatNihilegoitems0,
     #[serde(rename = "N_DISPLAY_n_hat_noibat_0")]
@@ -1535,6 +1539,8 @@ pub enum AvatarItemDisplayTemplateId {
     NDisplayNPoseEmpty,
     #[serde(rename = "N_DISPLAY_n_pose_fashionweek2025")]
     NDisplayNPoseFashionweek2025,
+    #[serde(rename = "N_DISPLAY_n_pose_fishing")]
+    NDisplayNPoseFishing,
     #[serde(rename = "N_DISPLAY_n_pose_gofest2025")]
     NDisplayNPoseGofest2025,
     #[serde(rename = "N_DISPLAY_n_pose_gofest2026")]
@@ -2241,6 +2247,8 @@ pub enum AvatarItemDisplayTemplateId {
     NDisplayNShirtSteven0,
     #[serde(rename = "N_DISPLAY_n_shirt_stevenfirst_0")]
     NDisplayNShirtStevenfirst0,
+    #[serde(rename = "N_DISPLAY_n_shirt_stunfiskcardigan")]
+    NDisplayNShirtStunfiskcardigan,
     #[serde(rename = "N_DISPLAY_n_shirt_sukajanblastoise_0")]
     NDisplayNShirtSukajanblastoise0,
     #[serde(rename = "N_DISPLAY_n_shirt_sukajancharizard_0")]
@@ -2429,6 +2437,8 @@ pub enum AvatarItemDisplayTemplateId {
     NDisplayNShirtTurtwigonesie0,
     #[serde(rename = "N_DISPLAY_n_shirt_uglysweatersudowoodo_0")]
     NDisplayNShirtUglysweatersudowoodo0,
+    #[serde(rename = "N_DISPLAY_n_shirt_uglysweatertangrowth")]
+    NDisplayNShirtUglysweatertangrowth,
     #[serde(rename = "N_DISPLAY_n_shirt_ultra_a_0")]
     NDisplayNShirtUltraA0,
     #[serde(rename = "N_DISPLAY_n_shirt_ultra_b_0")]
