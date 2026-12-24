@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "pokemonSettings", split "poison", 96 entries.
+// Generated from Pokémon GO masterfile — group "pokemonSettings", split "poison", 98 entries.
 
 import type { S } from "../../_utils";
 import type { PokemonSettings } from "../types";
@@ -3123,6 +3123,90 @@ export type PokemonSettingsV0194PokemonWooperPaldea = S<
 		}
 	>
 >;
+export type PokemonSettingsV0194PokemonWooperPaldeaWinter202601 = S<
+	PokemonSettings<
+		"V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01",
+		{
+			animationTime: [1.3333, 0.6667, 1.6667, 2, 0, 2, 3, 3];
+			breadTierGroup: "GROUP_2";
+			buddyGroupNumber: 2;
+			buddyOffsetFemale: [0, 0, 0];
+			buddyOffsetMale: [0, 0, 0];
+			buddyScale: 19;
+			camera: {
+				cylinderHeightM: 0.4;
+				cylinderRadiusM: 0.3;
+				diskRadiusM: 0.555;
+				shoulderModeScale: 0.5;
+			};
+			candyToEvolve: 50;
+			cinematicMoves: ["SLUDGE_WAVE", "DIG", "BODY_SLAM"];
+			disableTransferToPokemonHome: true;
+			encounter: {
+				attackProbability: 0.05;
+				attackTimerS: 20;
+				cameraDistance: 3.375;
+				collisionHeadRadiusM: 0.2;
+				collisionHeightM: 0.5;
+				collisionRadiusM: 0.15;
+				dodgeDistance: 1;
+				dodgeDurationS: 1;
+				dodgeProbability: 0.1;
+				jumpTimeS: 1.2;
+				maxPokemonActionFrequencyS: 1.6;
+				minPokemonActionFrequencyS: 0.2;
+				movementTimerS: 11;
+				movementType: "MOVEMENT_JUMP";
+				shadowAttackProbability: 0.7;
+				shadowBaseCaptureRate: 0.4;
+				shadowDodgeProbability: 0.2;
+			};
+			evolutionBranch: [
+				{
+					candyCost: 50;
+					candyCostPurified: 45;
+					evolution: "CLODSIRE";
+					form: "CLODSIRE_WINTER_2026_01";
+				},
+			];
+			evolutionIds: ["CLODSIRE"];
+			evolutionPips: 1;
+			familyId: "FAMILY_WOOPER";
+			form: "WOOPER_PALDEA_WINTER_2026_01";
+			heightStdDev: 0.05125;
+			ibfc: object;
+			isDeployable: true;
+			isTradable: true;
+			isTransferable: true;
+			kmBuddyDistance: 3;
+			modelHeight: 0.4;
+			modelScale: 1.48;
+			modelScaleV2: 1.1;
+			pokedexHeightM: 0.41;
+			pokedexWeightKg: 11;
+			pokemonId: "WOOPER";
+			quickMoves: ["POISON_JAB_FAST", "MUD_SHOT_FAST"];
+			shadow: {
+				purificationCandyNeeded: 3;
+				purificationStardustNeeded: 3000;
+				purifiedChargeMove: "RETURN";
+				shadowChargeMove: "FRUSTRATION";
+			};
+			stats: {
+				baseAttack: 75;
+				baseDefense: 66;
+				baseStamina: 146;
+			};
+			thirdMove: {
+				candyToUnlock: 50;
+				stardustToUnlock: 50000;
+			};
+			type: "POKEMON_TYPE_POISON";
+			type2: "POKEMON_TYPE_GROUND";
+			weightStdDev: 1.375;
+		}
+	>
+>;
 export type PokemonSettingsV0199PokemonSlowkingGalarian = S<
 	PokemonSettings<
 		"V0199_POKEMON_SLOWKING_GALARIAN",
@@ -5710,7 +5794,23 @@ export type PokemonSettingsV0773PokemonSilvallyPoison = S<
 			buddyOffsetMale: [0, 0, 0];
 			buddyScale: 19;
 			camera: object;
-			cinematicMoves: ["TRI_ATTACK", "IRON_HEAD", "AERIAL_ACE", "X_SCISSOR"];
+			cinematicMoves: [
+				"FLAMETHROWER",
+				"SURF",
+				"ICE_BEAM",
+				"THUNDERBOLT",
+				"PSYCHIC_FANGS",
+				"POISON_FANG",
+				"ROCK_SLIDE",
+				"DRAGON_CLAW",
+				"IRON_HEAD",
+				"X_SCISSOR",
+				"SHADOW_BALL",
+				"TRI_ATTACK",
+				"CRUNCH",
+				"AERIAL_ACE",
+				"MULTI_ATTACK_POISON",
+			];
 			encounter: {
 				attackProbability: 0.1;
 				bonusCandyCaptureReward: 2;
@@ -5726,6 +5826,228 @@ export type PokemonSettingsV0773PokemonSilvallyPoison = S<
 			};
 			familyId: "FAMILY_TYPE_NULL";
 			form: "SILVALLY_POISON";
+			formChange: [
+				{
+					availableForm: ["SILVALLY_NORMAL"];
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_NORMAL"];
+							},
+						];
+					};
+					stardustCost: 3000;
+				},
+				{
+					availableForm: ["SILVALLY_FIGHTING"];
+					item: "ITEM_MEMORY_SHARD_FIGHTING";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_FIGHTING"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FLYING"];
+					item: "ITEM_MEMORY_SHARD_FLYING";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_FLYING"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GROUND"];
+					item: "ITEM_MEMORY_SHARD_GROUND";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_GROUND"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ROCK"];
+					item: "ITEM_MEMORY_SHARD_ROCK";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_ROCK"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_BUG"];
+					item: "ITEM_MEMORY_SHARD_BUG";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_BUG"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GHOST"];
+					item: "ITEM_MEMORY_SHARD_GHOST";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_GHOST"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_STEEL"];
+					item: "ITEM_MEMORY_SHARD_STEEL";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_STEEL"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FIRE"];
+					item: "ITEM_MEMORY_SHARD_FIRE";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_FIRE"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_WATER"];
+					item: "ITEM_MEMORY_SHARD_WATER";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_WATER"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GRASS"];
+					item: "ITEM_MEMORY_SHARD_GRASS";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_GRASS"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ELECTRIC"];
+					item: "ITEM_MEMORY_SHARD_ELECTRIC";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_ELECTRIC"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_PSYCHIC"];
+					item: "ITEM_MEMORY_SHARD_PSYCHIC";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_PSYCHIC"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ICE"];
+					item: "ITEM_MEMORY_SHARD_ICE";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_ICE"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_DRAGON"];
+					item: "ITEM_MEMORY_SHARD_DRAGON";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_DRAGON"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_DARK"];
+					item: "ITEM_MEMORY_SHARD_DARK";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_DARK"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FAIRY"];
+					item: "ITEM_MEMORY_SHARD_FAIRY";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_POISON"];
+								replacementMoves: ["MULTI_ATTACK_FAIRY"];
+							},
+						];
+					};
+				},
+			];
 			heightStdDev: 0.2875;
 			ibfc: object;
 			isTradable: true;
@@ -5737,7 +6059,17 @@ export type PokemonSettingsV0773PokemonSilvallyPoison = S<
 			pokedexWeightKg: 100.5;
 			pokemonClass: "POKEMON_CLASS_LEGENDARY";
 			pokemonId: "SILVALLY";
-			quickMoves: ["TACKLE_FAST", "TAKE_DOWN_FAST", "BITE_FAST"];
+			quickMoves: [
+				"SHADOW_CLAW_FAST",
+				"BITE_FAST",
+				"AIR_SLASH_FAST",
+				"SNARL_FAST",
+				"ICE_FANG_FAST",
+				"THUNDER_FANG_FAST",
+				"FIRE_FANG_FAST",
+				"TAKE_DOWN_FAST",
+				"METAL_SOUND_FAST",
+			];
 			stats: {
 				baseAttack: 198;
 				baseDefense: 198;
@@ -6548,6 +6880,70 @@ export type PokemonSettingsV0980PokemonClodsireNormal = S<
 		}
 	>
 >;
+export type PokemonSettingsV0980PokemonClodsireWinter202601 = S<
+	PokemonSettings<
+		"V0980_POKEMON_CLODSIRE_WINTER_2026_01",
+		{
+			breadTierGroup: "GROUP_2";
+			buddyGroupNumber: 3;
+			buddyPortraitOffset: [-140, 0, 0];
+			buddyScale: 19;
+			buddySize: "BUDDY_BIG";
+			camera: {
+				cylinderHeightM: 0.8;
+				cylinderRadiusM: 1.6;
+			};
+			cinematicMoves: ["SLUDGE_BOMB", "EARTHQUAKE", "STONE_EDGE", "ACID_SPRAY", "WATER_PULSE"];
+			disableTransferToPokemonHome: true;
+			eliteCinematicMove: ["MEGAHORN"];
+			encounter: {
+				attackProbability: 0.05;
+				bonusCandyCaptureReward: 2;
+				bonusStardustCaptureReward: 200;
+				bonusXlCandyCaptureReward: 1;
+				cameraDistance: 4.5;
+				collisionHeadRadiusM: 0.6;
+				collisionHeightM: 0.4;
+				collisionRadiusM: 0.4;
+				dodgeDistance: 1;
+				dodgeDurationS: 1;
+				dodgeProbability: 0.1;
+				jumpTimeS: 1.2;
+				maxPokemonActionFrequencyS: 1.6;
+				minPokemonActionFrequencyS: 0.2;
+				movementType: "MOVEMENT_JUMP";
+			};
+			familyId: "FAMILY_WOOPER";
+			form: "CLODSIRE_WINTER_2026_01";
+			heightStdDev: 0.225;
+			ibfc: object;
+			isDeployable: true;
+			isTradable: true;
+			isTransferable: true;
+			kmBuddyDistance: 3;
+			modelHeight: 2;
+			modelScaleV2: 1;
+			parentPokemonId: "WOOPER";
+			pokedexHeightM: 1.8;
+			pokedexWeightKg: 223;
+			pokemonId: "CLODSIRE";
+			quickMoves: ["POISON_STING_FAST", "MUD_SHOT_FAST"];
+			raidBossDistanceOffset: 3;
+			stats: {
+				baseAttack: 127;
+				baseDefense: 151;
+				baseStamina: 277;
+			};
+			thirdMove: {
+				candyToUnlock: 50;
+				stardustToUnlock: 50000;
+			};
+			type: "POKEMON_TYPE_POISON";
+			type2: "POKEMON_TYPE_GROUND";
+			weightStdDev: 27.875;
+		}
+	>
+>;
 export type PokemonSettingsV1014PokemonOkidogi = S<
 	PokemonSettings<
 		"V1014_POKEMON_OKIDOGI",
@@ -6882,6 +7278,7 @@ export type PokemonSettingsPoisonMasterfileEntry =
 	| PokemonSettingsV0169PokemonCrobatHalloween202601
 	| PokemonSettingsV0169PokemonCrobatNormal
 	| PokemonSettingsV0194PokemonWooperPaldea
+	| PokemonSettingsV0194PokemonWooperPaldeaWinter202601
 	| PokemonSettingsV0199PokemonSlowkingGalarian
 	| PokemonSettingsV0316PokemonGulpin
 	| PokemonSettingsV0316PokemonGulpinNormal
@@ -6932,6 +7329,7 @@ export type PokemonSettingsPoisonMasterfileEntry =
 	| PokemonSettingsV0945PokemonGrafaiaiNormal
 	| PokemonSettingsV0980PokemonClodsire
 	| PokemonSettingsV0980PokemonClodsireNormal
+	| PokemonSettingsV0980PokemonClodsireWinter202601
 	| PokemonSettingsV1014PokemonOkidogi
 	| PokemonSettingsV1014PokemonOkidogiNormal
 	| PokemonSettingsV1015PokemonMunkidori

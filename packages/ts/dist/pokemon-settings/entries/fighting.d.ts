@@ -2160,7 +2160,7 @@ export type PokemonSettingsV0297PokemonHariyama = S<
 				diskRadiusM: 0.555;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["HEAVY_SLAM", "CLOSE_COMBAT", "DYNAMIC_PUNCH", "SUPER_POWER", "UPPER_HAND"];
+			cinematicMoves: ["HEAVY_SLAM", "CLOSE_COMBAT", "DYNAMIC_PUNCH", "SUPER_POWER", "UPPER_HAND", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.2;
 				attackTimerS: 20;
@@ -2236,7 +2236,7 @@ export type PokemonSettingsV0297PokemonHariyamaNormal = S<
 				diskRadiusM: 0.555;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["HEAVY_SLAM", "CLOSE_COMBAT", "DYNAMIC_PUNCH", "SUPER_POWER", "UPPER_HAND"];
+			cinematicMoves: ["HEAVY_SLAM", "CLOSE_COMBAT", "DYNAMIC_PUNCH", "SUPER_POWER", "UPPER_HAND", "CHILLING_WATER"];
 			encounter: {
 				attackProbability: 0.2;
 				attackTimerS: 20;
@@ -4850,7 +4850,23 @@ export type PokemonSettingsV0773PokemonSilvallyFighting = S<
 			buddyOffsetMale: [0, 0, 0];
 			buddyScale: 19;
 			camera: object;
-			cinematicMoves: ["TRI_ATTACK", "IRON_HEAD", "AERIAL_ACE", "X_SCISSOR"];
+			cinematicMoves: [
+				"FLAMETHROWER",
+				"SURF",
+				"ICE_BEAM",
+				"THUNDERBOLT",
+				"PSYCHIC_FANGS",
+				"POISON_FANG",
+				"ROCK_SLIDE",
+				"DRAGON_CLAW",
+				"IRON_HEAD",
+				"X_SCISSOR",
+				"SHADOW_BALL",
+				"TRI_ATTACK",
+				"CRUNCH",
+				"AERIAL_ACE",
+				"MULTI_ATTACK_FIGHTING",
+			];
 			encounter: {
 				attackProbability: 0.1;
 				bonusCandyCaptureReward: 2;
@@ -4866,6 +4882,228 @@ export type PokemonSettingsV0773PokemonSilvallyFighting = S<
 			};
 			familyId: "FAMILY_TYPE_NULL";
 			form: "SILVALLY_FIGHTING";
+			formChange: [
+				{
+					availableForm: ["SILVALLY_NORMAL"];
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_NORMAL"];
+							},
+						];
+					};
+					stardustCost: 3000;
+				},
+				{
+					availableForm: ["SILVALLY_FLYING"];
+					item: "ITEM_MEMORY_SHARD_FLYING";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_FLYING"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_POISON"];
+					item: "ITEM_MEMORY_SHARD_POISON";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_POISON"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GROUND"];
+					item: "ITEM_MEMORY_SHARD_GROUND";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_GROUND"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ROCK"];
+					item: "ITEM_MEMORY_SHARD_ROCK";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_ROCK"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_BUG"];
+					item: "ITEM_MEMORY_SHARD_BUG";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_BUG"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GHOST"];
+					item: "ITEM_MEMORY_SHARD_GHOST";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_GHOST"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_STEEL"];
+					item: "ITEM_MEMORY_SHARD_STEEL";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_STEEL"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FIRE"];
+					item: "ITEM_MEMORY_SHARD_FIRE";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_FIRE"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_WATER"];
+					item: "ITEM_MEMORY_SHARD_WATER";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_WATER"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GRASS"];
+					item: "ITEM_MEMORY_SHARD_GRASS";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_GRASS"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ELECTRIC"];
+					item: "ITEM_MEMORY_SHARD_ELECTRIC";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_ELECTRIC"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_PSYCHIC"];
+					item: "ITEM_MEMORY_SHARD_PSYCHIC";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_PSYCHIC"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ICE"];
+					item: "ITEM_MEMORY_SHARD_ICE";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_ICE"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_DRAGON"];
+					item: "ITEM_MEMORY_SHARD_DRAGON";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_DRAGON"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_DARK"];
+					item: "ITEM_MEMORY_SHARD_DARK";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_DARK"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FAIRY"];
+					item: "ITEM_MEMORY_SHARD_FAIRY";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_FIGHTING"];
+								replacementMoves: ["MULTI_ATTACK_FAIRY"];
+							},
+						];
+					};
+				},
+			];
 			heightStdDev: 0.2875;
 			ibfc: object;
 			isTradable: true;
@@ -4877,7 +5115,17 @@ export type PokemonSettingsV0773PokemonSilvallyFighting = S<
 			pokedexWeightKg: 100.5;
 			pokemonClass: "POKEMON_CLASS_LEGENDARY";
 			pokemonId: "SILVALLY";
-			quickMoves: ["TACKLE_FAST", "TAKE_DOWN_FAST", "BITE_FAST"];
+			quickMoves: [
+				"SHADOW_CLAW_FAST",
+				"BITE_FAST",
+				"AIR_SLASH_FAST",
+				"SNARL_FAST",
+				"ICE_FANG_FAST",
+				"THUNDER_FANG_FAST",
+				"FIRE_FANG_FAST",
+				"TAKE_DOWN_FAST",
+				"METAL_SOUND_FAST",
+			];
 			stats: {
 				baseAttack: 198;
 				baseDefense: 198;

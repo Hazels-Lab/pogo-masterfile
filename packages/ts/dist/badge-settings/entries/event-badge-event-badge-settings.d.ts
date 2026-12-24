@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "badgeSettings", split "event-badge-event-badge-settings", 168 entries.
+// Generated from Pokémon GO masterfile — group "badgeSettings", split "event-badge-event-badge-settings", 174 entries.
 
 import type { S } from "../../_utils";
 import type { BadgeSettings } from "../types";
@@ -1403,6 +1403,20 @@ export type BadgeSettingsEvent0255 = S<
 		}
 	>
 >;
+export type BadgeSettingsEvent0256 = S<
+	BadgeSettings<
+		"BADGE_EVENT_0256",
+		{
+			badgeRank: 2;
+			badgeType: "BADGE_EVENT_0256";
+			eventBadge: true;
+			eventBadgeSettings: {
+				obEventBadgeSettingsNumber6: 1;
+			};
+			targets: [100];
+		}
+	>
+>;
 export type BadgeSettingsEvent0259 = S<
 	BadgeSettings<
 		"BADGE_EVENT_0259",
@@ -1451,6 +1465,34 @@ export type BadgeSettingsEvent0263 = S<
 		{
 			badgeRank: 2;
 			badgeType: "BADGE_EVENT_0263";
+			eventBadge: true;
+			eventBadgeSettings: {
+				obEventBadgeSettingsNumber6: 1;
+			};
+			targets: [100];
+		}
+	>
+>;
+export type BadgeSettingsEvent0264 = S<
+	BadgeSettings<
+		"BADGE_EVENT_0264",
+		{
+			badgeRank: 2;
+			badgeType: "BADGE_EVENT_0264";
+			eventBadge: true;
+			eventBadgeSettings: {
+				obEventBadgeSettingsNumber6: 1;
+			};
+			targets: [100];
+		}
+	>
+>;
+export type BadgeSettingsEvent0265 = S<
+	BadgeSettings<
+		"BADGE_EVENT_0265",
+		{
+			badgeRank: 2;
+			badgeType: "BADGE_EVENT_0265";
 			eventBadge: true;
 			eventBadgeSettings: {
 				obEventBadgeSettingsNumber6: 1;
@@ -1669,12 +1711,40 @@ export type BadgeSettingsEvent0290 = S<
 		}
 	>
 >;
+export type BadgeSettingsEvent0291 = S<
+	BadgeSettings<
+		"BADGE_EVENT_0291",
+		{
+			badgeRank: 2;
+			badgeType: "BADGE_EVENT_0291";
+			eventBadge: true;
+			eventBadgeSettings: {
+				obEventBadgeSettingsNumber6: 1;
+			};
+			targets: [100];
+		}
+	>
+>;
 export type BadgeSettingsEvent0295 = S<
 	BadgeSettings<
 		"BADGE_EVENT_0295",
 		{
 			badgeRank: 2;
 			badgeType: "BADGE_EVENT_0295";
+			eventBadge: true;
+			eventBadgeSettings: {
+				obEventBadgeSettingsNumber6: 1;
+			};
+			targets: [100];
+		}
+	>
+>;
+export type BadgeSettingsEvent0296 = S<
+	BadgeSettings<
+		"BADGE_EVENT_0296",
+		{
+			badgeRank: 2;
+			badgeType: "BADGE_EVENT_0296";
 			eventBadge: true;
 			eventBadgeSettings: {
 				obEventBadgeSettingsNumber6: 1;
@@ -1703,6 +1773,20 @@ export type BadgeSettingsGoTour2026GlobalSecret01 = S<
 		{
 			badgeRank: 2;
 			badgeType: "BADGE_GO_TOUR_2026_GLOBAL_SECRET_01";
+			eventBadge: true;
+			eventBadgeSettings: {
+				obEventBadgeSettingsNumber6: 1;
+			};
+			targets: [100];
+		}
+	>
+>;
+export type BadgeSettingsGoTour2027GlobalEventPassDeluxe = S<
+	BadgeSettings<
+		"BADGE_GO_TOUR_2027_GLOBAL_EVENT_PASS_DELUXE",
+		{
+			badgeRank: 2;
+			badgeType: 6449;
 			eventBadge: true;
 			eventBadgeSettings: {
 				obEventBadgeSettingsNumber6: 1;
@@ -2457,10 +2541,13 @@ export type BadgeSettingsEventBadgeEventBadgeSettingsMasterfileEntry =
 	| BadgeSettingsEvent0252
 	| BadgeSettingsEvent0253
 	| BadgeSettingsEvent0255
+	| BadgeSettingsEvent0256
 	| BadgeSettingsEvent0259
 	| BadgeSettingsEvent0260
 	| BadgeSettingsEvent0262
 	| BadgeSettingsEvent0263
+	| BadgeSettingsEvent0264
+	| BadgeSettingsEvent0265
 	| BadgeSettingsEvent0271
 	| BadgeSettingsEvent0272
 	| BadgeSettingsEvent0273
@@ -2476,9 +2563,12 @@ export type BadgeSettingsEventBadgeEventBadgeSettingsMasterfileEntry =
 	| BadgeSettingsEvent0288
 	| BadgeSettingsEvent0289
 	| BadgeSettingsEvent0290
+	| BadgeSettingsEvent0291
 	| BadgeSettingsEvent0295
+	| BadgeSettingsEvent0296
 	| BadgeSettingsGoTour2026DeluxePass
 	| BadgeSettingsGoTour2026GlobalSecret01
+	| BadgeSettingsGoTour2027GlobalEventPassDeluxe
 	| BadgeSettingsGofest2025EventPassDeluxe
 	| BadgeSettingsGofest2025JerseycityFridayEssential
 	| BadgeSettingsGofest2025JerseycitySaturdayEssential
