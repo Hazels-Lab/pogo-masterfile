@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "nonCombatMoveSettings", 11 entries (variant aliases).
+// Generated from Pokémon GO masterfile — group "nonCombatMoveSettings", 29 entries (variant aliases).
 
 import type { S } from "../../_utils";
 import type { NonCombatMoveSettings } from "../types";
@@ -20,6 +20,7 @@ export type NonCombatMoveSettingsV0388MoveSpacialRend = S<
 				stardustCost: 5000;
 			};
 			durationMs: "600000";
+			extraDurationMs: "4000";
 			uniqueId: "SPACIAL_REND";
 		}
 	>
@@ -39,6 +40,7 @@ export type NonCombatMoveSettingsV0394MoveRoarOfTime = S<
 				stardustCost: 5000;
 			};
 			durationMs: "360000";
+			extraDurationMs: "4000";
 			uniqueId: "ROAR_OF_TIME";
 		}
 	>
@@ -58,6 +60,7 @@ export type NonCombatMoveSettingsV0404MoveSunsteelStrike = S<
 				stardustCost: 3000;
 			};
 			durationMs: "600000";
+			extraDurationMs: "4000";
 			uniqueId: "SUNSTEEL_STRIKE";
 		}
 	>
@@ -77,6 +80,7 @@ export type NonCombatMoveSettingsV0405MoveMoongeistBeam = S<
 				stardustCost: 3000;
 			};
 			durationMs: "600000";
+			extraDurationMs: "4000";
 			uniqueId: "MOONGEIST_BEAM";
 		}
 	>
@@ -98,6 +102,7 @@ export type NonCombatMoveSettingsV0466MoveFreezeShock = S<
 				stardustCost: 5000;
 			};
 			durationMs: "600000";
+			extraDurationMs: "4000";
 			innLobbyActivationSettings: {
 				enableActivationInMaxLobby: true;
 				enableActivationInRaidLobby: true;
@@ -123,6 +128,7 @@ export type NonCombatMoveSettingsV0467MoveIceBurn = S<
 				stardustCost: 5000;
 			};
 			durationMs: "600000";
+			extraDurationMs: "4000";
 			innLobbyActivationSettings: {
 				enableActivationInMaxLobby: true;
 				enableActivationInRaidLobby: true;
@@ -153,6 +159,7 @@ export type NonCombatMoveSettingsV0469MoveBehemothBlade = S<
 				stardustCost: 5000;
 			};
 			durationMs: "360000";
+			extraDurationMs: "4000";
 			innLobbyActivationSettings: {
 				enableActivationInMaxLobby: true;
 				enableActivationInRaidLobby: true;
@@ -183,6 +190,7 @@ export type NonCombatMoveSettingsV0470MoveBehemothBash = S<
 				stardustCost: 5000;
 			};
 			durationMs: "360000";
+			extraDurationMs: "4000";
 			innLobbyActivationSettings: {
 				enableActivationInMaxLobby: true;
 				enableActivationInRaidLobby: true;
@@ -207,10 +215,336 @@ export type NonCombatMoveSettingsV0482MoveDynamaxCannon = S<
 				stardustCost: 5000;
 			};
 			durationMs: "600000";
+			extraDurationMs: "4000";
 			innLobbyActivationSettings: {
 				enableActivationInMaxLobby: true;
 			};
 			uniqueId: "DYNAMAX_CANNON";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0597MoveMultiAttackNormal = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0597_MOVE_MULTI_ATTACK_NORMAL",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+				stardustCost: 5000;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_NORMAL";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0598MoveMultiAttackFighting = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0598_MOVE_MULTI_ATTACK_FIGHTING",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_FIGHTING";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0599MoveMultiAttackFlying = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0599_MOVE_MULTI_ATTACK_FLYING",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_FLYING";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0600MoveMultiAttackPoison = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0600_MOVE_MULTI_ATTACK_POISON",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_POISON";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0601MoveMultiAttackGround = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0601_MOVE_MULTI_ATTACK_GROUND",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_GROUND";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0602MoveMultiAttackRock = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0602_MOVE_MULTI_ATTACK_ROCK",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_ROCK";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0603MoveMultiAttackBug = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0603_MOVE_MULTI_ATTACK_BUG",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_BUG";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0604MoveMultiAttackGhost = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0604_MOVE_MULTI_ATTACK_GHOST",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_GHOST";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0605MoveMultiAttackSteel = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0605_MOVE_MULTI_ATTACK_STEEL",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_STEEL";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0606MoveMultiAttackFire = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0606_MOVE_MULTI_ATTACK_FIRE",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_FIRE";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0607MoveMultiAttackWater = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0607_MOVE_MULTI_ATTACK_WATER",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_WATER";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0608MoveMultiAttackGrass = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0608_MOVE_MULTI_ATTACK_GRASS",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_GRASS";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0609MoveMultiAttackElectric = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0609_MOVE_MULTI_ATTACK_ELECTRIC",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_ELECTRIC";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0610MoveMultiAttackPsychic = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0610_MOVE_MULTI_ATTACK_PSYCHIC",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_PSYCHIC";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0611MoveMultiAttackIce = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0611_MOVE_MULTI_ATTACK_ICE",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_ICE";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0612MoveMultiAttackDragon = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0612_MOVE_MULTI_ATTACK_DRAGON",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_DRAGON";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0613MoveMultiAttackDark = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0613_MOVE_MULTI_ATTACK_DARK",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_DARK";
+		}
+	>
+>;
+export type NonCombatMoveSettingsV0614MoveMultiAttackFairy = S<
+	NonCombatMoveSettings<
+		"NON_COMBAT_V0614_MOVE_MULTI_ATTACK_FAIRY",
+		{
+			bonusEffect: object;
+			bonusType: 12;
+			cost: {
+				candyCost: 5;
+			};
+			durationMs: "600000";
+			innLobbyActivationSettings: {
+				enableActivationInMaxLobby: true;
+				enableActivationInRaidLobby: true;
+			};
+			uniqueId: "MULTI_ATTACK_FAIRY";
 		}
 	>
 >;
@@ -236,6 +570,7 @@ export type NonCombatMoveSettingsVmMoveTempEvolutionMegaXV0150PokemonMewtwo = S<
 				};
 			};
 			durationMs: "600000";
+			extraDurationMs: "4000";
 			innLobbyActivationSettings: {
 				enableActivationInMegaRaidLobby: true;
 			};
@@ -265,6 +600,7 @@ export type NonCombatMoveSettingsVmMoveTempEvolutionMegaYV0150PokemonMewtwo = S<
 				};
 			};
 			durationMs: "720000";
+			extraDurationMs: "4000";
 			innLobbyActivationSettings: {
 				enableActivationInMaxLobby: true;
 				enableActivationInRaidLobby: true;
@@ -284,6 +620,24 @@ export type NonCombatMoveSettingsMasterfileEntry =
 	| NonCombatMoveSettingsV0469MoveBehemothBlade
 	| NonCombatMoveSettingsV0470MoveBehemothBash
 	| NonCombatMoveSettingsV0482MoveDynamaxCannon
+	| NonCombatMoveSettingsV0597MoveMultiAttackNormal
+	| NonCombatMoveSettingsV0598MoveMultiAttackFighting
+	| NonCombatMoveSettingsV0599MoveMultiAttackFlying
+	| NonCombatMoveSettingsV0600MoveMultiAttackPoison
+	| NonCombatMoveSettingsV0601MoveMultiAttackGround
+	| NonCombatMoveSettingsV0602MoveMultiAttackRock
+	| NonCombatMoveSettingsV0603MoveMultiAttackBug
+	| NonCombatMoveSettingsV0604MoveMultiAttackGhost
+	| NonCombatMoveSettingsV0605MoveMultiAttackSteel
+	| NonCombatMoveSettingsV0606MoveMultiAttackFire
+	| NonCombatMoveSettingsV0607MoveMultiAttackWater
+	| NonCombatMoveSettingsV0608MoveMultiAttackGrass
+	| NonCombatMoveSettingsV0609MoveMultiAttackElectric
+	| NonCombatMoveSettingsV0610MoveMultiAttackPsychic
+	| NonCombatMoveSettingsV0611MoveMultiAttackIce
+	| NonCombatMoveSettingsV0612MoveMultiAttackDragon
+	| NonCombatMoveSettingsV0613MoveMultiAttackDark
+	| NonCombatMoveSettingsV0614MoveMultiAttackFairy
 	| NonCombatMoveSettingsVmMoveTempEvolutionMegaXV0150PokemonMewtwo
 	| NonCombatMoveSettingsVmMoveTempEvolutionMegaYV0150PokemonMewtwo;
 

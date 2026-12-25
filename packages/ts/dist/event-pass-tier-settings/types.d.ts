@@ -14,43 +14,47 @@ export type EventPassTierSettingsType = W<EventPassTierSettings>;
 export interface EventPassTierSettingsData {
 	activeBonusDisplaySettings?: {
 		bonusBoxes: Array<{
-			iconType: "EGG_INCUBATOR" | "GIFT" | "INCENSE" | "STARDUST" | "TRADE";
+			iconType: "EGG_INCUBATOR" | "FRIENDSHIP" | "GIFT" | "INCENSE" | "RAID" | "RAID_PASS";
 			text:
-				| "catch_stardust_double"
-				| "catch_stardust_triple"
+				| "1.5x_xp_raid_bonus"
+				| "bonus_friendship_levelup_1.5x"
+				| "bonus_friendship_raid_double"
+				| "bonus_two_free_raid_passes_paid"
 				| "dai_duration_double"
+				| "gift_open_double_stardust"
 				| "gift_open_more_daily"
 				| "gift_send_more_daily"
 				| "gift_storage_more"
-				| "lucky_friend_increase"
-				| "lucky_trade_increase"
-				| "season_pass_bonus_hatch_xp_stardust"
-				| "trade_extra_candy"
-				| "trade_guaranteed_candyxl";
+				| "incubator_distance_half"
+				| "season_pass_bonus_hatch_xp_stardust";
 		}>;
-		eventName: "go_pass_cumulative_bonuses_header";
+		eventName: "active_bonuses_label" | "go_pass_cumulative_bonuses_header";
 	};
 	bonusSettings?: {
 		bonusBoxes: Array<{
-			iconType: "EGG_INCUBATOR" | "GIFT" | "INCENSE" | "STARDUST" | "TRADE";
+			iconType: "EGG_INCUBATOR" | "FRIENDSHIP" | "GIFT" | "INCENSE" | "RAID" | "RAID_PASS";
 			text:
-				| "catch_stardust_double"
-				| "catch_stardust_triple"
+				| "1.5x_xp_raid_bonus"
+				| "bonus_friendship_levelup_1.5x"
+				| "bonus_friendship_raid_double"
+				| "bonus_two_free_raid_passes_paid"
 				| "dai_duration_double"
+				| "gift_open_double_stardust"
 				| "gift_open_more_daily"
 				| "gift_send_more_daily"
 				| "gift_storage_more"
-				| "lucky_friend_increase"
-				| "lucky_trade_increase"
-				| "season_pass_bonus_hatch_xp_stardust"
-				| "trade_extra_candy"
-				| "trade_guaranteed_candyxl";
+				| "incubator_distance_half"
+				| "season_pass_bonus_hatch_xp_stardust";
 		}>;
 		eventName:
+			| "1.5x_xp_raid_bonus"
+			| "gift_open_double_stardust"
 			| "season_pass_milestone_bonus_title_01"
 			| "season_pass_milestone_bonus_title_02"
 			| "season_pass_milestone_bonus_title_03"
-			| "season_pass_milestone_bonus_title_04";
+			| "season_pass_milestone_bonus_title_04"
+			| "short_bonus_daily_raid_pass_plus_one"
+			| "short_incubator_distance_half";
 	};
 	isMilestoneRank?: boolean;
 	minPointsRequired?: number;
@@ -59,33 +63,30 @@ export interface EventPassTierSettingsData {
 		candy?: {
 			amount: number;
 			pokemonId:
-				| "ABSOL"
-				| "COMBEE"
-				| "DHELMISE"
-				| "DIGLETT"
+				| "BERGMITE"
+				| "CHARCADET"
+				| "CHESPIN"
+				| "CUBCHOO"
 				| "DRATINI"
-				| "DURALUDON"
-				| "FALINKS"
+				| "ELECTABUZZ"
 				| "FIDOUGH"
-				| "FLITTLE"
-				| "GIBLE"
+				| "GOOMY"
 				| "GREAVARD"
-				| "GROUDON"
-				| "IMPIDIMP"
-				| "KLINK"
-				| "MILTANK"
-				| "NICKIT"
-				| "PHANPY"
-				| "POLTCHAGEIST"
-				| "ROOKIDEE"
-				| "SANDSHREW"
+				| "KYUREM"
+				| "LAPRAS"
+				| "MAGMAR"
+				| "MASCHIFF"
+				| "PIKACHU"
 				| "SANDYGAST"
-				| "SLAKOTH"
-				| "SLUGMA"
-				| "SWABLU"
+				| "SINISTEA"
+				| "SKIDDO"
+				| "SNORUNT"
+				| "STARLY"
+				| "STARYU"
 				| "TADBULB"
-				| "TINKATINK"
-				| "TURTONATOR";
+				| "VANILLITE"
+				| "VOLTORB"
+				| "WEEDLE";
 		};
 		exp?: number;
 		item?: {
@@ -94,7 +95,10 @@ export interface EventPassTierSettingsData {
 				| "ITEM_GOLDEN_PINAP_BERRY"
 				| "ITEM_GOLDEN_RAZZ_BERRY"
 				| "ITEM_GREAT_BALL"
+				| "ITEM_INCENSE_ORDINARY"
+				| "ITEM_INCUBATOR_BASIC"
 				| "ITEM_INCUBATOR_SUPER"
+				| "ITEM_INCUBATOR_TIMED"
 				| "ITEM_LEADER_MAP_FRAGMENT"
 				| "ITEM_LUCKY_EGG"
 				| "ITEM_MOVE_REROLL_FAST_ATTACK"
@@ -107,164 +111,135 @@ export interface EventPassTierSettingsData {
 				| "ITEM_RARE_CANDY"
 				| "ITEM_RAZZ_BERRY"
 				| "ITEM_STAR_PIECE"
+				| "ITEM_TROY_DISK"
+				| "ITEM_TROY_DISK_GLACIAL"
 				| "ITEM_ULTRA_BALL"
 				| "ITEM_XL_RARE_CANDY";
 		};
 		megaResource?: {
 			amount: number;
-			pokemonId: "BEEDRILL" | "HOUNDOOM" | "MANECTRIC" | "SABLEYE";
+			pokemonId: "GLALIE";
 		};
 		neutralAvatarItemTemplate?: {
-			displayTemplateId: "N_DISPLAY_n_pose_starballoon";
-			itemTemplateId: "N_AVATAR_n_pose_starballoon";
+			displayTemplateId: "N_DISPLAY_n_hat_clodsiresanta";
+			itemTemplateId: "N_AVATAR_n_hat_clodsiresanta";
 		};
 		playerAttribute?: {
 			durationMins: number;
 			key:
-				| "november2026_season_pass_entitlement"
-				| "november2026_season_pass_rank_01"
-				| "november2026_season_pass_rank_02"
-				| "november2026_season_pass_rank_03"
-				| "november2026_season_pass_rank_04"
-				| "twilight_trails_finale_event_pass_entitlement"
-				| "twilight_trails_finale_event_pass_milestone_1"
-				| "twilight_trails_finale_event_pass_milestone_3"
-				| "twilight_trails_finale_event_pass_milestone_3_paid";
+				| "december2026_season_pass_entitlement"
+				| "december2026_season_pass_rank_01"
+				| "december2026_season_pass_rank_02"
+				| "december2026_season_pass_rank_03"
+				| "december2026_season_pass_rank_04"
+				| "live_ops_event_pass_2026_winter_holidays_rank_01_free"
+				| "live_ops_event_pass_2026_winter_holidays_rank_01_paid"
+				| "live_ops_event_pass_2026_winter_holidays_rank_20_free"
+				| "live_ops_event_pass_2026_winter_holidays_rank_20_paid";
+			value?: "unlocked";
 		};
-		pokecoin?: number;
 		pokemonEncounter?: {
 			isFeaturedPokemon: boolean;
 			pokemonDisplay?: {
 				breadModeEnum?: "BREAD_MODE";
-				costume?: "FALL_2022_NOEVOLVE" | "HALLOWEEN_2021_NOEVOLVE" | "SPRING_2024";
+				costume?: "HOLIDAY_2021_NOEVOLVE" | "WINTER_2018" | "WINTER_2024";
 				form:
-					| "ABSOL_NORMAL"
-					| "APPLIN_NORMAL"
-					| "BRAMBLIN_NORMAL"
-					| "CHIMECHO_NORMAL"
-					| "COMBEE_NORMAL"
-					| "COTTONEE_NORMAL"
-					| "DHELMISE_NORMAL"
-					| "DRAGONAIR_NORMAL"
-					| "DRIFBLIM_NORMAL"
-					| "DUGTRIO_ALOLA"
-					| "DURALUDON_NORMAL"
-					| "ELECTRIKE_NORMAL"
-					| "ELGYEM_NORMAL"
-					| "ESPEON_GOFEST_2024_SSCARF"
-					| "FALINKS_NORMAL"
+					| "AVALUGG_HISUIAN"
+					| "BEEDRILL_NORMAL"
+					| "CHARCADET_NORMAL"
+					| "CUBCHOO_NORMAL"
+					| "DEDENNE_NORMAL"
+					| "DELIBIRD_WINTER_2020"
+					| "ELECTABUZZ_NORMAL"
 					| "FIDOUGH_NORMAL"
-					| "FLAMIGO_NORMAL"
-					| "FLITTLE_NORMAL"
-					| "GENGAR_NORMAL"
-					| "GIBLE_NORMAL"
+					| "GLALIE_NORMAL"
+					| "GOOMY_NORMAL"
 					| "GREAVARD_NORMAL"
-					| "GROUDON_NORMAL"
-					| "IMPIDIMP_NORMAL"
-					| "KLINK_NORMAL"
-					| "MAGCARGO_NORMAL"
+					| "KYUREM_NORMAL"
+					| "MAGMAR_NORMAL"
 					| "MASCHIFF_NORMAL"
-					| "MILTANK_NORMAL"
-					| "MUNNA_NORMAL"
-					| "NICKIT_NORMAL"
-					| "PHANPY_NORMAL"
-					| "PIKACHU_GOFEST_2024_MTIARA"
-					| "PIKACHU_GOFEST_2024_STIARA"
-					| "ROOKIDEE_NORMAL"
-					| "SANDSHREW_ALOLA"
+					| "PIKACHU_NORMAL"
+					| "QUILLADIN_NORMAL"
+					| "ROLYCOLY_NORMAL"
 					| "SANDYGAST_NORMAL"
+					| "SKIDDO_NORMAL"
+					| "SNORUNT_NORMAL"
+					| "SPHEAL_NORMAL"
+					| "STANTLER_NORMAL"
+					| "STARAVIA_NORMAL"
 					| "STARYU_NORMAL"
-					| "SWABLU_NORMAL"
 					| "TADBULB_NORMAL"
-					| "TINKATINK_NORMAL"
-					| "TURTONATOR_NORMAL"
-					| "UMBREON_GOFEST_2024_MSCARF"
-					| "VIGOROTH_NORMAL";
+					| "TANGELA_WINTER_2026_01"
+					| "VANILLISH_NORMAL"
+					| "VOLTORB_HISUIAN"
+					| "VOLTORB_NORMAL"
+					| "WOOLOO_NORMAL"
+					| "WOOPER_PALDEA_WINTER_2026_01";
 			};
 			pokemonId:
-				| "ABSOL"
-				| "APPLIN"
-				| "BRAMBLIN"
-				| "CHIMECHO"
-				| "COMBEE"
-				| "COTTONEE"
-				| "DHELMISE"
+				| "AVALUGG"
+				| "BEEDRILL"
+				| "CHARCADET"
+				| "CUBCHOO"
+				| "DEDENNE"
+				| "DELIBIRD"
 				| "DRAGONAIR"
-				| "DRIFBLIM"
-				| "DUGTRIO"
-				| "DURALUDON"
-				| "ELECTRIKE"
-				| "ELGYEM"
-				| "ESPEON"
-				| "FALINKS"
+				| "ELECTABUZZ"
 				| "FIDOUGH"
-				| "FLAMIGO"
-				| "FLITTLE"
-				| "GENGAR"
-				| "GIBLE"
+				| "GLALIE"
+				| "GOOMY"
 				| "GREAVARD"
-				| "GROUDON"
-				| "IMPIDIMP"
-				| "KLINK"
-				| "MAGCARGO"
+				| "KYUREM"
+				| "LAPRAS"
+				| "MAGMAR"
 				| "MASCHIFF"
-				| "MILTANK"
-				| "MUNNA"
-				| "NICKIT"
-				| "PHANPY"
 				| "PIKACHU"
-				| "POLTCHAGEIST"
-				| "ROCKRUFF"
-				| "ROOKIDEE"
-				| "SANDSHREW"
+				| "QUILLADIN"
+				| "ROLYCOLY"
 				| "SANDYGAST"
+				| "SINISTEA"
+				| "SKIDDO"
+				| "SNORUNT"
+				| "SPHEAL"
+				| "STANTLER"
+				| "STARAVIA"
 				| "STARYU"
-				| "SWABLU"
 				| "TADBULB"
-				| "TINKATINK"
-				| "TURTONATOR"
-				| "UMBREON"
-				| "VIGOROTH";
+				| "TANGELA"
+				| "VANILLISH"
+				| "VOLTORB"
+				| "WOOLOO"
+				| "WOOPER";
 			statsLimitsOverride?: {
 				maxPokemonLevel: number;
 				minPokemonLevel: number;
 			};
 		};
 		stardust?: number;
-		type:
-			| "AVATAR_CLOTHING"
-			| "CANDY"
-			| "EXPERIENCE"
-			| "ITEM"
-			| "MEGA_RESOURCE"
-			| "PLAYER_ATTRIBUTE"
-			| "POKECOIN"
-			| "POKEMON_ENCOUNTER"
-			| "STARDUST"
-			| "XL_CANDY";
+		type: "AVATAR_CLOTHING" | "CANDY" | "EXPERIENCE" | "ITEM" | "MEGA_RESOURCE" | "PLAYER_ATTRIBUTE" | "POKEMON_ENCOUNTER" | "STARDUST" | "XL_CANDY";
 		xlCandy?: {
 			amount: number;
 			pokemonId:
-				| "COMBEE"
-				| "DIGLETT"
-				| "DRATINI"
-				| "FALINKS"
+				| "CHESPIN"
+				| "CUBCHOO"
+				| "ELECTABUZZ"
 				| "FIDOUGH"
-				| "GIBLE"
+				| "GOOMY"
 				| "GREAVARD"
-				| "GROUDON"
-				| "KLINK"
-				| "MILTANK"
-				| "NICKIT"
-				| "PHANPY"
-				| "ROOKIDEE"
-				| "SANDSHREW"
+				| "KYUREM"
+				| "LAPRAS"
+				| "MAGMAR"
+				| "MASCHIFF"
+				| "PIKACHU"
 				| "SANDYGAST"
-				| "SLAKOTH"
-				| "SLUGMA"
-				| "SWABLU"
+				| "SINISTEA"
+				| "SNORUNT"
+				| "STARLY"
+				| "STARYU"
 				| "TADBULB"
-				| "TINKATINK";
+				| "VANILLITE"
+				| "VOLTORB"
+				| "WEEDLE";
 		};
 	}>;
 	track: "FREE" | "PREMIUM";

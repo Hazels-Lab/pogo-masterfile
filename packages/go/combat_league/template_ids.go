@@ -64,7 +64,6 @@ const (
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatChampionshipNaic       CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIP_NAIC"
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatChampionshipSeries     CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIP_SERIES"
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatChampionshipSeriesEuic CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIP_SERIES_EUIC"
-	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatChampionshipsLegacy    CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIPS_LEGACY"
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatElectric               CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELECTRIC"
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatElement                CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT"
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatFantasy                CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_FANTASY"
@@ -85,7 +84,6 @@ const (
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatLittleRemix            CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_LITTLE_REMIX"
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatLove                   CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_LOVE"
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatMegas                  CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_MEGAS"
-	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatPvpNextPreview         CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_PVP_NEXT_PREVIEW"
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatRemix                  CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX"
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatRetro                  CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_RETRO"
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatScroll                 CombatLeagueTemplateID = "COMBAT_LEAGUE_VS_SEEKER_GREAT_SCROLL"
@@ -182,7 +180,6 @@ var CombatLeagueTemplateIDValues = [...]CombatLeagueTemplateID{
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatChampionshipNaic,
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatChampionshipSeries,
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatChampionshipSeriesEuic,
-	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatChampionshipsLegacy,
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatElectric,
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatElement,
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatFantasy,
@@ -203,7 +200,6 @@ var CombatLeagueTemplateIDValues = [...]CombatLeagueTemplateID{
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatLittleRemix,
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatLove,
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatMegas,
-	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatPvpNextPreview,
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatRemix,
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatRetro,
 	CombatLeagueTemplateIDCombatLeagueVsSeekerGreatScroll,

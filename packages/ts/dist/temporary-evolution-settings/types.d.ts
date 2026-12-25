@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "temporaryEvolutionSettings", 62 entries (structural types).
+// Generated from Pokémon GO masterfile — group "temporaryEvolutionSettings", 63 entries (structural types).
 
 import type { W } from "../_utils";
 
@@ -34,6 +34,7 @@ export interface TemporaryEvolutionSettingsData {
 		| "DIANCIE"
 		| "DRAGONITE"
 		| "FALINKS"
+		| "FROSLASS"
 		| "GALLADE"
 		| "GARCHOMP"
 		| "GARDEVOIR"

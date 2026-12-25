@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "psychic", 19 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "psychic", 20 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -59,7 +59,7 @@ export type CombatMoveV0109MovePsystrike = S<
 	CombatMove<
 		"COMBAT_V0109_MOVE_PSYSTRIKE",
 		{
-			energyDelta: -45;
+			energyDelta: -50;
 			power: 90;
 			type: "POKEMON_TYPE_PSYCHIC";
 			uniqueId: "PSYSTRIKE";
@@ -163,8 +163,8 @@ export type CombatMoveV0324MoveSynchronoise = S<
 	CombatMove<
 		"COMBAT_V0324_MOVE_SYNCHRONOISE",
 		{
-			energyDelta: -50;
-			power: 80;
+			energyDelta: -35;
+			power: 65;
 			type: "POKEMON_TYPE_PSYCHIC";
 			uniqueId: "SYNCHRONOISE";
 			vfxName: "synchronoise";
@@ -231,6 +231,18 @@ export type CombatMoveV0401MovePsywaveFast = S<
 		}
 	>
 >;
+export type CombatMoveV0610MoveMultiAttackPsychic = S<
+	CombatMove<
+		"COMBAT_V0610_MOVE_MULTI_ATTACK_PSYCHIC",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_PSYCHIC";
+			uniqueId: "MULTI_ATTACK_PSYCHIC";
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type CombatMoveVmMoveTempEvolutionMegaV0687PokemonMalamar = S<
 	CombatMove<
 		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0687_POKEMON_MALAMAR",
@@ -274,5 +286,6 @@ export type CombatMovePsychicMasterfileEntry =
 	| CombatMoveV0365MoveLusterPurge
 	| CombatMoveV0366MoveMistBall
 	| CombatMoveV0401MovePsywaveFast
+	| CombatMoveV0610MoveMultiAttackPsychic
 	| CombatMoveVmMoveTempEvolutionMegaV0687PokemonMalamar
 	| CombatMoveVmMoveTempEvolutionMegaYV0150PokemonMewtwo;
