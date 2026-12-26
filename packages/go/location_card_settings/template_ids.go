@@ -83,6 +83,7 @@ const (
 	LocationCardSettingsTemplateIDLc2026FcSeoul                                           LocationCardSettingsTemplateID = "LC_2026_FC_SEOUL"
 	LocationCardSettingsTemplateIDLc2026GowaMexicocity                                    LocationCardSettingsTemplateID = "LC_2026_GOWA_MEXICOCITY"
 	LocationCardSettingsTemplateIDLc2026GowaSendai                                        LocationCardSettingsTemplateID = "LC_2026_GOWA_SENDAI"
+	LocationCardSettingsTemplateIDLc2026JpBlue                                            LocationCardSettingsTemplateID = "LC_2026_JP_BLUE"
 	LocationCardSettingsTemplateIDLc2026JpGreen                                           LocationCardSettingsTemplateID = "LC_2026_JP_GREEN"
 	LocationCardSettingsTemplateIDLc2026JpRed                                             LocationCardSettingsTemplateID = "LC_2026_JP_RED"
 	LocationCardSettingsTemplateIDLc2026LondonNo001                                       LocationCardSettingsTemplateID = "LC_2026_LONDON_NO_001"
@@ -366,6 +367,7 @@ var LocationCardSettingsTemplateIDValues = [...]LocationCardSettingsTemplateID{
 	LocationCardSettingsTemplateIDLc2026FcSeoul,
 	LocationCardSettingsTemplateIDLc2026GowaMexicocity,
 	LocationCardSettingsTemplateIDLc2026GowaSendai,
+	LocationCardSettingsTemplateIDLc2026JpBlue,
 	LocationCardSettingsTemplateIDLc2026JpGreen,
 	LocationCardSettingsTemplateIDLc2026JpRed,
 	LocationCardSettingsTemplateIDLc2026LondonNo001,

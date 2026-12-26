@@ -4,6 +4,37 @@ use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
+pub struct BonusEffect {}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct Cost {
+    pub candy_cost: u64,
+    pub stardust_cost: Option<u64>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct InnLobbyActivationSettingsV2 {
+    pub enable_activation_in_max_lobby: bool,
+    pub enable_activation_in_raid_lobby: bool,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct InnLobbyActivationSettings {
+    pub bonus_effect: BonusEffect,
+    pub bonus_type: u64,
+    pub cost: Cost,
+    pub duration_ms: String,
+    pub enable_multi_use: bool,
+    pub enable_non_combat_move: bool,
+    pub inn_lobby_activation_settings: InnLobbyActivationSettingsV2,
+    pub unique_id: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
 pub struct Attributes {
     pub combat_types: [String; 1],
 }
@@ -45,7 +76,7 @@ pub struct SlowFreezeBonus {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct BonusEffect {
+pub struct BonusEffectV2 {
     pub attack_defense_bonus: Option<AttackDefenseBonus>,
     pub max_move_bonus: Option<MaxMoveBonus>,
     pub mega_move_bonus: Option<MegaMoveBonus>,
@@ -68,7 +99,7 @@ pub struct TempEvoResourceCost {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct Cost {
+pub struct CostV2 {
     pub candy_cost: u64,
     pub stardust_cost: Option<u64>,
     pub temp_evo_resource_cost: Option<TempEvoResourceCost>,
@@ -76,7 +107,7 @@ pub struct Cost {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct InnLobbyActivationSettingsV2 {
+pub struct InnLobbyActivationSettingsV3 {
     pub enable_activation_in_max_lobby: Option<bool>,
     pub enable_activation_in_mega_raid_lobby: Option<bool>,
     pub enable_activation_in_raid_lobby: Option<bool>,
@@ -84,15 +115,15 @@ pub struct InnLobbyActivationSettingsV2 {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct InnLobbyActivationSettings {
-    pub bonus_effect: BonusEffect,
+pub struct ExtraDurationMsInnLobbyActivationSettings {
+    pub bonus_effect: BonusEffectV2,
     pub bonus_type: String,
-    pub cost: Cost,
+    pub cost: CostV2,
     pub duration_ms: String,
     pub enable_multi_use: bool,
     pub enable_non_combat_move: bool,
     pub extra_duration_ms: String,
-    pub inn_lobby_activation_settings: InnLobbyActivationSettingsV2,
+    pub inn_lobby_activation_settings: InnLobbyActivationSettingsV3,
     pub unique_id: String,
 }
 
@@ -118,7 +149,7 @@ pub struct TimeBonus {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct BonusEffectV2 {
+pub struct BonusEffectV3 {
     pub day_night_bonus: Option<DayNightBonus>,
     pub space_bonus: Option<SpaceBonus>,
     pub time_bonus: Option<TimeBonus>,
@@ -126,17 +157,17 @@ pub struct BonusEffectV2 {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct CostV2 {
+pub struct CostV3 {
     pub candy_cost: u64,
     pub stardust_cost: u64,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub struct Misc {
-    pub bonus_effect: BonusEffectV2,
+pub struct ExtraDurationMs {
+    pub bonus_effect: BonusEffectV3,
     pub bonus_type: String,
-    pub cost: CostV2,
+    pub cost: CostV3,
     pub duration_ms: String,
     pub enable_multi_use: bool,
     pub enable_non_combat_move: bool,
@@ -148,7 +179,8 @@ pub struct Misc {
 #[serde(untagged)]
 pub enum NonCombatMoveSettings {
     InnLobbyActivationSettings(InnLobbyActivationSettings),
-    Misc(Misc),
+    ExtraDurationMsInnLobbyActivationSettings(ExtraDurationMsInnLobbyActivationSettings),
+    ExtraDurationMs(ExtraDurationMs),
 }
 
 crate::masterfile_entry!(NonCombatMoveSettingsEntry, NonCombatMoveSettingsEntryData, non_combat_move_settings: NonCombatMoveSettings);

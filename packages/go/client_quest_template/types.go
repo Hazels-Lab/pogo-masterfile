@@ -65,8 +65,9 @@ type ClientQuestTemplatePokemonDisplay struct {
 }
 
 type ClientQuestTemplatePokemonEncounter struct {
-	PokemonDisplay ClientQuestTemplatePokemonDisplay `json:"pokemonDisplay"`
-	PokemonId      string                            `json:"pokemonId"`
+	PokemonDisplay   ClientQuestTemplatePokemonDisplay `json:"pokemonDisplay"`
+	PokemonId        string                            `json:"pokemonId"`
+	ShinyProbability float64                           `json:"shinyProbability"`
 }
 
 type ClientQuestTemplateQuestRewards struct {

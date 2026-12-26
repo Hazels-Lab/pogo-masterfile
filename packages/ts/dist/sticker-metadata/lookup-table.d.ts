@@ -627,6 +627,8 @@ import type {
 	StickerMetadataWinter20252,
 	StickerMetadataWinter20253,
 	StickerMetadataWinter20254,
+	StickerMetadataWinter20261,
+	StickerMetadataWinter20262,
 	StickerMetadataWinterAmaura,
 	StickerMetadataWinterDarumaka,
 	StickerMetadataWinterGlaceon,
@@ -1263,6 +1265,8 @@ export interface StickerMetadataLookup {
 	STICKER_WINTER_2024_4: StickerMetadataWinter20244;
 	STICKER_WINTER_2024_5: StickerMetadataWinter20245;
 	STICKER_WINTER_2024_6: StickerMetadataWinter20246;
+	STICKER_WINTER_2026_1: StickerMetadataWinter20261;
+	STICKER_WINTER_2026_2: StickerMetadataWinter20262;
 	STICKER_WINTER_AMAURA: StickerMetadataWinterAmaura;
 	STICKER_WINTER_DARUMAKA: StickerMetadataWinterDarumaka;
 	STICKER_WINTER_GLACEON: StickerMetadataWinterGlaceon;
