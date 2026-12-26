@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "megaEvoLevelSettings", 158 entries (structural types).
+// Generated from Pokémon GO masterfile — group "megaEvoLevelSettings", 165 entries (structural types).
 
 import type { W } from "../_utils";
 
@@ -15,7 +15,6 @@ export interface MegaEvoLevelSettings<TemplateID extends string = string, TData 
 				sameTypeAttackBoost: 1.3;
 			};
 			progression: {
-				pointsLimitPerPeriod: 1;
 				pointsPerMegaEvoAction: 1;
 			};
 		};
@@ -49,7 +48,9 @@ export interface MegaEvoLevelSettingsData {
 		| "DIANCIE"
 		| "DRAGONITE"
 		| "FALINKS"
+		| "FROSLASS"
 		| "GARCHOMP"
+		| "GLALIE"
 		| "GRENINJA"
 		| "GROUDON"
 		| "GYARADOS"
@@ -74,6 +75,7 @@ export interface MegaEvoLevelSettingsData {
 		| "TYRANITAR"
 		| "VICTREEBEL";
 	progression: {
+		pointsLimitPerPeriod: number;
 		pointsRequired?: number;
 	};
 }

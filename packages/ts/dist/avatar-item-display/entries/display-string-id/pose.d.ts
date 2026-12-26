@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "avatarItemDisplay", split "display-string-id/pose", 102 entries.
+// Generated from Pokémon GO masterfile — group "avatarItemDisplay", split "display-string-id/pose", 103 entries.
 
 import type { S } from "../../../_utils";
 import type { AvatarItemDisplay } from "../../types";
@@ -678,6 +678,15 @@ export type AvatarItemDisplayNPoseFashionweek2025 = S<
 		}
 	>
 >;
+export type AvatarItemDisplayNPoseFishing = S<
+	AvatarItemDisplay<
+		"N_DISPLAY_n_pose_fishing",
+		{
+			displayStringId: "avatar_pose_fishing";
+			iconAddress: "n_pose_fishing_icon";
+		}
+	>
+>;
 export type AvatarItemDisplayNPoseGofest2025 = S<
 	AvatarItemDisplay<
 		"N_DISPLAY_n_pose_gofest2025",
@@ -998,6 +1007,7 @@ export type AvatarItemDisplayDisplayStringIdPoseMasterfileEntry =
 	| AvatarItemDisplayNPoseConcierge
 	| AvatarItemDisplayNPoseEmpty
 	| AvatarItemDisplayNPoseFashionweek2025
+	| AvatarItemDisplayNPoseFishing
 	| AvatarItemDisplayNPoseGofest2025
 	| AvatarItemDisplayNPoseGofest2026
 	| AvatarItemDisplayNPoseGrowingup
