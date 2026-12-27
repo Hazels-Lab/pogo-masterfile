@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "megaEvoLevelSettings", split "1", 35 entries.
+// Generated from Pokémon GO masterfile — group "megaEvoLevelSettings", split "1", 36 entries.
 
 import type { S } from "../../_utils";
 import type { MegaEvoLevelSettings } from "../types";
@@ -16,6 +16,7 @@ export type MegaEvoLevelSettings1 = S<
 			};
 			level: 1;
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -35,6 +36,7 @@ export type MegaEvoLevelSettings1V0015PokemonBeedrill = S<
 			level: 1;
 			pokemonId: "BEEDRILL";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -54,6 +56,7 @@ export type MegaEvoLevelSettings1V0018PokemonPidgeot = S<
 			level: 1;
 			pokemonId: "PIDGEOT";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -73,6 +76,7 @@ export type MegaEvoLevelSettings1V0026PokemonRaichu = S<
 			level: 1;
 			pokemonId: "RAICHU";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -92,6 +96,7 @@ export type MegaEvoLevelSettings1V0036PokemonClefable = S<
 			level: 1;
 			pokemonId: "CLEFABLE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -111,6 +116,7 @@ export type MegaEvoLevelSettings1V0071PokemonVictreebel = S<
 			level: 1;
 			pokemonId: "VICTREEBEL";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -130,6 +136,7 @@ export type MegaEvoLevelSettings1V0080PokemonSlowbro = S<
 			level: 1;
 			pokemonId: "SLOWBRO";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -149,6 +156,7 @@ export type MegaEvoLevelSettings1V0121PokemonStarmie = S<
 			level: 1;
 			pokemonId: "STARMIE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -168,6 +176,7 @@ export type MegaEvoLevelSettings1V0130PokemonGyarados = S<
 			level: 1;
 			pokemonId: "GYARADOS";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -187,6 +196,7 @@ export type MegaEvoLevelSettings1V0149PokemonDragonite = S<
 			level: 1;
 			pokemonId: "DRAGONITE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -206,6 +216,7 @@ export type MegaEvoLevelSettings1V0150PokemonMewtwo = S<
 			level: 1;
 			pokemonId: "MEWTWO";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -225,6 +236,7 @@ export type MegaEvoLevelSettings1V0227PokemonSkarmory = S<
 			level: 1;
 			pokemonId: "SKARMORY";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -244,6 +256,7 @@ export type MegaEvoLevelSettings1V0229PokemonHoundoom = S<
 			level: 1;
 			pokemonId: "HOUNDOOM";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -263,6 +276,7 @@ export type MegaEvoLevelSettings1V0248PokemonTyranitar = S<
 			level: 1;
 			pokemonId: "TYRANITAR";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -282,6 +296,7 @@ export type MegaEvoLevelSettings1V0302PokemonSableye = S<
 			level: 1;
 			pokemonId: "SABLEYE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -301,6 +316,7 @@ export type MegaEvoLevelSettings1V0308PokemonMedicham = S<
 			level: 1;
 			pokemonId: "MEDICHAM";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -320,6 +336,7 @@ export type MegaEvoLevelSettings1V0310PokemonManectric = S<
 			level: 1;
 			pokemonId: "MANECTRIC";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -339,6 +356,7 @@ export type MegaEvoLevelSettings1V0334PokemonAltaria = S<
 			level: 1;
 			pokemonId: "ALTARIA";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -358,6 +376,7 @@ export type MegaEvoLevelSettings1V0354PokemonBanette = S<
 			level: 1;
 			pokemonId: "BANETTE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -377,6 +396,7 @@ export type MegaEvoLevelSettings1V0373PokemonSalamence = S<
 			level: 1;
 			pokemonId: "SALAMENCE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -396,6 +416,7 @@ export type MegaEvoLevelSettings1V0376PokemonMetagross = S<
 			level: 1;
 			pokemonId: "METAGROSS";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -415,6 +436,7 @@ export type MegaEvoLevelSettings1V0380PokemonLatias = S<
 			level: 1;
 			pokemonId: "LATIAS";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -434,6 +456,7 @@ export type MegaEvoLevelSettings1V0381PokemonLatios = S<
 			level: 1;
 			pokemonId: "LATIOS";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -453,6 +476,7 @@ export type MegaEvoLevelSettings1V0382PokemonKyogre = S<
 			level: 1;
 			pokemonId: "KYOGRE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -472,6 +496,7 @@ export type MegaEvoLevelSettings1V0383PokemonGroudon = S<
 			level: 1;
 			pokemonId: "GROUDON";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -491,6 +516,7 @@ export type MegaEvoLevelSettings1V0384PokemonRayquaza = S<
 			level: 1;
 			pokemonId: "RAYQUAZA";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -510,6 +536,7 @@ export type MegaEvoLevelSettings1V0398PokemonStaraptor = S<
 			level: 1;
 			pokemonId: "STARAPTOR";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -529,6 +556,27 @@ export type MegaEvoLevelSettings1V0445PokemonGarchomp = S<
 			level: 1;
 			pokemonId: "GARCHOMP";
 			progression: {
+				pointsLimitPerPeriod: 1;
+				pointsRequired: 1;
+			};
+		}
+	>
+>;
+export type MegaEvoLevelSettings1V0478PokemonFroslass = S<
+	MegaEvoLevelSettings<
+		"MEGA_EVOLUTION_LEVEL_1_V0478_POKEMON_FROSLASS",
+		{
+			cooldown: {
+				bypassCostInitial: 60;
+				durationMs: "604800000";
+			};
+			effects: {
+				sameTypeExtraCatchCandy: 1;
+			};
+			level: 1;
+			pokemonId: "FROSLASS";
+			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -548,6 +596,7 @@ export type MegaEvoLevelSettings1V0609PokemonChandelure = S<
 			level: 1;
 			pokemonId: "CHANDELURE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -567,6 +616,7 @@ export type MegaEvoLevelSettings1V0652PokemonChesnaught = S<
 			level: 1;
 			pokemonId: "CHESNAUGHT";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -586,6 +636,7 @@ export type MegaEvoLevelSettings1V0655PokemonDelphox = S<
 			level: 1;
 			pokemonId: "DELPHOX";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -605,6 +656,7 @@ export type MegaEvoLevelSettings1V0658PokemonGreninja = S<
 			level: 1;
 			pokemonId: "GRENINJA";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -624,6 +676,7 @@ export type MegaEvoLevelSettings1V0687PokemonMalamar = S<
 			level: 1;
 			pokemonId: "MALAMAR";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -643,6 +696,7 @@ export type MegaEvoLevelSettings1V0719PokemonDiancie = S<
 			level: 1;
 			pokemonId: "DIANCIE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -662,6 +716,7 @@ export type MegaEvoLevelSettings1V0870PokemonFalinks = S<
 			level: 1;
 			pokemonId: "FALINKS";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 1;
 			};
 		}
@@ -697,6 +752,7 @@ export type MegaEvoLevelSettings1MasterfileEntry =
 	| MegaEvoLevelSettings1V0384PokemonRayquaza
 	| MegaEvoLevelSettings1V0398PokemonStaraptor
 	| MegaEvoLevelSettings1V0445PokemonGarchomp
+	| MegaEvoLevelSettings1V0478PokemonFroslass
 	| MegaEvoLevelSettings1V0609PokemonChandelure
 	| MegaEvoLevelSettings1V0652PokemonChesnaught
 	| MegaEvoLevelSettings1V0655PokemonDelphox

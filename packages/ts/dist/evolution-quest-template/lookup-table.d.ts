@@ -25,6 +25,7 @@ import type {
 	EvolutionQuestTemplatePawmotCdEvolutionQuest,
 	EvolutionQuestTemplatePawmotEvolutionQuest,
 	EvolutionQuestTemplateRunerigusEvolutionQuest,
+	EvolutionQuestTemplateSilvallyEvolutionQuest,
 	EvolutionQuestTemplateSirfetchdEvolutionQuest,
 	EvolutionQuestTemplateSlowbroGEvolutionQuest,
 	EvolutionQuestTemplateSlowkingGEvolutionQuest,
@@ -66,6 +67,7 @@ export interface EvolutionQuestTemplateLookup {
 	PAWMOT_CD_EVOLUTION_QUEST: EvolutionQuestTemplatePawmotCdEvolutionQuest;
 	PAWMOT_EVOLUTION_QUEST: EvolutionQuestTemplatePawmotEvolutionQuest;
 	RUNERIGUS_EVOLUTION_QUEST: EvolutionQuestTemplateRunerigusEvolutionQuest;
+	SILVALLY_EVOLUTION_QUEST: EvolutionQuestTemplateSilvallyEvolutionQuest;
 	SIRFETCHD_EVOLUTION_QUEST: EvolutionQuestTemplateSirfetchdEvolutionQuest;
 	SLOWBRO_G_EVOLUTION_QUEST: EvolutionQuestTemplateSlowbroGEvolutionQuest;
 	SLOWKING_G_EVOLUTION_QUEST: EvolutionQuestTemplateSlowkingGEvolutionQuest;

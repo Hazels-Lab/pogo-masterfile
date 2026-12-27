@@ -2,6 +2,8 @@
 
 package non_combat_move_settings
 
+import "encoding/json"
+
 type NonCombatMoveSettingsAttributes struct {
 	CombatTypes [1]string `json:"combatTypes"`
 }
@@ -79,12 +81,12 @@ type NonCombatMoveSettingsInnLobbyActivationSettings struct {
 
 type NonCombatMoveSettings struct {
 	BonusEffect                NonCombatMoveSettingsBonusEffect                 `json:"bonusEffect"`
-	BonusType                  string                                           `json:"bonusType"`
+	BonusType                  json.RawMessage                                  `json:"bonusType"`
 	Cost                       NonCombatMoveSettingsCost                        `json:"cost"`
 	DurationMs                 string                                           `json:"durationMs"`
 	EnableMultiUse             bool                                             `json:"enableMultiUse"`
 	EnableNonCombatMove        bool                                             `json:"enableNonCombatMove"`
-	ExtraDurationMs            string                                           `json:"extraDurationMs"`
+	ExtraDurationMs            *string                                          `json:"extraDurationMs,omitempty"`
 	InnLobbyActivationSettings *NonCombatMoveSettingsInnLobbyActivationSettings `json:"innLobbyActivationSettings,omitempty"`
 	UniqueId                   string                                           `json:"uniqueId"`
 }

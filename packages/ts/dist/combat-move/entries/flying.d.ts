@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "flying", 22 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "flying", 23 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -264,7 +264,7 @@ export type CombatMoveV0395MoveBleakwindStorm = S<
 				targetAttackStatStageChange: -1;
 			};
 			energyDelta: -45;
-			power: 60;
+			power: 70;
 			type: "POKEMON_TYPE_FLYING";
 			uniqueId: "BLEAKWIND_STORM";
 			vfxName: "bleakwind_storm";
@@ -284,6 +284,18 @@ export type CombatMoveV0490MoveBeakBlast = S<
 			type: "POKEMON_TYPE_FLYING";
 			uniqueId: "BEAK_BLAST";
 			vfxName: "beak_blast";
+		}
+	>
+>;
+export type CombatMoveV0599MoveMultiAttackFlying = S<
+	CombatMove<
+		"COMBAT_V0599_MOVE_MULTI_ATTACK_FLYING",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_FLYING";
+			uniqueId: "MULTI_ATTACK_FLYING";
+			vfxName: "techno_blast_normal";
 		}
 	>
 >;
@@ -337,5 +349,6 @@ export type CombatMoveFlyingMasterfileEntry =
 	| CombatMoveV0389MoveOblivionWing
 	| CombatMoveV0395MoveBleakwindStorm
 	| CombatMoveV0490MoveBeakBlast
+	| CombatMoveV0599MoveMultiAttackFlying
 	| CombatMoveVmMoveTempEvolutionMegaV0227PokemonSkarmory
 	| CombatMoveVmMoveTempEvolutionMegaV0398PokemonStaraptor;

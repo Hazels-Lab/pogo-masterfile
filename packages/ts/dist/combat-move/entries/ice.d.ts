@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "ice", 17 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "ice", 20 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -191,7 +191,7 @@ export type CombatMoveV0391MoveTripleAxel = S<
 				attackerAttackStatStageChange: 1;
 				buffActivationChance: 1;
 			};
-			energyDelta: -45;
+			energyDelta: -40;
 			power: 60;
 			type: "POKEMON_TYPE_ICE";
 			uniqueId: "TRIPLE_AXEL";
@@ -231,6 +231,42 @@ export type CombatMoveV0467MoveIceBurn = S<
 		}
 	>
 >;
+export type CombatMoveV0611MoveMultiAttackIce = S<
+	CombatMove<
+		"COMBAT_V0611_MOVE_MULTI_ATTACK_ICE",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_ICE";
+			uniqueId: "MULTI_ATTACK_ICE";
+			vfxName: "techno_blast_chill";
+		}
+	>
+>;
+export type CombatMoveVmMoveTempEvolutionMegaV0362PokemonGlalie = S<
+	CombatMove<
+		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE",
+		{
+			energyDelta: -50;
+			power: 80;
+			type: "POKEMON_TYPE_ICE";
+			uniqueId: "TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE";
+			vfxName: "ice_beam";
+		}
+	>
+>;
+export type CombatMoveVmMoveTempEvolutionMegaV0478PokemonFroslass = S<
+	CombatMove<
+		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS",
+		{
+			energyDelta: -35;
+			power: 50;
+			type: "POKEMON_TYPE_ICE";
+			uniqueId: "TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS";
+			vfxName: "weather_ball_ice";
+		}
+	>
+>;
 
 export type CombatMoveIceMasterfileEntry =
 	| CombatMoveV0033MoveIcePunch
@@ -249,4 +285,7 @@ export type CombatMoveIceMasterfileEntry =
 	| CombatMoveV0378MoveGlaciate
 	| CombatMoveV0391MoveTripleAxel
 	| CombatMoveV0466MoveFreezeShock
-	| CombatMoveV0467MoveIceBurn;
+	| CombatMoveV0467MoveIceBurn
+	| CombatMoveV0611MoveMultiAttackIce
+	| CombatMoveVmMoveTempEvolutionMegaV0362PokemonGlalie
+	| CombatMoveVmMoveTempEvolutionMegaV0478PokemonFroslass;

@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "pokemonExtendedSettings", split "temp-evo-overrides", 43 entries.
+// Generated from Pokémon GO masterfile — group "pokemonExtendedSettings", split "temp-evo-overrides", 44 entries.
 
 import type { S } from "../../_utils";
 import type { PokemonExtendedSettings } from "../types";
@@ -1087,6 +1087,35 @@ export type PokemonExtendedSettingsV0460PokemonAbomasnow = S<
 		}
 	>
 >;
+export type PokemonExtendedSettingsV0478PokemonFroslass = S<
+	PokemonExtendedSettings<
+		"EXTENDED_V0478_POKEMON_FROSLASS",
+		{
+			sizeSettings: {
+				mLowerBound: 0.975;
+				mUpperBound: 1.625;
+				xlUpperBound: 1.95;
+				xsLowerBound: 0.65;
+				xxlUpperBound: 2.015;
+				xxsLowerBound: 0.637;
+			};
+			tempEvoOverrides: [
+				{
+					sizeSettings: {
+						mLowerBound: 1.95;
+						mUpperBound: 3.25;
+						xlUpperBound: 3.9;
+						xsLowerBound: 1.3;
+						xxlUpperBound: 4.03;
+						xxsLowerBound: 1.274;
+					};
+					tempEvoId: "TEMP_EVOLUTION_MEGA";
+				},
+			];
+			uniqueId: "FROSLASS";
+		}
+	>
+>;
 export type PokemonExtendedSettingsV0531PokemonAudino = S<
 	PokemonExtendedSettings<
 		"EXTENDED_V0531_POKEMON_AUDINO",
@@ -1300,6 +1329,7 @@ export type PokemonExtendedSettingsTempEvoOverridesMasterfileEntry =
 	| PokemonExtendedSettingsV0445PokemonGarchomp
 	| PokemonExtendedSettingsV0448PokemonLucario
 	| PokemonExtendedSettingsV0460PokemonAbomasnow
+	| PokemonExtendedSettingsV0478PokemonFroslass
 	| PokemonExtendedSettingsV0531PokemonAudino
 	| PokemonExtendedSettingsV0609PokemonChandelure
 	| PokemonExtendedSettingsV0652PokemonChesnaught

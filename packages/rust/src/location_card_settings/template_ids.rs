@@ -163,6 +163,8 @@ pub enum LocationCardSettingsTemplateId {
     Lc2026GowaMexicocity,
     #[serde(rename = "LC_2026_GOWA_SENDAI")]
     Lc2026GowaSendai,
+    #[serde(rename = "LC_2026_JP_BLUE")]
+    Lc2026JpBlue,
     #[serde(rename = "LC_2026_JP_GREEN")]
     Lc2026JpGreen,
     #[serde(rename = "LC_2026_JP_RED")]
