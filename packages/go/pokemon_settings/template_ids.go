@@ -112,6 +112,10 @@ const (
 	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2026B02               PokemonSettingsTemplateID = "V0025_POKEMON_PIKACHU_GOTOUR_2026_B_02"
 	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2026C                 PokemonSettingsTemplateID = "V0025_POKEMON_PIKACHU_GOTOUR_2026_C"
 	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2026C02               PokemonSettingsTemplateID = "V0025_POKEMON_PIKACHU_GOTOUR_2026_C_02"
+	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2027A                 PokemonSettingsTemplateID = "V0025_POKEMON_PIKACHU_GOTOUR_2027_A"
+	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2027A02               PokemonSettingsTemplateID = "V0025_POKEMON_PIKACHU_GOTOUR_2027_A_02"
+	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2027B                 PokemonSettingsTemplateID = "V0025_POKEMON_PIKACHU_GOTOUR_2027_B"
+	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2027B02               PokemonSettingsTemplateID = "V0025_POKEMON_PIKACHU_GOTOUR_2027_B_02"
 	PokemonSettingsTemplateIDV0025PokemonPikachuHalloween2026               PokemonSettingsTemplateID = "V0025_POKEMON_PIKACHU_HALLOWEEN_2026"
 	PokemonSettingsTemplateIDV0025PokemonPikachuHorizons                    PokemonSettingsTemplateID = "V0025_POKEMON_PIKACHU_HORIZONS"
 	PokemonSettingsTemplateIDV0025PokemonPikachuJeju                        PokemonSettingsTemplateID = "V0025_POKEMON_PIKACHU_JEJU"
@@ -350,6 +354,7 @@ const (
 	PokemonSettingsTemplateIDV0113PokemonChanseyNormal                      PokemonSettingsTemplateID = "V0113_POKEMON_CHANSEY_NORMAL"
 	PokemonSettingsTemplateIDV0114PokemonTangela                            PokemonSettingsTemplateID = "V0114_POKEMON_TANGELA"
 	PokemonSettingsTemplateIDV0114PokemonTangelaNormal                      PokemonSettingsTemplateID = "V0114_POKEMON_TANGELA_NORMAL"
+	PokemonSettingsTemplateIDV0114PokemonTangelaWinter202601                PokemonSettingsTemplateID = "V0114_POKEMON_TANGELA_WINTER_2026_01"
 	PokemonSettingsTemplateIDV0115PokemonKangaskhan                         PokemonSettingsTemplateID = "V0115_POKEMON_KANGASKHAN"
 	PokemonSettingsTemplateIDV0115PokemonKangaskhanNormal                   PokemonSettingsTemplateID = "V0115_POKEMON_KANGASKHAN_NORMAL"
 	PokemonSettingsTemplateIDV0116PokemonHorsea                             PokemonSettingsTemplateID = "V0116_POKEMON_HORSEA"
@@ -529,6 +534,7 @@ const (
 	PokemonSettingsTemplateIDV0194PokemonWooper                             PokemonSettingsTemplateID = "V0194_POKEMON_WOOPER"
 	PokemonSettingsTemplateIDV0194PokemonWooperNormal                       PokemonSettingsTemplateID = "V0194_POKEMON_WOOPER_NORMAL"
 	PokemonSettingsTemplateIDV0194PokemonWooperPaldea                       PokemonSettingsTemplateID = "V0194_POKEMON_WOOPER_PALDEA"
+	PokemonSettingsTemplateIDV0194PokemonWooperPaldeaWinter202601           PokemonSettingsTemplateID = "V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01"
 	PokemonSettingsTemplateIDV0195PokemonQuagsire                           PokemonSettingsTemplateID = "V0195_POKEMON_QUAGSIRE"
 	PokemonSettingsTemplateIDV0195PokemonQuagsireNormal                     PokemonSettingsTemplateID = "V0195_POKEMON_QUAGSIRE_NORMAL"
 	PokemonSettingsTemplateIDV0196PokemonEspeon                             PokemonSettingsTemplateID = "V0196_POKEMON_ESPEON"
@@ -1149,6 +1155,7 @@ const (
 	PokemonSettingsTemplateIDV0464PokemonRhyperiorNormal                    PokemonSettingsTemplateID = "V0464_POKEMON_RHYPERIOR_NORMAL"
 	PokemonSettingsTemplateIDV0465PokemonTangrowth                          PokemonSettingsTemplateID = "V0465_POKEMON_TANGROWTH"
 	PokemonSettingsTemplateIDV0465PokemonTangrowthNormal                    PokemonSettingsTemplateID = "V0465_POKEMON_TANGROWTH_NORMAL"
+	PokemonSettingsTemplateIDV0465PokemonTangrowthWinter202601              PokemonSettingsTemplateID = "V0465_POKEMON_TANGROWTH_WINTER_2026_01"
 	PokemonSettingsTemplateIDV0466PokemonElectivire                         PokemonSettingsTemplateID = "V0466_POKEMON_ELECTIVIRE"
 	PokemonSettingsTemplateIDV0466PokemonElectivireNormal                   PokemonSettingsTemplateID = "V0466_POKEMON_ELECTIVIRE_NORMAL"
 	PokemonSettingsTemplateIDV0467PokemonMagmortar                          PokemonSettingsTemplateID = "V0467_POKEMON_MAGMORTAR"
@@ -2407,6 +2414,7 @@ const (
 	PokemonSettingsTemplateIDV0979PokemonAnnihilapeNormal                   PokemonSettingsTemplateID = "V0979_POKEMON_ANNIHILAPE_NORMAL"
 	PokemonSettingsTemplateIDV0980PokemonClodsire                           PokemonSettingsTemplateID = "V0980_POKEMON_CLODSIRE"
 	PokemonSettingsTemplateIDV0980PokemonClodsireNormal                     PokemonSettingsTemplateID = "V0980_POKEMON_CLODSIRE_NORMAL"
+	PokemonSettingsTemplateIDV0980PokemonClodsireWinter202601               PokemonSettingsTemplateID = "V0980_POKEMON_CLODSIRE_WINTER_2026_01"
 	PokemonSettingsTemplateIDV0981PokemonFarigiraf                          PokemonSettingsTemplateID = "V0981_POKEMON_FARIGIRAF"
 	PokemonSettingsTemplateIDV0981PokemonFarigirafNormal                    PokemonSettingsTemplateID = "V0981_POKEMON_FARIGIRAF_NORMAL"
 	PokemonSettingsTemplateIDV0982PokemonDudunsparce                        PokemonSettingsTemplateID = "V0982_POKEMON_DUDUNSPARCE"
@@ -2611,6 +2619,10 @@ var PokemonSettingsTemplateIDValues = [...]PokemonSettingsTemplateID{
 	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2026B02,
 	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2026C,
 	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2026C02,
+	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2027A,
+	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2027A02,
+	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2027B,
+	PokemonSettingsTemplateIDV0025PokemonPikachuGotour2027B02,
 	PokemonSettingsTemplateIDV0025PokemonPikachuHalloween2026,
 	PokemonSettingsTemplateIDV0025PokemonPikachuHorizons,
 	PokemonSettingsTemplateIDV0025PokemonPikachuJeju,
@@ -2849,6 +2861,7 @@ var PokemonSettingsTemplateIDValues = [...]PokemonSettingsTemplateID{
 	PokemonSettingsTemplateIDV0113PokemonChanseyNormal,
 	PokemonSettingsTemplateIDV0114PokemonTangela,
 	PokemonSettingsTemplateIDV0114PokemonTangelaNormal,
+	PokemonSettingsTemplateIDV0114PokemonTangelaWinter202601,
 	PokemonSettingsTemplateIDV0115PokemonKangaskhan,
 	PokemonSettingsTemplateIDV0115PokemonKangaskhanNormal,
 	PokemonSettingsTemplateIDV0116PokemonHorsea,
@@ -3028,6 +3041,7 @@ var PokemonSettingsTemplateIDValues = [...]PokemonSettingsTemplateID{
 	PokemonSettingsTemplateIDV0194PokemonWooper,
 	PokemonSettingsTemplateIDV0194PokemonWooperNormal,
 	PokemonSettingsTemplateIDV0194PokemonWooperPaldea,
+	PokemonSettingsTemplateIDV0194PokemonWooperPaldeaWinter202601,
 	PokemonSettingsTemplateIDV0195PokemonQuagsire,
 	PokemonSettingsTemplateIDV0195PokemonQuagsireNormal,
 	PokemonSettingsTemplateIDV0196PokemonEspeon,
@@ -3648,6 +3662,7 @@ var PokemonSettingsTemplateIDValues = [...]PokemonSettingsTemplateID{
 	PokemonSettingsTemplateIDV0464PokemonRhyperiorNormal,
 	PokemonSettingsTemplateIDV0465PokemonTangrowth,
 	PokemonSettingsTemplateIDV0465PokemonTangrowthNormal,
+	PokemonSettingsTemplateIDV0465PokemonTangrowthWinter202601,
 	PokemonSettingsTemplateIDV0466PokemonElectivire,
 	PokemonSettingsTemplateIDV0466PokemonElectivireNormal,
 	PokemonSettingsTemplateIDV0467PokemonMagmortar,
@@ -4906,6 +4921,7 @@ var PokemonSettingsTemplateIDValues = [...]PokemonSettingsTemplateID{
 	PokemonSettingsTemplateIDV0979PokemonAnnihilapeNormal,
 	PokemonSettingsTemplateIDV0980PokemonClodsire,
 	PokemonSettingsTemplateIDV0980PokemonClodsireNormal,
+	PokemonSettingsTemplateIDV0980PokemonClodsireWinter202601,
 	PokemonSettingsTemplateIDV0981PokemonFarigiraf,
 	PokemonSettingsTemplateIDV0981PokemonFarigirafNormal,
 	PokemonSettingsTemplateIDV0982PokemonDudunsparce,

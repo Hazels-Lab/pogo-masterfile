@@ -90,7 +90,6 @@ pub struct UnlockCondition {
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub struct CombatLeague {
-    pub allow_temp_evo_cp_downscaling: Option<bool>,
     pub allow_temp_evos: Option<bool>,
     pub badge_type: String,
     pub banned_pokemon: Option<Vec<String>>,

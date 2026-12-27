@@ -1759,6 +1759,7 @@ export type ClientQuestTemplateWeeklyChallengePartyQuestWeek1 = S<
 								form: "TANDEMAUS_NORMAL";
 							};
 							pokemonId: "TANDEMAUS";
+							shinyProbability: 0.015625;
 						};
 						type: "POKEMON_ENCOUNTER";
 					},
@@ -1808,6 +1809,7 @@ export type ClientQuestTemplateWeeklyChallengePartyQuestWeek2 = S<
 								form: "TANDEMAUS_NORMAL";
 							};
 							pokemonId: "TANDEMAUS";
+							shinyProbability: 0.015625;
 						};
 						type: "POKEMON_ENCOUNTER";
 					},
@@ -1857,6 +1859,7 @@ export type ClientQuestTemplateWeeklyChallengePartyQuestWeek3 = S<
 								form: "TANDEMAUS_NORMAL";
 							};
 							pokemonId: "TANDEMAUS";
+							shinyProbability: 0.015625;
 						};
 						type: "POKEMON_ENCOUNTER";
 					},
@@ -1915,6 +1918,7 @@ export type ClientQuestTemplateWeeklyChallengePartyQuestWeek4 = S<
 								form: "TANDEMAUS_NORMAL";
 							};
 							pokemonId: "TANDEMAUS";
+							shinyProbability: 0.015625;
 						};
 						type: "POKEMON_ENCOUNTER";
 					},
@@ -1964,6 +1968,7 @@ export type ClientQuestTemplateWeeklyChallengeS25Dec2026Berries = S<
 								form: "TANDEMAUS_NORMAL";
 							};
 							pokemonId: "TANDEMAUS";
+							shinyProbability: 0.015625;
 						};
 						type: "POKEMON_ENCOUNTER";
 					},
@@ -2018,6 +2023,7 @@ export type ClientQuestTemplateWeeklyChallengeS25Dec2026Curveballs = S<
 								form: "TANDEMAUS_NORMAL";
 							};
 							pokemonId: "TANDEMAUS";
+							shinyProbability: 0.015625;
 						};
 						type: "POKEMON_ENCOUNTER";
 					},
@@ -2072,6 +2078,7 @@ export type ClientQuestTemplateWeeklyChallengeS25Dec2026Stickers = S<
 								form: "TANDEMAUS_NORMAL";
 							};
 							pokemonId: "TANDEMAUS";
+							shinyProbability: 0.015625;
 						};
 						type: "POKEMON_ENCOUNTER";
 					},

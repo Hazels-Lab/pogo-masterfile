@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "flying", 24 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "flying", 25 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -409,6 +409,23 @@ export type MoveSettingsV0490MoveBeakBlast = S<
 		}
 	>
 >;
+export type MoveSettingsV0599MoveMultiAttackFlying = S<
+	MoveSettings<
+		"V0599_MOVE_MULTI_ATTACK_FLYING",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: "MULTI_ATTACK_FLYING";
+			pokemonType: "POKEMON_TYPE_FLYING";
+			power: 125;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsVmMoveTempEvolutionMegaV0227PokemonSkarmory = S<
 	MoveSettings<
 		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0227_POKEMON_SKARMORY",
@@ -511,6 +528,7 @@ export type MoveSettingsFlyingMasterfileEntry =
 	| MoveSettingsV0389MoveOblivionWing
 	| MoveSettingsV0395MoveBleakwindStorm
 	| MoveSettingsV0490MoveBeakBlast
+	| MoveSettingsV0599MoveMultiAttackFlying
 	| MoveSettingsVmMoveTempEvolutionMegaV0227PokemonSkarmory
 	| MoveSettingsVmMoveTempEvolutionMegaV0398PokemonStaraptor
 	| MoveSettingsVnBm010

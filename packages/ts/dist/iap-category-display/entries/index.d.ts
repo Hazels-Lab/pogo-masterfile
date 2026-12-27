@@ -9,7 +9,7 @@ export type IapCategoryDisplayAvatar = S<
 		{
 			category: "IAP_CATEGORY_AVATAR";
 			description: "avatar_shop_description_new";
-			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fc72d29ae_pgo_gowa_avatar_512x288_nologo.jpg";
+			imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa4de2815_Winter_Holiday_2026-Holiday_Sweater_Cardigan-512x288.jpg";
 			sortOrder: 5;
 		}
 	>

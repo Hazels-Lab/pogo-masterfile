@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "avatarItemDisplay", split "display-string-id/hat", 227 entries.
+// Generated from Pokémon GO masterfile — group "avatarItemDisplay", split "display-string-id/hat", 229 entries.
 
 import type { S } from "../../../_utils";
 import type { AvatarItemDisplay } from "../../types";
@@ -171,6 +171,15 @@ export type AvatarItemDisplayNHatClay0 = S<
 		{
 			displayStringId: "n_hat_clay_0_display_name";
 			iconAddress: "n_hat_clay_0_icon";
+		}
+	>
+>;
+export type AvatarItemDisplayNHatClodsiresanta = S<
+	AvatarItemDisplay<
+		"N_DISPLAY_n_hat_clodsiresanta",
+		{
+			displayStringId: "avatar_hat_clodsiresanta";
+			iconAddress: "n_hat_clodsiresanta_icon";
 		}
 	>
 >;
@@ -1281,6 +1290,15 @@ export type AvatarItemDisplayNHatNflhelmetArizonacardinals = S<
 		}
 	>
 >;
+export type AvatarItemDisplayNHatNflhelmetIndianapoliscolts = S<
+	AvatarItemDisplay<
+		"N_DISPLAY_n_hat_nflhelmet-indianapoliscolts",
+		{
+			displayStringId: "avatar_hat_nflhelmet-indianapoliscolts";
+			iconAddress: "n_hat_nflhelmet-indianapoliscolts_icon";
+		}
+	>
+>;
 export type AvatarItemDisplayNHatNihilegoitems0 = S<
 	AvatarItemDisplay<
 		"N_DISPLAY_n_hat_nihilegoitems_0",
@@ -2067,6 +2085,7 @@ export type AvatarItemDisplayDisplayStringIdHatMasterfileEntry =
 	| AvatarItemDisplayNHatCasket0
 	| AvatarItemDisplayNHatCetoddlehat0
 	| AvatarItemDisplayNHatClay0
+	| AvatarItemDisplayNHatClodsiresanta
 	| AvatarItemDisplayNHatCofagrigusitems0
 	| AvatarItemDisplayNHatCommunityambassador0
 	| AvatarItemDisplayNHatCosmog0
@@ -2190,6 +2209,7 @@ export type AvatarItemDisplayDisplayStringIdHatMasterfileEntry =
 	| AvatarItemDisplayNHatNewyearhat20210
 	| AvatarItemDisplayNHatNewyearhat20230
 	| AvatarItemDisplayNHatNflhelmetArizonacardinals
+	| AvatarItemDisplayNHatNflhelmetIndianapoliscolts
 	| AvatarItemDisplayNHatNihilegoitems0
 	| AvatarItemDisplayNHatNoibat0
 	| AvatarItemDisplayNHatObstagoonitems0
