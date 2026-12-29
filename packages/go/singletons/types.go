@@ -1078,8 +1078,8 @@ type MainMenuChanges struct {
 }
 
 type MapDisplaySettings struct {
+	EventThemeName  string `json:"eventThemeName"`
 	ShowEnhancedSky bool   `json:"showEnhancedSky"`
-	SkyEffectName   string `json:"skyEffectName"`
 }
 
 type MapObjectCollisionAvoidanceSettings struct {
@@ -1163,10 +1163,7 @@ type NaturalArtDayNightFeatureSettings struct {
 	NightEndTime         string  `json:"nightEndTime"`
 }
 
-type NearbyPokemonSettings struct {
-	ObEnabled                    bool `json:"obEnabled"`
-	ObNearbyPokemonSettingsBool1 bool `json:"obNearbyPokemonSettingsBool1"`
-}
+type NearbyPokemonSettings struct{}
 
 type NeutralAvatarSettingsBustSlider struct {
 	MaxBounds float64 `json:"maxBounds"`
@@ -1598,11 +1595,7 @@ type PokemonTagSettings struct {
 	MinPlayerLevelForPokemonTagging uint64                            `json:"minPlayerLevelForPokemonTagging"`
 }
 
-type PopupControlSettings struct {
-	HideAwareOfYourSurroundingsPopup          bool `json:"hideAwareOfYourSurroundingsPopup"`
-	HideMedalEarnedPopupUnitAfterFirstPokemon bool `json:"hideMedalEarnedPopupUnitAfterFirstPokemon"`
-	HideWeatherWarningPopup                   bool `json:"hideWeatherWarningPopup"`
-}
+type PopupControlSettings struct{}
 
 type PostcardCollectionSettings struct {
 	Enabled bool `json:"enabled"`
@@ -2046,11 +2039,7 @@ type TimeBoxedSpawnEventsSettings struct {
 	TimeBoxedSpawnEvents [6]TimeBoxedSpawnEventsSettingsTimeBoxedSpawnEvents `json:"timeBoxedSpawnEvents"`
 }
 
-type TodayViewSettings struct {
-	FavoriteQuestEnabled            bool `json:"favoriteQuestEnabled"`
-	NotificationServerAuthoritative bool `json:"notificationServerAuthoritative"`
-	PinClaimableQuestEnabled        bool `json:"pinClaimableQuestEnabled"`
-}
+type TodayViewSettings struct{}
 
 type TutorialSettingsItem struct {
 	Count  uint64 `json:"count"`
@@ -2118,11 +2107,13 @@ type VerboseLogRaidSettings struct {
 }
 
 type VistaGeneralSettings struct {
-	IsFeatureEnabled        bool `json:"isFeatureEnabled"`
-	IsVistaBattleEnabled    bool `json:"isVistaBattleEnabled"`
-	IsVistaEncounterEnabled bool `json:"isVistaEncounterEnabled"`
-	IsVistaMapEnabled       bool `json:"isVistaMapEnabled"`
-	IsVistaSpawnsEnabled    bool `json:"isVistaSpawnsEnabled"`
+	EnvironmentSeason       string `json:"environmentSeason"`
+	IsFeatureEnabled        bool   `json:"isFeatureEnabled"`
+	IsVistaBattleEnabled    bool   `json:"isVistaBattleEnabled"`
+	IsVistaEncounterEnabled bool   `json:"isVistaEncounterEnabled"`
+	IsVistaMapEnabled       bool   `json:"isVistaMapEnabled"`
+	IsVistaSpawnsEnabled    bool   `json:"isVistaSpawnsEnabled"`
+	ThemeOverride           string `json:"themeOverride"`
 }
 
 type VnextBattleConfigMaxBattleConfig struct {
@@ -2182,6 +2173,12 @@ type VsSeekerScheduleSettingsVsSeekerSchedulesV2 struct {
 	EndTimeMs                string    `json:"endTimeMs"`
 	StartTimeMs              string    `json:"startTimeMs"`
 	VsSeekerLeagueTempalteId [2]string `json:"vsSeekerLeagueTempalteId"`
+}
+
+type VsSeekerScheduleSettingsVsSeekerSchedulesV3 struct {
+	EndTimeMs                string    `json:"endTimeMs"`
+	StartTimeMs              string    `json:"startTimeMs"`
+	VsSeekerLeagueTempalteId [4]string `json:"vsSeekerLeagueTempalteId"`
 }
 
 type VsSeekerScheduleSettingsSeasonSchedules struct {
@@ -3542,6 +3539,17 @@ func (QuestDialogueInboxSettingsEntry) MasterfileEntry() {}
 type QuestDialogueInboxSettingsEntryData struct {
 	TemplateID                 string                     `json:"templateId"`
 	QuestDialogueInboxSettings QuestDialogueInboxSettings `json:"questDialogueInboxSettings"`
+}
+
+type QuestSharedSettingsEntry struct {
+	TemplateID string                       `json:"templateId"`
+	Data       QuestSharedSettingsEntryData `json:"data"`
+}
+
+func (QuestSharedSettingsEntry) MasterfileEntry() {}
+
+type QuestSharedSettingsEntryData struct {
+	TemplateID string `json:"templateId"`
 }
 
 type RaidEntryCostSettingsEntry struct {

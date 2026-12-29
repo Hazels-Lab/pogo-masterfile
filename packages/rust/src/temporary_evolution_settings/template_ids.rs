@@ -115,6 +115,8 @@ pub enum TemporaryEvolutionSettingsTemplateId {
     TemporaryEvolutionV0460PokemonAbomasnow,
     #[serde(rename = "TEMPORARY_EVOLUTION_V0475_POKEMON_GALLADE")]
     TemporaryEvolutionV0475PokemonGallade,
+    #[serde(rename = "TEMPORARY_EVOLUTION_V0478_POKEMON_FROSLASS")]
+    TemporaryEvolutionV0478PokemonFroslass,
     #[serde(rename = "TEMPORARY_EVOLUTION_V0531_POKEMON_AUDINO")]
     TemporaryEvolutionV0531PokemonAudino,
     #[serde(rename = "TEMPORARY_EVOLUTION_V0609_POKEMON_CHANDELURE")]

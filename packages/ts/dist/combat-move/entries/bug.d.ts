@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "bug", 12 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "bug", 13 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -159,6 +159,18 @@ export type CombatMoveV0311MoveFellStinger = S<
 		}
 	>
 >;
+export type CombatMoveV0603MoveMultiAttackBug = S<
+	CombatMove<
+		"COMBAT_V0603_MOVE_MULTI_ATTACK_BUG",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_BUG";
+			uniqueId: "MULTI_ATTACK_BUG";
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type CombatMoveVmMoveTempEvolutionMegaV0015PokemonBeedrill = S<
 	CombatMove<
 		"COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL",
@@ -188,4 +200,5 @@ export type CombatMoveBugMasterfileEntry =
 	| CombatMoveV0262MoveSilverWind
 	| CombatMoveV0306MoveLunge
 	| CombatMoveV0311MoveFellStinger
+	| CombatMoveV0603MoveMultiAttackBug
 	| CombatMoveVmMoveTempEvolutionMegaV0015PokemonBeedrill;

@@ -60,7 +60,6 @@ import type {
 	CombatLeagueVsSeekerGreatChampionshipNaic,
 	CombatLeagueVsSeekerGreatChampionshipSeries,
 	CombatLeagueVsSeekerGreatChampionshipSeriesEuic,
-	CombatLeagueVsSeekerGreatChampionshipsLegacy,
 	CombatLeagueVsSeekerGreatElectric,
 	CombatLeagueVsSeekerGreatElement,
 	CombatLeagueVsSeekerGreatFantasy,
@@ -81,7 +80,6 @@ import type {
 	CombatLeagueVsSeekerGreatLittleRemix,
 	CombatLeagueVsSeekerGreatLove,
 	CombatLeagueVsSeekerGreatMegas,
-	CombatLeagueVsSeekerGreatPvpNextPreview,
 	CombatLeagueVsSeekerGreatRemix,
 	CombatLeagueVsSeekerGreatRetro,
 	CombatLeagueVsSeekerGreatScroll,
@@ -178,7 +176,6 @@ export interface CombatLeagueLookup {
 	COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIP_NAIC: CombatLeagueVsSeekerGreatChampionshipNaic;
 	COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIP_SERIES: CombatLeagueVsSeekerGreatChampionshipSeries;
 	COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIP_SERIES_EUIC: CombatLeagueVsSeekerGreatChampionshipSeriesEuic;
-	COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIPS_LEGACY: CombatLeagueVsSeekerGreatChampionshipsLegacy;
 	COMBAT_LEAGUE_VS_SEEKER_GREAT_ELECTRIC: CombatLeagueVsSeekerGreatElectric;
 	COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT: CombatLeagueVsSeekerGreatElement;
 	COMBAT_LEAGUE_VS_SEEKER_GREAT_FANTASY: CombatLeagueVsSeekerGreatFantasy;
@@ -199,7 +196,6 @@ export interface CombatLeagueLookup {
 	COMBAT_LEAGUE_VS_SEEKER_GREAT_LITTLE_REMIX: CombatLeagueVsSeekerGreatLittleRemix;
 	COMBAT_LEAGUE_VS_SEEKER_GREAT_LOVE: CombatLeagueVsSeekerGreatLove;
 	COMBAT_LEAGUE_VS_SEEKER_GREAT_MEGAS: CombatLeagueVsSeekerGreatMegas;
-	COMBAT_LEAGUE_VS_SEEKER_GREAT_PVP_NEXT_PREVIEW: CombatLeagueVsSeekerGreatPvpNextPreview;
 	COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX: CombatLeagueVsSeekerGreatRemix;
 	COMBAT_LEAGUE_VS_SEEKER_GREAT_RETRO: CombatLeagueVsSeekerGreatRetro;
 	COMBAT_LEAGUE_VS_SEEKER_GREAT_SCROLL: CombatLeagueVsSeekerGreatScroll;

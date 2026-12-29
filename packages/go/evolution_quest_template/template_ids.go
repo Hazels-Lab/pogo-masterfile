@@ -29,6 +29,7 @@ const (
 	EvolutionQuestTemplateTemplateIDPawmotCdEvolutionQuest           EvolutionQuestTemplateTemplateID = "PAWMOT_CD_EVOLUTION_QUEST"
 	EvolutionQuestTemplateTemplateIDPawmotEvolutionQuest             EvolutionQuestTemplateTemplateID = "PAWMOT_EVOLUTION_QUEST"
 	EvolutionQuestTemplateTemplateIDRunerigusEvolutionQuest          EvolutionQuestTemplateTemplateID = "RUNERIGUS_EVOLUTION_QUEST"
+	EvolutionQuestTemplateTemplateIDSilvallyEvolutionQuest           EvolutionQuestTemplateTemplateID = "SILVALLY_EVOLUTION_QUEST"
 	EvolutionQuestTemplateTemplateIDSirfetchdEvolutionQuest          EvolutionQuestTemplateTemplateID = "SIRFETCHD_EVOLUTION_QUEST"
 	EvolutionQuestTemplateTemplateIDSlowbroGEvolutionQuest           EvolutionQuestTemplateTemplateID = "SLOWBRO_G_EVOLUTION_QUEST"
 	EvolutionQuestTemplateTemplateIDSlowkingGEvolutionQuest          EvolutionQuestTemplateTemplateID = "SLOWKING_G_EVOLUTION_QUEST"
@@ -70,6 +71,7 @@ var EvolutionQuestTemplateTemplateIDValues = [...]EvolutionQuestTemplateTemplate
 	EvolutionQuestTemplateTemplateIDPawmotCdEvolutionQuest,
 	EvolutionQuestTemplateTemplateIDPawmotEvolutionQuest,
 	EvolutionQuestTemplateTemplateIDRunerigusEvolutionQuest,
+	EvolutionQuestTemplateTemplateIDSilvallyEvolutionQuest,
 	EvolutionQuestTemplateTemplateIDSirfetchdEvolutionQuest,
 	EvolutionQuestTemplateTemplateIDSlowbroGEvolutionQuest,
 	EvolutionQuestTemplateTemplateIDSlowkingGEvolutionQuest,
