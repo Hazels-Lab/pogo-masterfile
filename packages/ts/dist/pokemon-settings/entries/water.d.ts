@@ -310,7 +310,7 @@ export type PokemonSettingsV0008PokemonWartortle = S<
 			pokedexHeightM: 1;
 			pokedexWeightKg: 22.5;
 			pokemonId: "WARTORTLE";
-			quickMoves: ["WATER_GUN_FAST", "BITE_FAST"];
+			quickMoves: ["WATER_GUN_FAST", "BITE_FAST", "WATERFALL_FAST"];
 			shadow: {
 				purificationCandyNeeded: 3;
 				purificationStardustNeeded: 3000;
@@ -398,7 +398,7 @@ export type PokemonSettingsV0008PokemonWartortleNormal = S<
 			pokedexHeightM: 1;
 			pokedexWeightKg: 22.5;
 			pokemonId: "WARTORTLE";
-			quickMoves: ["WATER_GUN_FAST", "BITE_FAST"];
+			quickMoves: ["WATER_GUN_FAST", "BITE_FAST", "WATERFALL_FAST"];
 			shadow: {
 				purificationCandyNeeded: 3;
 				purificationStardustNeeded: 3000;
@@ -2306,6 +2306,7 @@ export type PokemonSettingsV0080PokemonSlowbro = S<
 					camera: {
 						cylinderHeightM: 2;
 					};
+					specialMove: "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO";
 					stats: {
 						baseAttack: 224;
 						baseDefense: 259;
@@ -2411,6 +2412,7 @@ export type PokemonSettingsV0080PokemonSlowbro2021 = S<
 					camera: {
 						cylinderHeightM: 2;
 					};
+					specialMove: "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO";
 					stats: {
 						baseAttack: 224;
 						baseDefense: 259;
@@ -2515,6 +2517,7 @@ export type PokemonSettingsV0080PokemonSlowbroNormal = S<
 					camera: {
 						cylinderHeightM: 2;
 					};
+					specialMove: "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO";
 					stats: {
 						baseAttack: 224;
 						baseDefense: 259;
@@ -4313,7 +4316,7 @@ export type PokemonSettingsV0121PokemonStarmie = S<
 				diskRadiusM: 0.7275;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["HYDRO_PUMP", "POWER_GEM", "PSYCHIC", "THUNDER", "ICE_BEAM", "PSYBEAM", "SURF", "AQUA_JET"];
+			cinematicMoves: ["HYDRO_PUMP", "POWER_GEM", "PSYCHIC", "THUNDER", "ICE_BEAM", "PSYBEAM", "SURF", "AQUA_JET", "TRIPLE_AXEL"];
 			eliteQuickMove: ["TACKLE_FAST"];
 			encounter: {
 				attackProbability: 0.1;
@@ -4421,7 +4424,7 @@ export type PokemonSettingsV0121PokemonStarmieNormal = S<
 				diskRadiusM: 0.7275;
 				shoulderModeScale: 0.5;
 			};
-			cinematicMoves: ["HYDRO_PUMP", "POWER_GEM", "PSYCHIC", "THUNDER", "ICE_BEAM", "PSYBEAM", "SURF", "AQUA_JET"];
+			cinematicMoves: ["HYDRO_PUMP", "POWER_GEM", "PSYCHIC", "THUNDER", "ICE_BEAM", "PSYBEAM", "SURF", "AQUA_JET", "TRIPLE_AXEL"];
 			eliteQuickMove: ["TACKLE_FAST"];
 			encounter: {
 				attackProbability: 0.1;
@@ -15816,7 +15819,7 @@ export type PokemonSettingsV0565PokemonCarracosta = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["SURF", "ANCIENT_POWER", "BODY_SLAM", "LIQUIDATION"];
+			cinematicMoves: ["SURF", "ANCIENT_POWER", "BODY_SLAM", "LIQUIDATION", "ROCK_SLIDE"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -15854,7 +15857,7 @@ export type PokemonSettingsV0565PokemonCarracosta = S<
 			pokedexHeightM: 1.2;
 			pokedexWeightKg: 81;
 			pokemonId: "CARRACOSTA";
-			quickMoves: ["WATER_GUN_FAST", "ROCK_THROW_FAST"];
+			quickMoves: ["WATER_GUN_FAST", "ROCK_THROW_FAST", "LOW_KICK_FAST"];
 			shadow: {
 				purificationCandyNeeded: 3;
 				purificationStardustNeeded: 3000;
@@ -15893,7 +15896,7 @@ export type PokemonSettingsV0565PokemonCarracostaNormal = S<
 				shoulderModeScale: 0.5;
 			};
 			candyToEvolve: 25;
-			cinematicMoves: ["SURF", "ANCIENT_POWER", "BODY_SLAM", "LIQUIDATION"];
+			cinematicMoves: ["SURF", "ANCIENT_POWER", "BODY_SLAM", "LIQUIDATION", "ROCK_SLIDE"];
 			encounter: {
 				attackProbability: 0.1;
 				attackTimerS: 29;
@@ -15932,7 +15935,7 @@ export type PokemonSettingsV0565PokemonCarracostaNormal = S<
 			pokedexHeightM: 1.2;
 			pokedexWeightKg: 81;
 			pokemonId: "CARRACOSTA";
-			quickMoves: ["WATER_GUN_FAST", "ROCK_THROW_FAST"];
+			quickMoves: ["WATER_GUN_FAST", "ROCK_THROW_FAST", "LOW_KICK_FAST"];
 			shadow: {
 				purificationCandyNeeded: 3;
 				purificationStardustNeeded: 3000;
@@ -18237,6 +18240,8 @@ export type PokemonSettingsV0746PokemonWishiwashi = S<
 			buddyGroupNumber: 1;
 			buddyOffsetFemale: [0, 0, 0];
 			buddyOffsetMale: [0, 0, 0];
+			buddyPortraitOffset: [0, 0, -100];
+			buddyPortraitRotation: [0, -70, 0];
 			buddyScale: 19;
 			camera: {
 				cylinderGroundM: 0.15;
@@ -18260,13 +18265,27 @@ export type PokemonSettingsV0746PokemonWishiwashi = S<
 			};
 			familyId: "FAMILY_WISHIWASHI";
 			heightStdDev: 0.025;
-			ibfc: object;
+			ibfc: {
+				alternateForm: "WISHIWASHI_SCHOOL";
+				alternateToDefaultIbfcSettings: {
+					animationDurationTurns: 5;
+					animationPlayPoint: "BEFORE_CM_ATTACKER";
+					ibfcVfxKey: "ALTERNATE_TO_DEFAULT";
+				};
+				combatEnable: true;
+				defaultForm: "WISHIWASHI_SOLO";
+				defaultToAlternateIbfcSettings: {
+					animationDurationTurns: 5;
+					animationPlayPoint: "BEFORE_CM_ATTACKER";
+					ibfcVfxKey: "DEFAULT_TO_ALTERNATE";
+				};
+			};
 			isDeployable: true;
 			isTradable: true;
 			isTransferable: true;
 			kmBuddyDistance: 1;
-			modelHeight: 1;
-			modelScaleV2: 1;
+			modelHeight: 0.4;
+			modelScaleV2: 1.6;
 			pokedexHeightM: 0.2;
 			pokedexWeightKg: 0.3;
 			pokemonId: "WISHIWASHI";
@@ -18291,19 +18310,20 @@ export type PokemonSettingsV0746PokemonWishiwashiSchool = S<
 		{
 			breadTierGroup: "GROUP_3";
 			buddyGroupNumber: 3;
-			buddyOffsetFemale: [25, -50, -40];
-			buddyOffsetMale: [25, -50, -40];
-			buddyScale: 10;
-			buddySize: "BUDDY_BIG";
+			buddyOffsetFemale: [0, 0, 0];
+			buddyOffsetMale: [0, 0, 0];
+			buddyScale: 20;
 			camera: {
 				cylinderGroundM: 0.7;
 				cylinderHeightM: 5;
-				cylinderRadiusM: 5;
+				cylinderRadiusM: 4.5;
 			};
 			cinematicMoves: ["BRINE", "SURF", "AQUA_TAIL"];
+			combatOpponentFocusCameraAngle: [1, -0.9, 0];
+			combatPlayerFocusCameraAngle: [-4, -0.9, 0.8];
 			encounter: {
 				attackProbability: 0.1;
-				cameraDistance: 10;
+				cameraDistance: 6;
 				collisionHeadRadiusM: 1.5;
 				collisionHeightM: 5;
 				collisionRadiusM: 1.5;
@@ -18323,12 +18343,13 @@ export type PokemonSettingsV0746PokemonWishiwashiSchool = S<
 			isTradable: true;
 			isTransferable: true;
 			kmBuddyDistance: 1;
-			modelHeight: 1;
-			modelScaleV2: 1;
+			modelHeight: 3;
+			modelScaleV2: 0.455;
 			pokedexHeightM: 8.2;
 			pokedexWeightKg: 78.6;
 			pokemonId: "WISHIWASHI";
 			quickMoves: ["WATER_GUN_FAST", "WATERFALL_FAST", "IRON_TAIL_FAST"];
+			raidBossDistanceOffset: 10;
 			stats: {
 				baseAttack: 255;
 				baseDefense: 242;
@@ -18351,6 +18372,8 @@ export type PokemonSettingsV0746PokemonWishiwashiSolo = S<
 			buddyGroupNumber: 1;
 			buddyOffsetFemale: [0, 0, 0];
 			buddyOffsetMale: [0, 0, 0];
+			buddyPortraitOffset: [0, 0, -100];
+			buddyPortraitRotation: [0, -70, 0];
 			buddyScale: 19;
 			camera: {
 				cylinderGroundM: 0.15;
@@ -18380,8 +18403,8 @@ export type PokemonSettingsV0746PokemonWishiwashiSolo = S<
 			isTradable: true;
 			isTransferable: true;
 			kmBuddyDistance: 1;
-			modelHeight: 1;
-			modelScaleV2: 1;
+			modelHeight: 0.4;
+			modelScaleV2: 1.6;
 			pokedexHeightM: 0.2;
 			pokedexWeightKg: 0.3;
 			pokemonId: "WISHIWASHI";
@@ -18703,7 +18726,7 @@ export type PokemonSettingsV0771PokemonPyukumuku = S<
 			buddyGroupNumber: 2;
 			buddyOffsetFemale: [0, 0, 0];
 			buddyOffsetMale: [0, 0, 0];
-			buddyPortraitOffset: [5, -40, -175];
+			buddyPortraitOffset: [5, -5, -150];
 			buddyScale: 19;
 			camera: {
 				cylinderHeightM: 0.13;
@@ -18736,7 +18759,8 @@ export type PokemonSettingsV0771PokemonPyukumuku = S<
 			pokedexHeightM: 0.3;
 			pokedexWeightKg: 1.2;
 			pokemonId: "PYUKUMUKU";
-			quickMoves: ["COUNTER_FAST"];
+			quickMoves: ["COUNTER_FAST", "SOAK_FAST"];
+			raidBossDistanceOffset: 10;
 			stats: {
 				baseAttack: 97;
 				baseDefense: 224;
@@ -18759,7 +18783,7 @@ export type PokemonSettingsV0771PokemonPyukumukuNormal = S<
 			buddyGroupNumber: 2;
 			buddyOffsetFemale: [0, 0, 0];
 			buddyOffsetMale: [0, 0, 0];
-			buddyPortraitOffset: [5, -40, -175];
+			buddyPortraitOffset: [5, -5, -150];
 			buddyScale: 19;
 			camera: {
 				cylinderHeightM: 0.13;
@@ -18793,7 +18817,8 @@ export type PokemonSettingsV0771PokemonPyukumukuNormal = S<
 			pokedexHeightM: 0.3;
 			pokedexWeightKg: 1.2;
 			pokemonId: "PYUKUMUKU";
-			quickMoves: ["COUNTER_FAST"];
+			quickMoves: ["COUNTER_FAST", "SOAK_FAST"];
+			raidBossDistanceOffset: 10;
 			stats: {
 				baseAttack: 97;
 				baseDefense: 224;
@@ -18818,7 +18843,23 @@ export type PokemonSettingsV0773PokemonSilvallyWater = S<
 			buddyOffsetMale: [0, 0, 0];
 			buddyScale: 19;
 			camera: object;
-			cinematicMoves: ["TRI_ATTACK", "IRON_HEAD", "AERIAL_ACE", "X_SCISSOR"];
+			cinematicMoves: [
+				"FLAMETHROWER",
+				"SURF",
+				"ICE_BEAM",
+				"THUNDERBOLT",
+				"PSYCHIC_FANGS",
+				"POISON_FANG",
+				"ROCK_SLIDE",
+				"DRAGON_CLAW",
+				"IRON_HEAD",
+				"X_SCISSOR",
+				"SHADOW_BALL",
+				"TRI_ATTACK",
+				"CRUNCH",
+				"AERIAL_ACE",
+				"MULTI_ATTACK_WATER",
+			];
 			encounter: {
 				attackProbability: 0.1;
 				bonusCandyCaptureReward: 2;
@@ -18834,6 +18875,227 @@ export type PokemonSettingsV0773PokemonSilvallyWater = S<
 			};
 			familyId: "FAMILY_TYPE_NULL";
 			form: "SILVALLY_WATER";
+			formChange: [
+				{
+					availableForm: ["SILVALLY_NORMAL"];
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_NORMAL"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FIGHTING"];
+					item: "ITEM_MEMORY_SHARD_FIGHTING";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_FIGHTING"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FLYING"];
+					item: "ITEM_MEMORY_SHARD_FLYING";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_FLYING"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_POISON"];
+					item: "ITEM_MEMORY_SHARD_POISON";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_POISON"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GROUND"];
+					item: "ITEM_MEMORY_SHARD_GROUND";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_GROUND"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ROCK"];
+					item: "ITEM_MEMORY_SHARD_ROCK";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_ROCK"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_BUG"];
+					item: "ITEM_MEMORY_SHARD_BUG";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_BUG"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GHOST"];
+					item: "ITEM_MEMORY_SHARD_GHOST";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_GHOST"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_STEEL"];
+					item: "ITEM_MEMORY_SHARD_STEEL";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_STEEL"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FIRE"];
+					item: "ITEM_MEMORY_SHARD_FIRE";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_FIRE"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_GRASS"];
+					item: "ITEM_MEMORY_SHARD_GRASS";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_GRASS"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ELECTRIC"];
+					item: "ITEM_MEMORY_SHARD_ELECTRIC";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_ELECTRIC"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_PSYCHIC"];
+					item: "ITEM_MEMORY_SHARD_PSYCHIC";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_PSYCHIC"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_ICE"];
+					item: "ITEM_MEMORY_SHARD_ICE";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_ICE"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_DRAGON"];
+					item: "ITEM_MEMORY_SHARD_DRAGON";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_DRAGON"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_DARK"];
+					item: "ITEM_MEMORY_SHARD_DARK";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_DARK"];
+							},
+						];
+					};
+				},
+				{
+					availableForm: ["SILVALLY_FAIRY"];
+					item: "ITEM_MEMORY_SHARD_FAIRY";
+					itemCostCount: 3000;
+					moveReassignment: {
+						cinematicMoves: [
+							{
+								existingMoves: ["MULTI_ATTACK_WATER"];
+								replacementMoves: ["MULTI_ATTACK_FAIRY"];
+							},
+						];
+					};
+				},
+			];
 			heightStdDev: 0.2875;
 			ibfc: object;
 			isTradable: true;
@@ -18845,7 +19107,17 @@ export type PokemonSettingsV0773PokemonSilvallyWater = S<
 			pokedexWeightKg: 100.5;
 			pokemonClass: "POKEMON_CLASS_LEGENDARY";
 			pokemonId: "SILVALLY";
-			quickMoves: ["TACKLE_FAST", "TAKE_DOWN_FAST", "BITE_FAST"];
+			quickMoves: [
+				"SHADOW_CLAW_FAST",
+				"BITE_FAST",
+				"AIR_SLASH_FAST",
+				"SNARL_FAST",
+				"ICE_FANG_FAST",
+				"THUNDER_FANG_FAST",
+				"FIRE_FANG_FAST",
+				"TAKE_DOWN_FAST",
+				"METAL_SOUND_FAST",
+			];
 			stats: {
 				baseAttack: 198;
 				baseDefense: 198;

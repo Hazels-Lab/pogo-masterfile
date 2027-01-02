@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatMove", split "steel", 18 entries.
+// Generated from Pokémon GO masterfile — group "combatMove", split "steel", 19 entries.
 
 import type { S } from "../../_utils";
 import type { CombatMove } from "../types";
@@ -228,6 +228,18 @@ export type CombatMoveV0494MoveGigatonHammer = S<
 		}
 	>
 >;
+export type CombatMoveV0605MoveMultiAttackSteel = S<
+	CombatMove<
+		"COMBAT_V0605_MOVE_MULTI_ATTACK_STEEL",
+		{
+			energyDelta: -40;
+			power: 75;
+			type: "POKEMON_TYPE_STEEL";
+			uniqueId: "MULTI_ATTACK_STEEL";
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 
 export type CombatMoveSteelMasterfileEntry =
 	| CombatMoveV0036MoveFlashCannon
@@ -247,4 +259,5 @@ export type CombatMoveSteelMasterfileEntry =
 	| CombatMoveV0404MoveSunsteelStrike
 	| CombatMoveV0469MoveBehemothBlade
 	| CombatMoveV0470MoveBehemothBash
-	| CombatMoveV0494MoveGigatonHammer;
+	| CombatMoveV0494MoveGigatonHammer
+	| CombatMoveV0605MoveMultiAttackSteel;

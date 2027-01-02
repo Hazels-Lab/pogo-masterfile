@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatLeague", split "default-great", 89 entries.
+// Generated from Pokémon GO masterfile — group "combatLeague", split "default-great", 87 entries.
 
 import type { S } from "../../_utils";
 import type { CombatLeague } from "../types";
@@ -12846,57 +12846,6 @@ export type CombatLeagueVsSeekerGreatChampionshipSeriesEuic = S<
 		}
 	>
 >;
-export type CombatLeagueVsSeekerGreatChampionshipsLegacy = S<
-	CombatLeague<
-		"COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIPS_LEGACY",
-		{
-			allowTempEvoCpDownscaling: true;
-			badgeType: "BADGE_GREAT_LEAGUE";
-			bannedPokemon: [
-				"DITTO",
-				"SHEDINJA",
-				"XERNEAS",
-				"YVELTAL",
-				"COBALION",
-				"TERRAKION",
-				"VIRIZION",
-				"KYUREM",
-				"TAPU_KOKO",
-				"TAPU_LELE",
-				"TAPU_BULU",
-				"SOLGALEO",
-				"LUNALA",
-				"ZACIAN",
-				"ZAMAZENTA",
-				"ENAMORUS",
-				"MIMIKYU",
-				"CRAMORANT",
-				"MINIOR",
-			];
-			battlePartyCombatLeagueTemplateId: "COMBAT_LEAGUE_DEFAULT_GREAT";
-			iconUrl: "https://storage.googleapis.com/prod-public-images/pogo_great_league.png";
-			leagueType: "STANDARD";
-			pokemonCondition: [
-				{
-					type: "WITH_POKEMON_CP_LIMIT";
-					withPokemonCpLimit: {
-						maxCp: 1500;
-					};
-				},
-				{
-					type: "WITH_UNIQUE_POKEMON";
-				},
-			];
-			title: "combat_great_league_championships_legacy";
-			unlockCondition: [
-				{
-					minPokemonCount: 3;
-					type: "WITH_UNIQUE_POKEMON";
-				},
-			];
-		}
-	>
->;
 export type CombatLeagueVsSeekerGreatElectric = S<
 	CombatLeague<
 		"COMBAT_LEAGUE_VS_SEEKER_GREAT_ELECTRIC",
@@ -13517,9 +13466,6 @@ export type CombatLeagueVsSeekerGreatFighting = S<
 				"COBALION",
 				"TERRAKION",
 				"VIRIZION",
-				"LANDORUS",
-				"RESHIRAM",
-				"ZEKROM",
 				"KYUREM",
 				"TAPU_KOKO",
 				"TAPU_LELE",
@@ -13531,12 +13477,15 @@ export type CombatLeagueVsSeekerGreatFighting = S<
 				"ENAMORUS",
 				"XERNEAS",
 				"YVELTAL",
-				"MIMIKYU",
 				"ZAPDOS",
 				"HAWLUCHA",
 				"FLAMIGO",
 				"MARSHADOW",
 				"ANNIHILAPE",
+				"MIMIKYU",
+				"MORPEKO",
+				"CRAMORANT",
+				"MINIOR",
 			];
 			battlePartyCombatLeagueTemplateId: "COMBAT_LEAGUE_DEFAULT_GREAT";
 			iconUrl: "https://storage.googleapis.com/prod-public-images/LeagueIcons/fight2022_icon.png";
@@ -15035,9 +14984,6 @@ export type CombatLeagueVsSeekerGreatHoliday = S<
 				"COBALION",
 				"TERRAKION",
 				"VIRIZION",
-				"LANDORUS",
-				"RESHIRAM",
-				"ZEKROM",
 				"KYUREM",
 				"TAPU_KOKO",
 				"TAPU_LELE",
@@ -15050,6 +14996,9 @@ export type CombatLeagueVsSeekerGreatHoliday = S<
 				"XERNEAS",
 				"YVELTAL",
 				"MIMIKYU",
+				"MORPEKO",
+				"CRAMORANT",
+				"MINIOR",
 			];
 			battlePartyCombatLeagueTemplateId: "COMBAT_LEAGUE_DEFAULT_GREAT";
 			iconUrl: "https://storage.googleapis.com/prod-public-images/LeagueIcons/holiday_league_icon.png";
@@ -15504,6 +15453,10 @@ export type CombatLeagueVsSeekerGreatJungle = S<
 				"ENAMORUS",
 				"XERNEAS",
 				"YVELTAL",
+				"MIMIKYU",
+				"MORPEKO",
+				"CRAMORANT",
+				"MINIOR",
 			];
 			battlePartyCombatLeagueTemplateId: "COMBAT_LEAGUE_DEFAULT_GREAT";
 			iconUrl: "https://storage.googleapis.com/prod-public-images/LeagueIcons/jungleLeague2022_icon.png";
@@ -19134,6 +19087,10 @@ export type CombatLeagueVsSeekerGreatMegas = S<
 				"ZACIAN",
 				"ZAMAZENTA",
 				"ENAMORUS",
+				"MIMIKYU",
+				"MORPEKO",
+				"CRAMORANT",
+				"MINIOR",
 			];
 			battlePartyCombatLeagueTemplateId: "COMBAT_LEAGUE_DEFAULT_GREAT";
 			iconUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F58ea0c64_pogo_mega_great_league.png";
@@ -19151,54 +19108,6 @@ export type CombatLeagueVsSeekerGreatMegas = S<
 			];
 			removeTempEvoSelfCpBoostAdditionalLevels: true;
 			title: "great_league_mega_title";
-			unlockCondition: [
-				{
-					minPokemonCount: 3;
-					type: "WITH_UNIQUE_POKEMON";
-				},
-			];
-		}
-	>
->;
-export type CombatLeagueVsSeekerGreatPvpNextPreview = S<
-	CombatLeague<
-		"COMBAT_LEAGUE_VS_SEEKER_GREAT_PVP_NEXT_PREVIEW",
-		{
-			badgeType: "BADGE_GREAT_LEAGUE";
-			bannedPokemon: [
-				"DITTO",
-				"SHEDINJA",
-				"XERNEAS",
-				"YVELTAL",
-				"COBALION",
-				"TERRAKION",
-				"VIRIZION",
-				"ZEKROM",
-				"KYUREM",
-				"TAPU_KOKO",
-				"TAPU_LELE",
-				"TAPU_BULU",
-				"SOLGALEO",
-				"LUNALA",
-				"ZACIAN",
-				"ZAMAZENTA",
-				"ENAMORUS",
-			];
-			battlePartyCombatLeagueTemplateId: "COMBAT_LEAGUE_DEFAULT_GREAT";
-			iconUrl: "https://storage.googleapis.com/prod-public-images/pogo_great_league.png";
-			leagueType: "STANDARD";
-			pokemonCondition: [
-				{
-					type: "WITH_POKEMON_CP_LIMIT";
-					withPokemonCpLimit: {
-						maxCp: 1500;
-					};
-				},
-				{
-					type: "WITH_UNIQUE_POKEMON";
-				},
-			];
-			title: "combat_pvpn_preview_league";
 			unlockCondition: [
 				{
 					minPokemonCount: 3;
@@ -23306,9 +23215,6 @@ export type CombatLeagueVsSeekerMountainGreat = S<
 				"COBALION",
 				"TERRAKION",
 				"VIRIZION",
-				"LANDORUS",
-				"RESHIRAM",
-				"ZEKROM",
 				"KYUREM",
 				"TAPU_KOKO",
 				"TAPU_LELE",
@@ -23320,7 +23226,6 @@ export type CombatLeagueVsSeekerMountainGreat = S<
 				"ENAMORUS",
 				"XERNEAS",
 				"YVELTAL",
-				"MIMIKYU",
 			];
 			battlePartyCombatLeagueTemplateId: "COMBAT_LEAGUE_DEFAULT_GREAT";
 			iconUrl: "https://storage.googleapis.com/prod-public-images/LeagueIcons/mountainCup_icon.png";
@@ -23623,7 +23528,6 @@ export type CombatLeagueDefaultGreatMasterfileEntry =
 	| CombatLeagueVsSeekerGreatChampionshipNaic
 	| CombatLeagueVsSeekerGreatChampionshipSeries
 	| CombatLeagueVsSeekerGreatChampionshipSeriesEuic
-	| CombatLeagueVsSeekerGreatChampionshipsLegacy
 	| CombatLeagueVsSeekerGreatElectric
 	| CombatLeagueVsSeekerGreatElement
 	| CombatLeagueVsSeekerGreatFantasy
@@ -23644,7 +23548,6 @@ export type CombatLeagueDefaultGreatMasterfileEntry =
 	| CombatLeagueVsSeekerGreatLittleRemix
 	| CombatLeagueVsSeekerGreatLove
 	| CombatLeagueVsSeekerGreatMegas
-	| CombatLeagueVsSeekerGreatPvpNextPreview
 	| CombatLeagueVsSeekerGreatRemix
 	| CombatLeagueVsSeekerGreatRetro
 	| CombatLeagueVsSeekerGreatScroll

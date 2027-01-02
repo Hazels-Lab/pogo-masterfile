@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "megaEvoLevelSettings", split "3", 35 entries.
+// Generated from Pokémon GO masterfile — group "megaEvoLevelSettings", split "3", 36 entries.
 
 import type { S } from "../../_utils";
 import type { MegaEvoLevelSettings } from "../types";
@@ -19,6 +19,7 @@ export type MegaEvoLevelSettings3 = S<
 			level: 3;
 			megaEnergyCostPerPoint: 40;
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -41,6 +42,7 @@ export type MegaEvoLevelSettings3V0015PokemonBeedrill = S<
 			megaEnergyCostPerPoint: 40;
 			pokemonId: "BEEDRILL";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -63,6 +65,7 @@ export type MegaEvoLevelSettings3V0018PokemonPidgeot = S<
 			megaEnergyCostPerPoint: 40;
 			pokemonId: "PIDGEOT";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -85,6 +88,7 @@ export type MegaEvoLevelSettings3V0026PokemonRaichu = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "RAICHU";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -107,6 +111,7 @@ export type MegaEvoLevelSettings3V0036PokemonClefable = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "CLEFABLE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -129,6 +134,7 @@ export type MegaEvoLevelSettings3V0071PokemonVictreebel = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "VICTREEBEL";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -151,6 +157,7 @@ export type MegaEvoLevelSettings3V0080PokemonSlowbro = S<
 			megaEnergyCostPerPoint: 40;
 			pokemonId: "SLOWBRO";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -173,6 +180,7 @@ export type MegaEvoLevelSettings3V0121PokemonStarmie = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "STARMIE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -195,6 +203,7 @@ export type MegaEvoLevelSettings3V0130PokemonGyarados = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "GYARADOS";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -217,6 +226,7 @@ export type MegaEvoLevelSettings3V0149PokemonDragonite = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "DRAGONITE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -239,6 +249,7 @@ export type MegaEvoLevelSettings3V0150PokemonMewtwo = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "MEWTWO";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -261,6 +272,7 @@ export type MegaEvoLevelSettings3V0227PokemonSkarmory = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "SKARMORY";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -283,6 +295,7 @@ export type MegaEvoLevelSettings3V0229PokemonHoundoom = S<
 			megaEnergyCostPerPoint: 40;
 			pokemonId: "HOUNDOOM";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -305,6 +318,7 @@ export type MegaEvoLevelSettings3V0248PokemonTyranitar = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "TYRANITAR";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -327,6 +341,7 @@ export type MegaEvoLevelSettings3V0302PokemonSableye = S<
 			megaEnergyCostPerPoint: 40;
 			pokemonId: "SABLEYE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -349,6 +364,7 @@ export type MegaEvoLevelSettings3V0308PokemonMedicham = S<
 			megaEnergyCostPerPoint: 40;
 			pokemonId: "MEDICHAM";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -371,6 +387,7 @@ export type MegaEvoLevelSettings3V0310PokemonManectric = S<
 			megaEnergyCostPerPoint: 40;
 			pokemonId: "MANECTRIC";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -393,6 +410,7 @@ export type MegaEvoLevelSettings3V0334PokemonAltaria = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "ALTARIA";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -415,6 +433,7 @@ export type MegaEvoLevelSettings3V0354PokemonBanette = S<
 			megaEnergyCostPerPoint: 40;
 			pokemonId: "BANETTE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -437,6 +456,7 @@ export type MegaEvoLevelSettings3V0373PokemonSalamence = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "SALAMENCE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -459,6 +479,7 @@ export type MegaEvoLevelSettings3V0376PokemonMetagross = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "METAGROSS";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -481,6 +502,7 @@ export type MegaEvoLevelSettings3V0380PokemonLatias = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "LATIAS";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -503,6 +525,7 @@ export type MegaEvoLevelSettings3V0381PokemonLatios = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "LATIOS";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -525,6 +548,7 @@ export type MegaEvoLevelSettings3V0382PokemonKyogre = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "KYOGRE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -547,6 +571,7 @@ export type MegaEvoLevelSettings3V0383PokemonGroudon = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "GROUDON";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -569,6 +594,7 @@ export type MegaEvoLevelSettings3V0384PokemonRayquaza = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "RAYQUAZA";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -591,6 +617,7 @@ export type MegaEvoLevelSettings3V0398PokemonStaraptor = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "STARAPTOR";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -613,6 +640,30 @@ export type MegaEvoLevelSettings3V0445PokemonGarchomp = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "GARCHOMP";
 			progression: {
+				pointsLimitPerPeriod: 1;
+				pointsRequired: 30;
+			};
+		}
+	>
+>;
+export type MegaEvoLevelSettings3V0478PokemonFroslass = S<
+	MegaEvoLevelSettings<
+		"MEGA_EVOLUTION_LEVEL_3_V0478_POKEMON_FROSLASS",
+		{
+			cooldown: {
+				bypassCostInitial: 15;
+				durationMs: "259200000";
+			};
+			effects: {
+				sameTypeExtraCatchCandy: 2;
+				sameTypeExtraCatchCandyXlChance: 0.25;
+				sameTypeExtraCatchXp: 100;
+			};
+			level: 3;
+			megaEnergyCostPerPoint: 80;
+			pokemonId: "FROSLASS";
+			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -635,6 +686,7 @@ export type MegaEvoLevelSettings3V0609PokemonChandelure = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "CHANDELURE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -657,6 +709,7 @@ export type MegaEvoLevelSettings3V0652PokemonChesnaught = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "CHESNAUGHT";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -679,6 +732,7 @@ export type MegaEvoLevelSettings3V0655PokemonDelphox = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "DELPHOX";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -701,6 +755,7 @@ export type MegaEvoLevelSettings3V0658PokemonGreninja = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "GRENINJA";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -723,6 +778,7 @@ export type MegaEvoLevelSettings3V0687PokemonMalamar = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "MALAMAR";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -745,6 +801,7 @@ export type MegaEvoLevelSettings3V0719PokemonDiancie = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "DIANCIE";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -767,6 +824,7 @@ export type MegaEvoLevelSettings3V0870PokemonFalinks = S<
 			megaEnergyCostPerPoint: 80;
 			pokemonId: "FALINKS";
 			progression: {
+				pointsLimitPerPeriod: 1;
 				pointsRequired: 30;
 			};
 		}
@@ -802,6 +860,7 @@ export type MegaEvoLevelSettings3MasterfileEntry =
 	| MegaEvoLevelSettings3V0384PokemonRayquaza
 	| MegaEvoLevelSettings3V0398PokemonStaraptor
 	| MegaEvoLevelSettings3V0445PokemonGarchomp
+	| MegaEvoLevelSettings3V0478PokemonFroslass
 	| MegaEvoLevelSettings3V0609PokemonChandelure
 	| MegaEvoLevelSettings3V0652PokemonChesnaught
 	| MegaEvoLevelSettings3V0655PokemonDelphox

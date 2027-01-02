@@ -133,6 +133,7 @@ export interface ClientQuestTemplateData {
 					form: "TANDEMAUS_NORMAL";
 				};
 				pokemonId: "TANDEMAUS";
+				shinyProbability: number;
 			};
 			stardust?: number;
 			type: "EXPERIENCE" | "FRIENDSHIP_POINTS" | "ITEM" | "LEVEL_CAP" | "POKEMON_ENCOUNTER" | "STARDUST";

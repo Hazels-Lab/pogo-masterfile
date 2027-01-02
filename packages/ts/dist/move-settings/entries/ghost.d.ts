@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "moveSettings", split "ghost", 19 entries.
+// Generated from Pokémon GO masterfile — group "moveSettings", split "ghost", 20 entries.
 
 import type { S } from "../../_utils";
 import type { MoveSettings } from "../types";
@@ -308,6 +308,23 @@ export type MoveSettingsV0464MoveRageFist = S<
 		}
 	>
 >;
+export type MoveSettingsV0604MoveMultiAttackGhost = S<
+	MoveSettings<
+		"V0604_MOVE_MULTI_ATTACK_GHOST",
+		{
+			accuracyChance: 1;
+			animationId: 5;
+			damageWindowEndMs: 2000;
+			damageWindowStartMs: 1600;
+			durationMs: 3000;
+			energyDelta: -33;
+			movementId: "MULTI_ATTACK_GHOST";
+			pokemonType: "POKEMON_TYPE_GHOST";
+			power: 125;
+			vfxName: "techno_blast_normal";
+		}
+	>
+>;
 export type MoveSettingsVmMoveTempEvolutionMegaV0302PokemonSableye = S<
 	MoveSettings<
 		"VM_MOVE_TEMP_EVOLUTION_MEGA_V0302_POKEMON_SABLEYE",
@@ -405,6 +422,7 @@ export type MoveSettingsGhostMasterfileEntry =
 	| MoveSettingsV0398MoveSpiritShackle
 	| MoveSettingsV0405MoveMoongeistBeam
 	| MoveSettingsV0464MoveRageFist
+	| MoveSettingsV0604MoveMultiAttackGhost
 	| MoveSettingsVmMoveTempEvolutionMegaV0302PokemonSableye
 	| MoveSettingsVmMoveTempEvolutionMegaV0609PokemonChandelure
 	| MoveSettingsVnBm006

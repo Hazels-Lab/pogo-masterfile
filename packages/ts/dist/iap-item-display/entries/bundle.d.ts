@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "iapItemDisplay", split "bundle", 287 entries.
+// Generated from Pokémon GO masterfile — group "iapItemDisplay", split "bundle", 290 entries.
 
 import type { S } from "../../_utils";
 import type { IapItemDisplay } from "../types";
@@ -1735,17 +1735,11 @@ export type IapItemDisplayBundleHisuiraidday20231 = S<
 		"bundle.hisuiraidday2023.1",
 		{
 			category: "IAP_CATEGORY_BUNDLE";
-			showDiscountTag: true;
-			showStrikethroughPrice: true;
+			hidden: true;
 			sku: "bundle.hisuiraidday2023.1";
-			skuDisableTime: "2026-11-29T17:00:00";
-			skuDisableTimeUtcMs: "1795971600000";
-			skuEnableTime: "2022-10-13T12:00:00";
-			skuEnableTimeUtcMs: "1665662400000";
 			sortOrder: 1;
 			spriteId: "bundle.general.remotebox.medium.1";
 			title: "great_raid_box_title";
-			totalValue: 1035;
 		}
 	>
 >;
@@ -2911,6 +2905,38 @@ export type IapItemDisplayBundleSteelMettle20223 = S<
 		}
 	>
 >;
+export type IapItemDisplayBundleSummerSplash1 = S<
+	IapItemDisplay<
+		"bundle.summer_splash.1",
+		{
+			category: "IAP_CATEGORY_BUNDLE";
+			hidden: true;
+			showDiscountTag: true;
+			showStrikethroughPrice: true;
+			sku: "bundle.summer_splash.1";
+			sortOrder: 1;
+			spriteId: "bundle2.sprite.a";
+			title: "bundle.summer.splash.box.1_title";
+			totalValue: 190;
+		}
+	>
+>;
+export type IapItemDisplayBundleSummerSplash2 = S<
+	IapItemDisplay<
+		"bundle.summer_splash.2",
+		{
+			category: "IAP_CATEGORY_BUNDLE";
+			hidden: true;
+			showDiscountTag: true;
+			showStrikethroughPrice: true;
+			sku: "bundle.summer_splash.2";
+			sortOrder: 1;
+			spriteId: "bundle2.sprite.b";
+			title: "bundle.summer.splash.box.2_title";
+			totalValue: 500;
+		}
+	>
+>;
 export type IapItemDisplayBundleTakeover20221 = S<
 	IapItemDisplay<
 		"bundle.takeover2022.1",
@@ -3157,6 +3183,23 @@ export type IapItemDisplayBundleWinterevergreen3 = S<
 			sortOrder: 3;
 			spriteId: "bundle.general1.large.2";
 			title: "explorer_box_title";
+		}
+	>
+>;
+export type IapItemDisplayBundleWinterholiday202612221 = S<
+	IapItemDisplay<
+		"bundle.winterholiday.20261222.1",
+		{
+			category: "IAP_CATEGORY_BUNDLE";
+			sku: "pgorelease.bundle.winterholiday.20261222.1";
+			skuDisableTime: "2027-01-04T20:00:00";
+			skuDisableTimeUtcMs: "1799092800000";
+			skuEnableTime: "2026-12-15T00:00:00";
+			skuEnableTimeUtcMs: "1797292800000";
+			sortOrder: 1;
+			spriteId: "bundle.general2.large.1";
+			title: "bundle.xmas.small.1_title";
+			useEnvironmentPrefix: true;
 		}
 	>
 >;
@@ -4182,6 +4225,8 @@ export type IapItemDisplayBundleMasterfileEntry =
 	| IapItemDisplayBundleSteelMettle20221
 	| IapItemDisplayBundleSteelMettle20222
 	| IapItemDisplayBundleSteelMettle20223
+	| IapItemDisplayBundleSummerSplash1
+	| IapItemDisplayBundleSummerSplash2
 	| IapItemDisplayBundleTakeover20221
 	| IapItemDisplayBundleTakeover20222
 	| IapItemDisplayBundleTakeover20223
@@ -4200,6 +4245,7 @@ export type IapItemDisplayBundleMasterfileEntry =
 	| IapItemDisplayBundleWinterevergreen1
 	| IapItemDisplayBundleWinterevergreen2
 	| IapItemDisplayBundleWinterevergreen3
+	| IapItemDisplayBundleWinterholiday202612221
 	| IapItemDisplayBundleWinterholiday20231
 	| IapItemDisplayBundleWinterholiday20232
 	| IapItemDisplayBundleWinterholiday20233

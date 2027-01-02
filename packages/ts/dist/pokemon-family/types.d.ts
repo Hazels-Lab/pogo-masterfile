@@ -38,7 +38,6 @@ export interface PokemonFamilyData {
 		| "FALINKS"
 		| "GARCHOMP"
 		| "GENGAR"
-		| "GLALIE"
 		| "GRENINJA"
 		| "GROUDON"
 		| "GYARADOS"
@@ -72,5 +71,5 @@ export interface PokemonFamilyData {
 		| "TYRANITAR"
 		| "VENUSAUR"
 		| "VICTREEBEL";
-	megaEvolvablePokemonIds?: Array<"CHARIZARD" | "GALLADE" | "GARDEVOIR" | "MEWTWO" | "RAICHU">;
+	megaEvolvablePokemonIds?: Array<"CHARIZARD" | "FROSLASS" | "GALLADE" | "GARDEVOIR" | "GLALIE" | "MEWTWO" | "RAICHU">;
 }
