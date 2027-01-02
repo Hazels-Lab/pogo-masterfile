@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "combatLeague", 115 entries (structural types).
+// Generated from Pokémon GO masterfile — group "combatLeague", 113 entries (structural types).
 
 import type { W } from "../_utils";
 import type { TypeEffectiveTemplateID } from "../type-effective/entries";
@@ -16,7 +16,6 @@ export interface CombatLeague<TemplateID extends string = string, TData extends 
 export type CombatLeagueType = W<CombatLeague>;
 
 export interface CombatLeagueData {
-	allowTempEvoCpDownscaling?: boolean;
 	allowTempEvos?: boolean;
 	badgeType: "BADGE_GREAT_LEAGUE" | "BADGE_MASTER_LEAGUE" | "BADGE_ULTRA_LEAGUE";
 	bannedPokemon?: Array<string>;

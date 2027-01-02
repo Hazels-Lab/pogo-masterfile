@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "locationCardSettings", split "2026", 32 entries.
+// Generated from Pokémon GO masterfile — group "locationCardSettings", split "2026", 33 entries.
 
 import type { S } from "../../_utils";
 import type { LocationCardSettings } from "../types";
@@ -83,11 +83,21 @@ export type LocationCardSettings2026GowaSendai = S<
 		}
 	>
 >;
+export type LocationCardSettings2026JpBlue = S<
+	LocationCardSettings<
+		"LC_2026_JP_BLUE",
+		{
+			cardTreatment: "CROP_BLEED";
+			imageUrl: "lc_2026_jp_blue";
+		}
+	>
+>;
 export type LocationCardSettings2026JpGreen = S<
 	LocationCardSettings<
 		"LC_2026_JP_GREEN",
 		{
 			cardTreatment: "CROP_BLEED";
+			cardType: "LOCATION_CARD";
 			imageUrl: "lc_2026_jp_green";
 		}
 	>
@@ -321,6 +331,7 @@ export type LocationCardSettings2026MasterfileEntry =
 	| LocationCardSettings2026FcSeoul
 	| LocationCardSettings2026GowaMexicocity
 	| LocationCardSettings2026GowaSendai
+	| LocationCardSettings2026JpBlue
 	| LocationCardSettings2026JpGreen
 	| LocationCardSettings2026JpRed
 	| LocationCardSettings2026LondonNo001

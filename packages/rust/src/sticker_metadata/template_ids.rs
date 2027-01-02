@@ -1239,6 +1239,10 @@ pub enum StickerMetadataTemplateId {
     StickerWinter20245,
     #[serde(rename = "STICKER_WINTER_2024_6")]
     StickerWinter20246,
+    #[serde(rename = "STICKER_WINTER_2026_1")]
+    StickerWinter20261,
+    #[serde(rename = "STICKER_WINTER_2026_2")]
+    StickerWinter20262,
     #[serde(rename = "STICKER_WINTER_AMAURA")]
     StickerWinterAmaura,
     #[serde(rename = "STICKER_WINTER_DARUMAKA")]

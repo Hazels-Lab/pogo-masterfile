@@ -75,7 +75,7 @@ export type CombatLeagueVsSeekerMasterMegas = S<
 		{
 			allowTempEvos: true;
 			badgeType: "BADGE_MASTER_LEAGUE";
-			bannedPokemon: ["DITTO", "SHEDINJA"];
+			bannedPokemon: ["DITTO", "SHEDINJA", "MIMIKYU", "MORPEKO", "CRAMORANT", "MINIOR"];
 			battlePartyCombatLeagueTemplateId: "COMBAT_LEAGUE_DEFAULT_MASTER";
 			iconUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fe00ac85c_GblMasterLeague_icon.png";
 			leagueType: "STANDARD";

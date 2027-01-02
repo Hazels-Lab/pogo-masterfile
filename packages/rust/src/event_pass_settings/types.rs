@@ -36,7 +36,7 @@ pub struct EventPassDisplaySettings {
     pub premium_reward_banner_top: String,
     pub premium_rewards_description: String,
     pub section_display_priority: u64,
-    pub today_view_section: String,
+    pub today_view_section: Option<String>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

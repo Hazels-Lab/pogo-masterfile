@@ -1,4 +1,4 @@
-// Generated from Pokémon GO masterfile — group "iapItemDisplay", split "sticker/misc", 560 entries.
+// Generated from Pokémon GO masterfile — group "iapItemDisplay", split "sticker/misc", 568 entries.
 
 import type { S } from "../../../_utils";
 import type { IapItemDisplay } from "../../types";
@@ -9,7 +9,7 @@ export type IapItemDisplaySticker8anniv13 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_8ANNIV_1.3";
-			sortOrder: 990;
+			sortOrder: 1000;
 		}
 	>
 >;
@@ -19,7 +19,7 @@ export type IapItemDisplaySticker8anniv15 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_8ANNIV_1.5";
-			sortOrder: 989;
+			sortOrder: 999;
 		}
 	>
 >;
@@ -1309,7 +1309,7 @@ export type IapItemDisplayStickerFunawari223123 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_FUNAWARI_22_312.3";
-			sortOrder: 994;
+			sortOrder: 998;
 		}
 	>
 >;
@@ -1319,7 +1319,7 @@ export type IapItemDisplayStickerFunawari223125 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_FUNAWARI_22_312.5";
-			sortOrder: 993;
+			sortOrder: 997;
 		}
 	>
 >;
@@ -1409,7 +1409,7 @@ export type IapItemDisplayStickerGiftthankyou3 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_GIFTTHANKYOU.3";
-			sortOrder: 992;
+			sortOrder: 996;
 		}
 	>
 >;
@@ -1419,7 +1419,7 @@ export type IapItemDisplayStickerGiftthankyou5 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_GIFTTHANKYOU.5";
-			sortOrder: 991;
+			sortOrder: 995;
 		}
 	>
 >;
@@ -2809,7 +2809,7 @@ export type IapItemDisplayStickerNagano063123 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_NAGANO_06_312.3";
-			sortOrder: 998;
+			sortOrder: 994;
 		}
 	>
 >;
@@ -2819,7 +2819,27 @@ export type IapItemDisplayStickerNagano063125 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_NAGANO_06_312.5";
-			sortOrder: 997;
+			sortOrder: 993;
+		}
+	>
+>;
+export type IapItemDisplayStickerNagano083 = S<
+	IapItemDisplay<
+		"STICKER_NAGANO_08.3",
+		{
+			category: "IAP_CATEGORY_STICKER";
+			sku: "STICKER_NAGANO_08.3";
+			sortOrder: 982;
+		}
+	>
+>;
+export type IapItemDisplayStickerNagano085 = S<
+	IapItemDisplay<
+		"STICKER_NAGANO_08.5",
+		{
+			category: "IAP_CATEGORY_STICKER";
+			sku: "STICKER_NAGANO_08.5";
+			sortOrder: 981;
 		}
 	>
 >;
@@ -2829,7 +2849,7 @@ export type IapItemDisplayStickerNagano113 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_NAGANO_11.3";
-			sortOrder: 126;
+			sortOrder: 984;
 		}
 	>
 >;
@@ -2839,7 +2859,7 @@ export type IapItemDisplayStickerNagano115 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_NAGANO_11.5";
-			sortOrder: 125;
+			sortOrder: 983;
 		}
 	>
 >;
@@ -2849,7 +2869,7 @@ export type IapItemDisplayStickerNagano153123 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_NAGANO_15_312.3";
-			sortOrder: 996;
+			sortOrder: 992;
 		}
 	>
 >;
@@ -2859,7 +2879,7 @@ export type IapItemDisplayStickerNagano153125 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_NAGANO_15_312.5";
-			sortOrder: 995;
+			sortOrder: 991;
 		}
 	>
 >;
@@ -2869,7 +2889,7 @@ export type IapItemDisplayStickerNaganoBath3 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_NAGANO_BATH.3";
-			sortOrder: 128;
+			sortOrder: 986;
 		}
 	>
 >;
@@ -2879,7 +2899,7 @@ export type IapItemDisplayStickerNaganoBath5 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_NAGANO_BATH.5";
-			sortOrder: 127;
+			sortOrder: 985;
 		}
 	>
 >;
@@ -2889,7 +2909,7 @@ export type IapItemDisplayStickerNaganoMarill3 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_NAGANO_MARILL.3";
-			sortOrder: 1002;
+			sortOrder: 990;
 		}
 	>
 >;
@@ -2899,7 +2919,7 @@ export type IapItemDisplayStickerNaganoMarill5 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_NAGANO_MARILL.5";
-			sortOrder: 1001;
+			sortOrder: 989;
 		}
 	>
 >;
@@ -2909,7 +2929,7 @@ export type IapItemDisplayStickerNaganoYadon3 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_NAGANO_YADON.3";
-			sortOrder: 1000;
+			sortOrder: 988;
 		}
 	>
 >;
@@ -2919,7 +2939,7 @@ export type IapItemDisplayStickerNaganoYadon5 = S<
 		{
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_NAGANO_YADON.5";
-			sortOrder: 999;
+			sortOrder: 987;
 		}
 	>
 >;
@@ -4020,6 +4040,26 @@ export type IapItemDisplayStickerRowletcd45 = S<
 			category: "IAP_CATEGORY_STICKER";
 			sku: "STICKER_ROWLETCD_4.5";
 			sortOrder: 13;
+		}
+	>
+>;
+export type IapItemDisplayStickerSecretsofthejungle53 = S<
+	IapItemDisplay<
+		"STICKER_SECRETSOFTHEJUNGLE_5.3",
+		{
+			category: "IAP_CATEGORY_STICKER";
+			sku: "STICKER_SECRETSOFTHEJUNGLE_5.3";
+			sortOrder: 980;
+		}
+	>
+>;
+export type IapItemDisplayStickerSecretsofthejungle55 = S<
+	IapItemDisplay<
+		"STICKER_SECRETSOFTHEJUNGLE_5.5",
+		{
+			category: "IAP_CATEGORY_STICKER";
+			sku: "STICKER_SECRETSOFTHEJUNGLE_5.5";
+			sortOrder: 979;
 		}
 	>
 >;
@@ -5483,6 +5523,46 @@ export type IapItemDisplayStickerWinter202465 = S<
 		}
 	>
 >;
+export type IapItemDisplayStickerWinter202613 = S<
+	IapItemDisplay<
+		"STICKER_WINTER_2026_1.3",
+		{
+			category: "IAP_CATEGORY_STICKER";
+			sku: "STICKER_WINTER_2026_1.3";
+			sortOrder: 99;
+		}
+	>
+>;
+export type IapItemDisplayStickerWinter202615 = S<
+	IapItemDisplay<
+		"STICKER_WINTER_2026_1.5",
+		{
+			category: "IAP_CATEGORY_STICKER";
+			sku: "STICKER_WINTER_2026_1.5";
+			sortOrder: 98;
+		}
+	>
+>;
+export type IapItemDisplayStickerWinter202623 = S<
+	IapItemDisplay<
+		"STICKER_WINTER_2026_2.3",
+		{
+			category: "IAP_CATEGORY_STICKER";
+			sku: "STICKER_WINTER_2026_2.3";
+			sortOrder: 97;
+		}
+	>
+>;
+export type IapItemDisplayStickerWinter202625 = S<
+	IapItemDisplay<
+		"STICKER_WINTER_2026_2.5",
+		{
+			category: "IAP_CATEGORY_STICKER";
+			sku: "STICKER_WINTER_2026_2.5";
+			sortOrder: 96;
+		}
+	>
+>;
 export type IapItemDisplayStickerWinter202513 = S<
 	IapItemDisplay<
 		"STICKER_WINTER2025_1.3",
@@ -5887,6 +5967,8 @@ export type IapItemDisplayStickerMiscMasterfileEntry =
 	| IapItemDisplayStickerMankey45
 	| IapItemDisplayStickerNagano063123
 	| IapItemDisplayStickerNagano063125
+	| IapItemDisplayStickerNagano083
+	| IapItemDisplayStickerNagano085
 	| IapItemDisplayStickerNagano113
 	| IapItemDisplayStickerNagano115
 	| IapItemDisplayStickerNagano153123
@@ -6007,6 +6089,8 @@ export type IapItemDisplayStickerMiscMasterfileEntry =
 	| IapItemDisplayStickerRowletcd35
 	| IapItemDisplayStickerRowletcd43
 	| IapItemDisplayStickerRowletcd45
+	| IapItemDisplayStickerSecretsofthejungle53
+	| IapItemDisplayStickerSecretsofthejungle55
 	| IapItemDisplayStickerSewaddlecd13
 	| IapItemDisplayStickerSewaddlecd15
 	| IapItemDisplayStickerSewaddlecd23
@@ -6153,6 +6237,10 @@ export type IapItemDisplayStickerMiscMasterfileEntry =
 	| IapItemDisplayStickerWinter202455
 	| IapItemDisplayStickerWinter202463
 	| IapItemDisplayStickerWinter202465
+	| IapItemDisplayStickerWinter202613
+	| IapItemDisplayStickerWinter202615
+	| IapItemDisplayStickerWinter202623
+	| IapItemDisplayStickerWinter202625
 	| IapItemDisplayStickerWinter202513
 	| IapItemDisplayStickerWinter202515
 	| IapItemDisplayStickerWinter202523

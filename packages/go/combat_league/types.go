@@ -66,7 +66,6 @@ type CombatLeagueUnlockCondition struct {
 }
 
 type CombatLeague struct {
-	AllowTempEvoCpDownscaling                *bool                           `json:"allowTempEvoCpDownscaling,omitempty"`
 	AllowTempEvos                            *bool                           `json:"allowTempEvos,omitempty"`
 	BadgeType                                string                          `json:"badgeType"`
 	BannedPokemon                            []string                        `json:"bannedPokemon,omitempty"`

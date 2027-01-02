@@ -93,6 +93,7 @@ pub struct PokemonDisplay {
 pub struct PokemonEncounter {
     pub pokemon_display: PokemonDisplay,
     pub pokemon_id: String,
+    pub shiny_probability: f64,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

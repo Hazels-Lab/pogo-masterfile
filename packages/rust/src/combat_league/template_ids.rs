@@ -125,8 +125,6 @@ pub enum CombatLeagueTemplateId {
     CombatLeagueVsSeekerGreatChampionshipSeries,
     #[serde(rename = "COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIP_SERIES_EUIC")]
     CombatLeagueVsSeekerGreatChampionshipSeriesEuic,
-    #[serde(rename = "COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIPS_LEGACY")]
-    CombatLeagueVsSeekerGreatChampionshipsLegacy,
     #[serde(rename = "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELECTRIC")]
     CombatLeagueVsSeekerGreatElectric,
     #[serde(rename = "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT")]
@@ -167,8 +165,6 @@ pub enum CombatLeagueTemplateId {
     CombatLeagueVsSeekerGreatLove,
     #[serde(rename = "COMBAT_LEAGUE_VS_SEEKER_GREAT_MEGAS")]
     CombatLeagueVsSeekerGreatMegas,
-    #[serde(rename = "COMBAT_LEAGUE_VS_SEEKER_GREAT_PVP_NEXT_PREVIEW")]
-    CombatLeagueVsSeekerGreatPvpNextPreview,
     #[serde(rename = "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX")]
     CombatLeagueVsSeekerGreatRemix,
     #[serde(rename = "COMBAT_LEAGUE_VS_SEEKER_GREAT_RETRO")]

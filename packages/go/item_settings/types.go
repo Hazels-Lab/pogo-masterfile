@@ -2,8 +2,6 @@
 
 package item_settings
 
-import "encoding/json"
-
 type ItemSettingsExpiredIncubatorReplacement struct {
 	IncubatorReplacement string `json:"incubatorReplacement"`
 	UsesCountOverride    uint64 `json:"usesCountOverride"`
@@ -78,13 +76,13 @@ type ItemSettingsGlobalEventTicket struct {
 	ConflictStoryQuestIds        *[2]string                `json:"conflictStoryQuestIds,omitempty"`
 	DetailsLinkKey               *string                   `json:"detailsLinkKey,omitempty"`
 	DisplayV2enabled             *bool                     `json:"displayV2Enabled,omitempty"`
-	EventBadge                   json.RawMessage           `json:"eventBadge,omitempty"`
+	EventBadge                   *string                   `json:"eventBadge,omitempty"`
 	EventBannerUrl               *string                   `json:"eventBannerUrl,omitempty"`
 	EventDatetimeRangeKey        *string                   `json:"eventDatetimeRangeKey,omitempty"`
 	EventEndTime                 string                    `json:"eventEndTime"`
 	EventStartTime               string                    `json:"eventStartTime"`
 	Giftable                     *bool                     `json:"giftable,omitempty"`
-	GiftItem                     json.RawMessage           `json:"giftItem,omitempty"`
+	GiftItem                     *string                   `json:"giftItem,omitempty"`
 	GrantBadgeBeforeEventStartMs *string                   `json:"grantBadgeBeforeEventStartMs,omitempty"`
 	IconRewards                  []ItemSettingsIconRewards `json:"iconRewards,omitempty"`
 	ItemBagDescriptionKey        string                    `json:"itemBagDescriptionKey"`
@@ -132,7 +130,7 @@ type ItemSettingsStatIncrease struct {
 }
 
 type ItemSettingsPlayerActivity struct {
-	Limit *uint64 `json:"limit,omitempty"`
+	Limit uint64 `json:"limit"`
 }
 
 type ItemSettingsTimePeriodCounters struct {
@@ -158,7 +156,7 @@ type ItemSettings struct {
 	IncidentTicket       *ItemSettingsIncidentTicket     `json:"incidentTicket,omitempty"`
 	InventoryUpgrade     *ItemSettingsInventoryUpgrade   `json:"inventoryUpgrade,omitempty"`
 	ItemCap              *uint64                         `json:"itemCap,omitempty"`
-	ItemId               json.RawMessage                 `json:"itemId"`
+	ItemId               string                          `json:"itemId"`
 	ItemType             string                          `json:"itemType"`
 	NameOverride         *string                         `json:"nameOverride,omitempty"`
 	NamePluralOverride   *string                         `json:"namePluralOverride,omitempty"`
